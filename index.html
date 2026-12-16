@@ -4,11 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dedi | Academic & Personal Portfolio — dedibae.my.id</title>
-    <meta name="description" content="Portofolio Akademik dan Personal Dedi — Dosen Universitas di Palopo & Peneliti Doktoral di National Dong Hwa University (NDHU), Taiwan.">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="description" content="Portofolio Akademik dan Personal Dedi — Dosen di Palopo & Peneliti Doktoral di National Dong Hwa University (NDHU), Taiwan. Fokus pada AI dalam pembelajaran bahasa Inggris (EFL), EdTech, dan fotografi.">
+
+    <!-- Favicon SVG -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230F172A'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' fill='%23F59E0B' font-family='Georgia,serif' font-size='56' font-weight='bold'>D</text></svg>">
+
+    <!-- Open Graph / Social Media Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dedibae.my.id/">
+    <meta property="og:title" content="Dedi | EFL Educator & Doctoral Researcher (NDHU, Taiwan)">
+    <meta property="og:description" content="Menjembatani pedagogi bahasa Inggris dan kecerdasan buatan. Portofolio riset, portal TOEFL PBT Prediction, dan jurnal fotografi.">
+    <meta property="og:image" content="https://dedibae.my.id/dediphoto.jpeg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dedi | EFL Educator & Doctoral Researcher (NDHU, Taiwan)">
+    <meta name="twitter:description" content="Portofolio akademik, riset AI untuk pembelajaran bahasa Inggris, portal TOEFL Prediction, dan fotografi.">
+    <meta name="twitter:image" content="https://dedibae.my.id/dediphoto.jpeg">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
@@ -16,267 +36,819 @@
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
                         serif: ['Playfair Display', 'serif'],
-                    },
-                    colors: {
-                        navy: '#0F172A',
-                        slateaccent: '#334155',
-                        goldaccent: '#B45309',
                     }
                 }
             }
         }
     </script>
+
+    <style>
+        /* Pola latar titik halus untuk Hero */
+        .bg-dot-pattern {
+            background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        /* Animasi Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Aksesibilitas: matikan animasi jika pengguna memilih reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
+    </style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-100 selection:text-amber-900">
 
     <!-- Navbar -->
-    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
-        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="#" class="font-serif text-xl font-bold tracking-tight text-slate-900">
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+            <!-- Brand -->
+            <a href="#profil" class="font-serif text-xl font-bold tracking-tight text-slate-900 shrink-0">
                 dedibae<span class="text-amber-700">.my.id</span>
             </a>
-            <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-slate-600">
-                <a href="#profil" class="hover:text-amber-700 transition">Profil</a>
-                <a href="#riset" class="hover:text-amber-700 transition">Fokus Riset</a>
-                <a href="#publikasi" class="hover:text-amber-700 transition">Publikasi & Kuliah</a>
-                <a href="#galeri" class="hover:text-amber-700 transition">Fotografi</a>
-                <a href="#kontak" class="hover:text-amber-700 transition">Kolaborasi</a>
-                <a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="text-amber-700 font-semibold hover:text-amber-800 transition">
-                    TOEFL Prediction ↗
-                </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-600" aria-label="Navigasi Utama">
+                <a href="#profil" class="nav-link hover:text-amber-700 transition" data-i18n="nav_profile">Profil</a>
+                <a href="#riset" class="nav-link hover:text-amber-700 transition" data-i18n="nav_research">Riset</a>
+                <a href="#karya" class="nav-link hover:text-amber-700 transition" data-i18n="nav_projects">Karya Digital</a>
+                <a href="#publikasi" class="nav-link hover:text-amber-700 transition" data-i18n="nav_publications">Publikasi</a>
+                <a href="#galeri" class="nav-link hover:text-amber-700 transition" data-i18n="nav_gallery">Fotografi</a>
+                <a href="#kontak" class="nav-link hover:text-amber-700 transition" data-i18n="nav_contact">Kolaborasi</a>
             </nav>
-            <a href="#kontak" class="text-xs font-semibold uppercase tracking-wider bg-slate-900 text-white px-4 py-2 rounded-lg hover:bg-amber-700 transition">
-                Hubungi Saya
-            </a>
+
+            <!-- Right Actions (Language Toggle + CTA + Mobile Hamburger) -->
+            <div class="flex items-center gap-2.5">
+                <!-- Toggle Bahasa ID / EN -->
+                <div class="inline-flex items-center rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-xs font-semibold" role="group" aria-label="Pilih Bahasa">
+                    <button type="button" data-lang="id" class="lang-btn px-2.5 py-1 rounded-md transition bg-white text-slate-900 shadow-sm">
+                        ID
+                    </button>
+                    <button type="button" data-lang="en" class="lang-btn px-2.5 py-1 rounded-md transition text-slate-500 hover:text-slate-900">
+                        EN
+                    </button>
+                </div>
+
+                <!-- Desktop CTA -->
+                <a href="#kontak" class="hidden sm:inline-flex items-center text-xs font-semibold uppercase tracking-wider bg-slate-900 text-white px-4 py-2 rounded-lg hover:bg-amber-700 transition" data-i18n="nav_cta">
+                    Hubungi Saya
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu"
+                        class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition">
+                    <svg id="icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="18" x2="20" y2="18"></line>
+                    </svg>
+                    <svg id="icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-6 py-4 shadow-lg">
+            <nav class="flex flex-col space-y-3 text-sm font-medium text-slate-700" aria-label="Navigasi Mobile">
+                <a href="#profil" class="mobile-nav-link py-1.5 hover:text-amber-700 transition" data-i18n="nav_profile">Profil</a>
+                <a href="#riset" class="mobile-nav-link py-1.5 hover:text-amber-700 transition" data-i18n="nav_research">Riset</a>
+                <a href="#karya" class="mobile-nav-link py-1.5 hover:text-amber-700 transition" data-i18n="nav_projects">Karya Digital</a>
+                <a href="#publikasi" class="mobile-nav-link py-1.5 hover:text-amber-700 transition" data-i18n="nav_publications">Publikasi</a>
+                <a href="#galeri" class="mobile-nav-link py-1.5 hover:text-amber-700 transition" data-i18n="nav_gallery">Fotografi</a>
+                <a href="#kontak" class="mobile-nav-link py-1.5 hover:text-amber-700 transition" data-i18n="nav_contact">Kolaborasi</a>
+                <div class="pt-3 border-t border-slate-100 flex flex-col gap-2.5">
+                    <a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-between py-2.5 px-3.5 rounded-lg bg-amber-50 border border-amber-200 text-amber-900 font-semibold">
+                        <span>TOEFL PBT Prediction</span>
+                        <span>↗</span>
+                    </a>
+                    <a href="#kontak" class="mobile-nav-link text-center py-2.5 px-4 rounded-lg bg-slate-900 text-white text-xs font-semibold uppercase tracking-wider" data-i18n="nav_cta">
+                        Hubungi Saya
+                    </a>
+                </div>
+            </nav>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="profil" class="pt-16 pb-20 md:pt-24 md:pb-28 bg-white border-b border-slate-200">
-        <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center">
-            <div class="md:col-span-8 space-y-6">
-                <div class="inline-flex items-center space-x-2 bg-amber-50 border border-amber-200 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">
-                    <span>EFL Educator</span>
-                    <span>•</span>
-                    <span>Doctoral Researcher (NDHU, Taiwan)</span>
+    <main>
+        <!-- Hero Section -->
+        <section id="profil" class="scroll-mt-16 relative overflow-hidden pt-14 pb-20 md:pt-24 md:pb-28 bg-white bg-dot-pattern border-b border-slate-200">
+            <!-- Soft Radial Accent -->
+            <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-amber-100/50 blur-3xl"></div>
+
+            <div class="relative max-w-5xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-8 space-y-6">
+                    <!-- Status Badge -->
+                    <div class="inline-flex flex-wrap items-center gap-2 bg-amber-50/90 border border-amber-200/80 text-amber-900 text-xs font-medium px-3.5 py-1.5 rounded-full shadow-sm">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                        </span>
+                        <span data-i18n="hero_badge">EFL Educator • Doctoral Researcher (NDHU, Taiwan)</span>
+                    </div>
+
+                    <h1 class="font-serif text-4xl md:text-5xl font-bold text-slate-900 leading-[1.15] tracking-tight" data-i18n="hero_title">
+                        Menjembatani Pedagogi Bahasa Inggris & Kecerdasan Buatan.
+                    </h1>
+
+                    <p class="text-base md:text-lg text-slate-600 leading-relaxed" data-i18n-html="hero_desc">
+                        Selamat datang di ruang digital saya. Saya <strong class="text-slate-900">Dedi</strong>, dosen di sebuah universitas di <strong class="text-slate-900">Palopo</strong> yang saat ini sedang menempuh studi doktoral (S3) di <strong class="text-slate-900">National Dong Hwa University (NDHU), Taiwan</strong>. Fokus utama saya adalah mengeksplorasi pemanfaatan AI generatif berbasis suara untuk membangun kepercayaan diri dan kefasihan berbicara mahasiswa EFL.
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <a href="https://scholar.google.com/citations?user=ak1FSVkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-900 text-white text-sm font-medium rounded-lg hover:bg-slate-800 transition shadow-sm">
+                            <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                            <span>Google Scholar</span>
+                        </a>
+                        <a href="https://orcid.org/0009-0005-9049-858X" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-5 py-2.5 bg-white border border-slate-300 text-slate-700 text-sm font-medium rounded-lg hover:border-slate-900 hover:text-slate-900 transition">
+                            <span>ORCID</span>
+                            <span class="text-xs text-slate-400">↗</span>
+                        </a>
+                        <a href="#karya"
+                           class="inline-flex items-center gap-2 px-5 py-2.5 bg-amber-50 border border-amber-300 text-amber-900 text-sm font-semibold rounded-lg hover:bg-amber-100 transition">
+                            <span data-i18n="hero_btn_toefl">Portal TOEFL Prediction</span>
+                            <span>↓</span>
+                        </a>
+                    </div>
+
+                    <!-- Mini Academic Highlights -->
+                    <div class="pt-4 grid grid-cols-2 sm:grid-cols-3 gap-4 border-t border-slate-200/80 text-xs">
+                        <div>
+                            <p class="text-slate-400 uppercase tracking-wider font-semibold" data-i18n="meta_study_label">Studi Doktoral</p>
+                            <p class="text-slate-800 font-semibold mt-0.5">NDHU, Hualien, Taiwan</p>
+                        </div>
+                        <div>
+                            <p class="text-slate-400 uppercase tracking-wider font-semibold" data-i18n="meta_home_label">Afiliasi Asal</p>
+                            <!-- Ganti dengan nama resmi universitas Anda jika diinginkan -->
+                            <p class="text-slate-800 font-semibold mt-0.5" data-i18n="meta_home_val">Universitas di Palopo</p>
+                        </div>
+                        <div class="col-span-2 sm:col-span-1">
+                            <p class="text-slate-400 uppercase tracking-wider font-semibold" data-i18n="meta_status_label">Ketersediaan</p>
+                            <p class="text-emerald-700 font-semibold mt-0.5" data-i18n="meta_status_val">Terbuka untuk Kolaborasi</p>
+                        </div>
+                    </div>
                 </div>
-                <h1 class="font-serif text-4xl md:text-5xl font-bold text-slate-900 leading-tight">
-                    Menjembatani Pedagogi Bahasa Inggris & Kecerdasan Buatan.
-                </h1>
-                <p class="text-lg text-slate-600 leading-relaxed">
-                    Selamat datang di ruang digital saya. Saya <strong>Dedi</strong>, dosen di Universitas <strong>Palopo</strong> yang saat ini sedang menempuh studi doktoral (S3) di <strong>National Dong Hwa University (NDHU), Taiwan</strong>. Fokus utama saya adalah mengeksplorasi pemanfaatan AI generatif berbasis suara untuk membangun kepercayaan diri dan kefasihan berbicara mahasiswa EFL.
-                </p>
-                <div class="flex flex-wrap gap-3 pt-2">
-                    <a href="https://scholar.google.com/citations?user=ak1FSVkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-slate-900 text-white text-sm font-medium rounded-lg hover:bg-slate-800 transition">
-                        Google Scholar
-                    </a>
-                    <a href="https://orcid.org/0009-0005-9049-858X" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-white border border-slate-300 text-slate-700 text-sm font-medium rounded-lg hover:border-slate-900 transition">
-                        ORCID
-                    </a>
-                    <a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-amber-50 border border-amber-300 text-amber-900 text-sm font-semibold rounded-lg hover:bg-amber-100 transition">
-                        TOEFL PBT Prediction →
-                    </a>
-                </div>
-            </div>
-            <div class="md:col-span-4 flex justify-center">
-                <div class="relative w-64 h-80 rounded-2xl overflow-hidden shadow-lg border-4 border-slate-100 bg-slate-900 flex items-center justify-center">
-                    <img src="./dediphoto.jpeg" alt="Dedi — Dosen Universitas di Palopo & Peneliti Doktoral NDHU" class="w-full h-full object-cover object-top">
-                    <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950/90 via-slate-950/50 to-transparent p-4 text-white text-center">
-                        <p class="text-xs font-semibold tracking-wide">Dedi</p>
-                        <p class="text-[11px] text-slate-300 mt-0.5">Hualien, Taiwan • Palopo, Indonesia</p>
+
+                <!-- Portrait Card -->
+                <div class="md:col-span-4 flex justify-center">
+                    <div class="relative group">
+                        <!-- Subtle decorative offset frame -->
+                        <div class="absolute -inset-2 rounded-2xl bg-gradient-to-tr from-amber-200/70 via-slate-200/40 to-transparent -z-10 rotate-2 group-hover:rotate-1 transition duration-500"></div>
+                        <div class="relative w-64 h-80 sm:w-72 sm:h-96 rounded-2xl overflow-hidden shadow-xl border-4 border-white bg-slate-900">
+                            <img src="./dediphoto.jpeg" alt="Dedi — Dosen di Palopo & Peneliti Doktoral NDHU Taiwan" class="w-full h-full object-cover object-top">
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950/95 via-slate-950/60 to-transparent p-4 text-white text-center">
+                                <p class="text-sm font-semibold tracking-wide">Dedi</p>
+                                <p class="text-[11px] text-slate-300 mt-0.5">Hualien, Taiwan • Palopo, Indonesia</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Fokus Riset -->
-    <section id="riset" class="py-20 max-w-5xl mx-auto px-6">
-        <div class="mb-12">
-            <h2 class="font-serif text-3xl font-bold text-slate-900">Fokus Riset & Kepakaran</h2>
-            <p class="text-slate-600 mt-2">Area kajian akademik yang sedang saya kembangkan dalam disertasi dan pengajaran.</p>
-        </div>
-
-        <div class="grid md:grid-cols-3 gap-6">
-            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
-                <div class="w-10 h-10 bg-amber-100 text-amber-800 rounded-lg flex items-center justify-center font-bold mb-4">01</div>
-                <h3 class="text-lg font-bold text-slate-900 mb-2">AI-Assisted Speaking Practice</h3>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                    Pemanfaatan mitra percakapan berbasis AI interaktif (Voice-based LLM) untuk menurunkan kecemasan berbahasa (<em>affective filter</em>) dan meningkatkan kelancaran berbicara mahasiswa tingkat pemula (CEFR A1–A2).
-                </p>
+        <!-- Fokus Riset -->
+        <section id="riset" class="scroll-mt-20 py-20 max-w-5xl mx-auto px-6">
+            <div class="mb-12 reveal">
+                <p class="text-xs font-semibold uppercase tracking-wider text-amber-700 mb-2" data-i18n="research_eyebrow">Kepakaran Akademik</p>
+                <h2 class="font-serif text-3xl font-bold text-slate-900" data-i18n="research_title">Fokus Riset & Kepakaran</h2>
+                <p class="text-slate-600 mt-2 max-w-2xl" data-i18n="research_subtitle">Area kajian akademik yang sedang saya kembangkan dalam disertasi doktoral, publikasi, dan praktik pengajaran.</p>
             </div>
 
-            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
-                <div class="w-10 h-10 bg-slate-100 text-slate-800 rounded-lg flex items-center justify-center font-bold mb-4">02</div>
-                <h3 class="text-lg font-bold text-slate-900 mb-2">EFL Pedagogy & Engagement</h3>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                    Integrasi <em>Communicative Language Teaching</em> (CLT) dan <em>Sociocultural Theory</em> dalam merancang interaksi kelas bahasa Inggris yang berpusat pada mahasiswa dan kontekstual.
-                </p>
-            </div>
-
-            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
-                <div class="w-10 h-10 bg-amber-100 text-amber-800 rounded-lg flex items-center justify-center font-bold mb-4">03</div>
-                <h3 class="text-lg font-bold text-slate-900 mb-2">Technology-Enhanced Learning</h3>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                    Pengembangan perangkat asesmen digital, evaluasi kemahiran bahasa Inggris (<a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="text-amber-700 font-medium hover:underline">TOEFL Prediction</a>), serta pemanfaatan ekosistem digital untuk memperluas akses pendidikan tinggi.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Publikasi & Kuliah -->
-    <section id="publikasi" class="py-20 bg-white border-y border-slate-200">
-        <div class="max-w-5xl mx-auto px-6">
-            <div class="mb-12">
-                <h2 class="font-serif text-3xl font-bold text-slate-900">Riset Terkini & Kuliah Tamu</h2>
-                <p class="text-slate-600 mt-2">Catatan proyek penelitian, publikasi ilmiah, dan sesi berbagi akademik.</p>
-            </div>
-
-            <div class="space-y-6">
-                <!-- Item 1 -->
-                <div class="p-6 rounded-xl border border-slate-200 hover:border-amber-600/50 transition bg-slate-50/50">
-                    <div class="flex flex-wrap justify-between items-start gap-2 mb-2">
-                        <span class="text-xs font-semibold uppercase tracking-wider text-amber-700 bg-amber-50 px-2.5 py-1 rounded">Disertasi Doktoral • NDHU (2026)</span>
-                        <span class="text-xs text-slate-500">Convergent Parallel Mixed-Methods</span>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-900">
-                        ChatGPT as an Interactive Voice Conversational Partner for Speaking Fluency, Confidence, and Classroom Engagement among Elementary University EFL Students
-                    </h3>
-                    <p class="text-sm text-slate-600 mt-2">
-                        Studi kuasi-eksperimental metode campuran yang mengevaluasi dampak interaksi percakapan suara berbasis AI terhadap perkembangan keterampilan berbicara mahasiswa EFL di Palopo.
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="reveal bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-amber-300/80 transition">
+                    <div class="w-10 h-10 bg-amber-100 text-amber-800 rounded-lg flex items-center justify-center font-bold text-sm mb-4">01</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">AI-Assisted Speaking Practice</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n-html="research_1_desc">
+                        Pemanfaatan mitra percakapan berbasis AI interaktif (<em>Voice-based LLM</em>) untuk menurunkan kecemasan berbahasa (<em>affective filter</em>) dan meningkatkan kelancaran berbicara mahasiswa tingkat pemula (CEFR A1–A2).
                     </p>
                 </div>
 
-                <!-- Item 2 -->
-                <div class="p-6 rounded-xl border border-slate-200 hover:border-amber-600/50 transition bg-slate-50/50">
-                    <div class="flex flex-wrap justify-between items-start gap-2 mb-2">
-                        <span class="text-xs font-semibold uppercase tracking-wider text-slate-700 bg-slate-200/70 px-2.5 py-1 rounded">Guest Lecture • Palopo (2026)</span>
-                        <span class="text-xs text-slate-500">Program Studi Pedagogi</span>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-900">
-                        Modern Education, Technology Integration, and Academic Culture in Taiwan
-                    </h3>
-                    <p class="text-sm text-slate-600 mt-2">
-                        Kuliah tamu daring bagi mahasiswa Pendidikan di Palopo yang membahas transformasi digital pendidikan tinggi, tata sosial, dan peluang studi lanjut di Taiwan.
+                <div class="reveal bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-amber-300/80 transition">
+                    <div class="w-10 h-10 bg-slate-100 text-slate-800 rounded-lg flex items-center justify-center font-bold text-sm mb-4">02</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">EFL Pedagogy & Engagement</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n-html="research_2_desc">
+                        Integrasi <em>Communicative Language Teaching</em> (CLT) dan <em>Sociocultural Theory</em> dalam merancang interaksi kelas bahasa Inggris yang berpusat pada mahasiswa dan kontekstual.
+                    </p>
+                </div>
+
+                <div class="reveal bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-amber-300/80 transition">
+                    <div class="w-10 h-10 bg-amber-100 text-amber-800 rounded-lg flex items-center justify-center font-bold text-sm mb-4">03</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Technology-Enhanced Learning</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n-html="research_3_desc">
+                        Pengembangan perangkat asesmen digital, evaluasi kemahiran bahasa Inggris (<a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="text-amber-700 font-medium hover:underline">TOEFL Prediction</a>), serta pemanfaatan ekosistem digital untuk memperluas akses pendidikan tinggi.
                     </p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Galeri Fotografi (Terhubung ke photography.dedibae.my.id) -->
-    <section id="galeri" class="py-20 max-w-5xl mx-auto px-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
-            <div>
-                <div class="inline-flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-amber-700 mb-2">
-                    <span>Personal Photography Journal</span>
-                    <span>•</span>
-                    <span>@dbae_photostory</span>
+        <!-- Showcase Ekosistem Digital: TOEFL PBT Prediction -->
+        <section id="karya" class="scroll-mt-20 py-20 bg-slate-900 text-white border-y border-slate-800">
+            <div class="max-w-5xl mx-auto px-6">
+                <div class="mb-10 reveal">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-amber-400 mb-2" data-i18n="showcase_eyebrow">Ekosistem Digital & EdTech</p>
+                    <h2 class="font-serif text-3xl font-bold text-white" data-i18n="showcase_title">Karya & Platform Pembelajaran</h2>
+                    <p class="text-slate-400 mt-2 max-w-2xl" data-i18n="showcase_subtitle">Selain meneliti, saya membangun perangkat web praktis untuk membantu mahasiswa mempersiapkan standar kemahiran bahasa Inggris secara mandiri.</p>
                 </div>
-                <h2 class="font-serif text-3xl font-bold text-slate-900">Lensa & Perjalanan</h2>
-                <p class="text-slate-600 mt-2">Catatan visual di sela aktivitas riset—dari pesisir timur Hualien hingga sudut jalanan dan lanskap.</p>
+
+                <!-- Featured Project Card: TOEFL Portal -->
+                <div class="reveal rounded-2xl bg-slate-800/70 border border-slate-700/80 overflow-hidden shadow-2xl grid lg:grid-cols-12">
+                    <!-- Left: Content -->
+                    <div class="lg:col-span-7 p-8 md:p-10 flex flex-col justify-between space-y-6">
+                        <div class="space-y-4">
+                            <div class="inline-flex items-center gap-2 text-xs font-semibold text-amber-300 bg-amber-500/10 border border-amber-500/25 px-3 py-1 rounded-full">
+                                <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+                                <span>Live Web Application • toefl.dedibae.my.id</span>
+                            </div>
+                            <h3 class="font-serif text-2xl md:text-3xl font-bold text-white" data-i18n="toefl_title">
+                                Portal TOEFL PBT Prediction Test
+                            </h3>
+                            <p class="text-slate-300 text-sm md:text-base leading-relaxed" data-i18n="toefl_desc">
+                                Platform simulasi prediksi TOEFL Paper-Based Test (PBT) berbasis web yang dirancang khusus bagi mahasiswa dan akademisi untuk berlatih menghadapi standar tes kemahiran bahasa Inggris secara terstruktur, cepat, dan mudah diakses.
+                            </p>
+
+                            <!-- Feature Tags -->
+                            <ul class="grid sm:grid-cols-2 gap-3 pt-2 text-xs text-slate-300">
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-4 h-4 text-amber-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span data-i18n="toefl_feat_1">Listening, Structure & Reading</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-4 h-4 text-amber-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span data-i18n="toefl_feat_2">Simulasi waktu & estimasi skor</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-4 h-4 text-amber-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span data-i18n="toefl_feat_3">Ramah perangkat mobile & desktop</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-4 h-4 text-amber-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span data-i18n="toefl_feat_4">Dikembangkan untuk mahasiswa EFL</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="pt-2 flex flex-wrap items-center gap-3">
+                            <a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-2 px-5 py-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-sm rounded-lg transition shadow-sm">
+                                <span data-i18n="toefl_cta">Buka Portal TOEFL</span>
+                                <span>↗</span>
+                            </a>
+                            <span class="text-xs text-slate-400" data-i18n="toefl_note">Gratis diakses untuk latihan mandiri</span>
+                        </div>
+                    </div>
+
+                    <!-- Right: Clean UI Mockup Preview -->
+                    <div class="lg:col-span-5 bg-slate-950/70 border-t lg:border-t-0 lg:border-l border-slate-700/80 p-6 md:p-8 flex items-center justify-center">
+                        <div class="w-full max-w-sm rounded-xl bg-slate-900 border border-slate-700 shadow-lg overflow-hidden">
+                            <!-- Fake Browser Bar -->
+                            <div class="px-3.5 py-2.5 bg-slate-800/90 border-b border-slate-700 flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/70"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-500/70"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/70"></span>
+                                <div class="ml-2 flex-1 bg-slate-900/80 rounded px-2.5 py-0.5 text-[10px] text-slate-400 font-mono truncate">
+                                    https://toefl.dedibae.my.id
+                                </div>
+                            </div>
+                            <!-- Mockup Body -->
+                            <div class="p-5 space-y-4">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <p class="text-[10px] uppercase tracking-wider text-amber-400 font-semibold">PBT Simulation</p>
+                                        <p class="text-sm font-bold text-white">Estimated Score</p>
+                                    </div>
+                                    <div class="px-3 py-1 rounded-lg bg-amber-500/15 border border-amber-400/30 text-amber-300 font-mono font-bold text-lg">
+                                        550+
+                                    </div>
+                                </div>
+                                <div class="space-y-2.5">
+                                    <div>
+                                        <div class="flex justify-between text-[11px] text-slate-400 mb-1">
+                                            <span>Listening Comprehension</span>
+                                            <span class="text-slate-200">50 Qs</span>
+                                        </div>
+                                        <div class="h-1.5 rounded-full bg-slate-800 overflow-hidden">
+                                            <div class="h-full w-4/5 bg-amber-500 rounded-full"></div>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="flex justify-between text-[11px] text-slate-400 mb-1">
+                                            <span>Structure & Written Expr.</span>
+                                            <span class="text-slate-200">40 Qs</span>
+                                        </div>
+                                        <div class="h-1.5 rounded-full bg-slate-800 overflow-hidden">
+                                            <div class="h-full w-3/4 bg-sky-400 rounded-full"></div>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="flex justify-between text-[11px] text-slate-400 mb-1">
+                                            <span>Reading Comprehension</span>
+                                            <span class="text-slate-200">50 Qs</span>
+                                        </div>
+                                        <div class="h-1.5 rounded-full bg-slate-800 overflow-hidden">
+                                            <div class="h-full w-5/6 bg-emerald-400 rounded-full"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-900 hover:bg-amber-700 text-white text-xs font-semibold uppercase tracking-wider rounded-lg transition shadow-sm shrink-0 self-start md:self-auto">
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
-                    <circle cx="12" cy="13" r="3"/>
-                </svg>
-                <span>Kunjungi Galeri Foto</span>
-                <span>↗</span>
-            </a>
-        </div>
+        </section>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] shadow-sm block">
-                <img src="https://images.unsplash.com/photo-1552993873-0dd1110e025f?auto=format&fit=crop&w=800&q=80" alt="Pemandangan Hualien Taiwan" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-4 text-white flex items-end justify-between">
+        <!-- Publikasi & Kuliah -->
+        <section id="publikasi" class="scroll-mt-20 py-20 bg-white border-b border-slate-200">
+            <div class="max-w-5xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal">
                     <div>
-                        <p class="text-sm font-medium">Pagi di Shoufeng, Hualien</p>
-                        <p class="text-xs text-slate-300">Taiwan Diaries</p>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-amber-700 mb-2" data-i18n="pub_eyebrow">Rekam Jejak Ilmiah</p>
+                        <h2 class="font-serif text-3xl font-bold text-slate-900" data-i18n="pub_title">Riset Terkini & Kuliah Tamu</h2>
+                        <p class="text-slate-600 mt-2" data-i18n="pub_subtitle">Catatan proyek penelitian, publikasi ilmiah, dan sesi berbagi akademik.</p>
                     </div>
-                    <span class="text-xs text-amber-300 opacity-0 group-hover:opacity-100 transition">Lihat ↗</span>
+                    <a href="https://scholar.google.com/citations?user=ak1FSVkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"
+                       class="text-sm font-semibold text-amber-700 hover:text-amber-800 hover:underline self-start md:self-auto" data-i18n="pub_all_link">
+                        Lihat daftar lengkap di Google Scholar →
+                    </a>
                 </div>
-            </a>
 
-            <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] shadow-sm block">
-                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="Ruang Riset" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-4 text-white flex items-end justify-between">
-                    <div>
-                        <p class="text-sm font-medium">Catatan Riset & Literasi Digital</p>
-                        <p class="text-xs text-slate-300">Street & Urban</p>
+                <div class="space-y-6">
+                    <!-- Item 1 -->
+                    <article class="reveal p-6 rounded-xl border border-slate-200 hover:border-amber-500/60 transition bg-slate-50/60">
+                        <div class="flex flex-wrap justify-between items-center gap-2 mb-3">
+                            <span class="text-xs font-semibold uppercase tracking-wider text-amber-800 bg-amber-100/80 px-2.5 py-1 rounded" data-i18n="pub_1_tag">
+                                Disertasi Doktoral • NDHU (2026)
+                            </span>
+                            <span class="text-xs font-medium text-slate-500">Convergent Parallel Mixed-Methods</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                            ChatGPT as an Interactive Voice Conversational Partner for Speaking Fluency, Confidence, and Classroom Engagement among Elementary University EFL Students
+                        </h3>
+                        <p class="text-sm text-slate-600 mt-2.5 leading-relaxed" data-i18n="pub_1_desc">
+                            Studi kuasi-eksperimental metode campuran yang mengevaluasi dampak interaksi percakapan suara berbasis AI terhadap perkembangan keterampilan berbicara mahasiswa EFL di Palopo.
+                        </p>
+                    </article>
+
+                    <!-- Item 2 -->
+                    <article class="reveal p-6 rounded-xl border border-slate-200 hover:border-amber-500/60 transition bg-slate-50/60">
+                        <div class="flex flex-wrap justify-between items-center gap-2 mb-3">
+                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-700 bg-slate-200/80 px-2.5 py-1 rounded" data-i18n="pub_2_tag">
+                                Kuliah Tamu • Palopo (2026)
+                            </span>
+                            <span class="text-xs font-medium text-slate-500" data-i18n="pub_2_meta">Program Studi Pedagogi</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                            Modern Education, Technology Integration, and Academic Culture in Taiwan
+                        </h3>
+                        <p class="text-sm text-slate-600 mt-2.5 leading-relaxed" data-i18n="pub_2_desc">
+                            Kuliah tamu daring bagi mahasiswa Pendidikan di Palopo yang membahas transformasi digital pendidikan tinggi, tata sosial, dan peluang studi lanjut di Taiwan.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeri Fotografi -->
+        <section id="galeri" class="scroll-mt-20 py-20 max-w-5xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 reveal">
+                <div>
+                    <div class="inline-flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-amber-700 mb-2">
+                        <span>Personal Photography Journal</span>
+                        <span>•</span>
+                        <span>@dbae_photostory</span>
                     </div>
-                    <span class="text-xs text-amber-300 opacity-0 group-hover:opacity-100 transition">Lihat ↗</span>
+                    <h2 class="font-serif text-3xl font-bold text-slate-900" data-i18n="gallery_title">Lensa & Perjalanan</h2>
+                    <p class="text-slate-600 mt-2" data-i18n="gallery_subtitle">Catatan visual di sela aktivitas riset—dari pesisir timur Hualien hingga sudut jalanan dan lanskap.</p>
                 </div>
-            </a>
+                <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-900 hover:bg-amber-700 text-white text-xs font-semibold uppercase tracking-wider rounded-lg transition shadow-sm shrink-0 self-start md:self-auto">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                        <circle cx="12" cy="13" r="3"/>
+                    </svg>
+                    <span data-i18n="gallery_cta">Kunjungi Galeri Foto</span>
+                    <span>↗</span>
+                </a>
+            </div>
 
-            <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] shadow-sm block">
-                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="Lanskap Alam" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-4 text-white flex items-end justify-between">
-                    <div>
-                        <p class="text-sm font-medium">Jeda di Antara Bab Disertasi</p>
-                        <p class="text-xs text-slate-300">Landscape</p>
+            <!-- CATATAN: Ganti URL src di bawah dengan 3 foto asli terbaik Anda (disarankan format .webp < 150 KB) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer" class="reveal group relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] shadow-sm block">
+                    <img src="https://images.unsplash.com/photo-1552993873-0dd1110e025f?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Pagi di Shoufeng, Hualien" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-slate-950/60 backdrop-blur-sm text-[10px] font-mono text-slate-200 opacity-0 group-hover:opacity-100 transition">
+                        Hualien • Taiwan
+                    </span>
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4 text-white flex items-end justify-between">
+                        <div>
+                            <p class="text-sm font-medium" data-i18n="photo_1_title">Pagi di Shoufeng, Hualien</p>
+                            <p class="text-xs text-slate-300">Taiwan Diaries</p>
+                        </div>
+                        <span class="text-xs text-amber-300 opacity-0 group-hover:opacity-100 transition" data-i18n="photo_view">Lihat ↗</span>
                     </div>
-                    <span class="text-xs text-amber-300 opacity-0 group-hover:opacity-100 transition">Lihat ↗</span>
-                </div>
-            </a>
-        </div>
+                </a>
 
-        <!-- Banner Ajakan ke Subdomain Fotografi -->
-        <div class="mt-8 p-5 rounded-xl bg-white border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p class="text-sm text-slate-600 text-center sm:text-left">
-                Ingin melihat koleksi karya fotografi penuh beserta detail lensa dan kategori (<em>Landscape, Street & Urban, Portrait, Taiwan Diaries</em>)?
-            </p>
-            <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer"
-               class="text-sm font-semibold text-amber-700 hover:text-amber-800 whitespace-nowrap hover:underline">
-                Jelajahi photography.dedibae.my.id →
-            </a>
-        </div>
-    </section>
+                <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer" class="reveal group relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] shadow-sm block">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Catatan Riset & Literasi Digital" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-slate-950/60 backdrop-blur-sm text-[10px] font-mono text-slate-200 opacity-0 group-hover:opacity-100 transition">
+                        Street • Urban
+                    </span>
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4 text-white flex items-end justify-between">
+                        <div>
+                            <p class="text-sm font-medium" data-i18n="photo_2_title">Catatan Riset & Literasi Digital</p>
+                            <p class="text-xs text-slate-300">Street & Urban</p>
+                        </div>
+                        <span class="text-xs text-amber-300 opacity-0 group-hover:opacity-100 transition" data-i18n="photo_view">Lihat ↗</span>
+                    </div>
+                </a>
 
-    <!-- Kontak & Kolaborasi -->
-    <section id="kontak" class="py-20 bg-slate-900 text-white">
-        <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center">
-            <div class="md:col-span-7 space-y-4">
-                <h2 class="font-serif text-3xl font-bold">Mari Berkolaborasi</h2>
-                <p class="text-slate-300 leading-relaxed">
-                    Terbuka untuk diskusi riset bersama (<em>joint research</em>), undangan kuliah tamu (<em>guest lecture</em>), lokakarya pemanfaatan AI dalam pembelajaran bahasa, maupun jejaring akademik antar-institusi.
+                <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer" class="reveal group relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] shadow-sm block">
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Jeda di Antara Bab Disertasi" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-slate-950/60 backdrop-blur-sm text-[10px] font-mono text-slate-200 opacity-0 group-hover:opacity-100 transition">
+                        Landscape • Nature
+                    </span>
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4 text-white flex items-end justify-between">
+                        <div>
+                            <p class="text-sm font-medium" data-i18n="photo_3_title">Jeda di Antara Bab Disertasi</p>
+                            <p class="text-xs text-slate-300">Landscape</p>
+                        </div>
+                        <span class="text-xs text-amber-300 opacity-0 group-hover:opacity-100 transition" data-i18n="photo_view">Lihat ↗</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Banner Ajakan ke Subdomain Fotografi -->
+            <div class="reveal mt-8 p-5 rounded-xl bg-white border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
+                <p class="text-sm text-slate-600 text-center sm:text-left" data-i18n-html="gallery_banner">
+                    Ingin melihat koleksi karya fotografi penuh beserta detail lensa dan kategori (<em>Landscape, Street & Urban, Portrait, Taiwan Diaries</em>)?
                 </p>
-                <div class="pt-4 space-y-2 text-sm text-slate-300">
-                    <p><strong>Afiliasi Asal:</strong> Universitas di Palopo, Sulawesi Selatan, Indonesia</p>
-                    <p><strong>Afiliasi Studi:</strong> National Dong Hwa University, Hualien, Taiwan</p>
-                    <p><strong>Email:</strong> <a href="mailto:dedibae85@gmail.com" class="text-amber-400 hover:underline">dedibae85@gmail.com</a></p>
-                    <p><strong>WhatsApp:</strong> <a href="https://wa.me/6285255889883" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">+62 852-5588-9883</a></p>
-                </div>
+                <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer"
+                   class="text-sm font-semibold text-amber-700 hover:text-amber-800 whitespace-nowrap hover:underline" data-i18n="gallery_banner_link">
+                    Jelajahi photography.dedibae.my.id →
+                </a>
             </div>
+        </section>
 
-            <div class="md:col-span-5 bg-slate-800 p-6 rounded-2xl border border-slate-700 space-y-4">
-                <h3 class="font-semibold text-lg">Tautan Cepat</h3>
-                <div class="space-y-3 text-sm">
-                    <a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-3 px-4 bg-blue-600 hover:bg-blue-500 text-white font-semibold rounded-lg transition">
-                        Portal TOEFL PBT Prediction Test
-                    </a>
-                    <a href="https://photography.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-3 px-4 bg-amber-600 hover:bg-amber-500 text-white font-semibold rounded-lg transition">
-                        Portofolio Fotografi
-                    </a>
-                    <a href="https://wa.me/6285255889883" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-3 px-4 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold rounded-lg transition">
-                        Chat via WhatsApp
-                    </a>
-                    <a href="https://www.linkedin.com/feed/foryou/" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-3 px-4 bg-slate-700 hover:bg-slate-600 text-white font-medium rounded-lg transition">
-                        Terhubung di LinkedIn
-                    </a>
+        <!-- Kontak & Kolaborasi -->
+        <section id="kontak" class="scroll-mt-20 py-20 bg-slate-900 text-white">
+            <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-7 space-y-5 reveal">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-amber-400" data-i18n="contact_eyebrow">Jejaring & Diskusi</p>
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold" data-i18n="contact_title">Mari Berkolaborasi</h2>
+                    <p class="text-slate-300 leading-relaxed" data-i18n-html="contact_desc">
+                        Terbuka untuk diskusi riset bersama (<em>joint research</em>), undangan kuliah tamu (<em>guest lecture</em>), lokakarya pemanfaatan AI dalam pembelajaran bahasa, maupun jejaring akademik antar-institusi.
+                    </p>
+
+                    <div class="pt-3 space-y-2.5 text-sm text-slate-300 border-t border-slate-800">
+                        <p><strong class="text-white" data-i18n="contact_aff_home_label">Afiliasi Asal:</strong> <span data-i18n="contact_aff_home_val">Universitas di Palopo, Sulawesi Selatan, Indonesia</span></p>
+                        <p><strong class="text-white" data-i18n="contact_aff_study_label">Afiliasi Studi:</strong> National Dong Hwa University, Hualien, Taiwan</p>
+                        <div class="flex flex-wrap items-center gap-2 pt-1">
+                            <strong class="text-white">Email:</strong>
+                            <a href="mailto:dedibae85@gmail.com" class="text-amber-400 hover:underline">dedibae85@gmail.com</a>
+                            <button id="copy-email-btn" type="button"
+                                    class="ml-1 inline-flex items-center gap-1 px-2 py-0.5 rounded bg-slate-800 border border-slate-700 hover:border-amber-400/60 text-[11px] text-slate-300 hover:text-white transition">
+                                <span id="copy-email-text" data-i18n="copy_email">Salin</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desain Tautan Cepat Elegan (Unified Dark-Glass) -->
+                <div class="md:col-span-5 reveal bg-slate-800/60 backdrop-blur-sm p-6 rounded-2xl border border-slate-700/80 space-y-4 shadow-xl">
+                    <h3 class="font-semibold text-base text-white tracking-wide" data-i18n="quick_links_title">Tautan Cepat</h3>
+
+                    <div class="space-y-2.5 text-sm">
+                        <!-- Primary Action (WhatsApp dengan pesan otomatis) -->
+                        <a href="https://wa.me/6285255889883?text=Halo%20Pak%20Dedi%2C%20saya%20mengunjungi%20portofolio%20dedibae.my.id%20dan%20ingin%20berdiskusi%20terkait%20kolaborasi."
+                           target="_blank" rel="noopener noreferrer"
+                           class="group flex items-center justify-between w-full py-3 px-4 bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold rounded-xl transition">
+                            <span class="flex items-center gap-3">
+                                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                                <span data-i18n="link_wa">Chat via WhatsApp</span>
+                            </span>
+                            <span class="transition-transform group-hover:translate-x-0.5">→</span>
+                        </a>
+
+                        <!-- Secondary Unified Glass Buttons -->
+                        <a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer"
+                           class="group flex items-center justify-between w-full py-3 px-4 bg-slate-900/70 hover:bg-slate-800 border border-slate-700 hover:border-amber-500/50 text-slate-200 font-medium rounded-xl transition">
+                            <span class="flex items-center gap-3">
+                                <svg class="w-4 h-4 text-sky-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                                <span>Portal TOEFL PBT Prediction</span>
+                            </span>
+                            <span class="text-slate-500 group-hover:text-amber-400 transition">↗</span>
+                        </a>
+
+                        <a href="https://photography.dedibae.my.id/" target="_blank" rel="noopener noreferrer"
+                           class="group flex items-center justify-between w-full py-3 px-4 bg-slate-900/70 hover:bg-slate-800 border border-slate-700 hover:border-amber-500/50 text-slate-200 font-medium rounded-xl transition">
+                            <span class="flex items-center gap-3">
+                                <svg class="w-4 h-4 text-amber-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+                                <span data-i18n="link_photo">Portofolio Fotografi</span>
+                            </span>
+                            <span class="text-slate-500 group-hover:text-amber-400 transition">↗</span>
+                        </a>
+
+                        <!-- PENTING: Ganti URL LinkedIn di bawah dengan URL profil asli Anda (contoh: https://www.linkedin.com/in/dedibae/) -->
+                        <a href="https://www.linkedin.com/in/dedi-bae-79b509108/" target="_blank" rel="noopener noreferrer"
+                           class="group flex items-center justify-between w-full py-3 px-4 bg-slate-900/70 hover:bg-slate-800 border border-slate-700 hover:border-amber-500/50 text-slate-200 font-medium rounded-xl transition">
+                            <span class="flex items-center gap-3">
+                                <svg class="w-4 h-4 text-blue-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                                <span data-i18n="link_linkedin">Terhubung di LinkedIn</span>
+                            </span>
+                            <span class="text-slate-500 group-hover:text-amber-400 transition">↗</span>
+                        </a>
+
+                        <!-- OPSIONAL: Aktifkan tombol ini jika Anda mengunggah file CV PDF (misal ./CV-Dedi.pdf) -->
+                        <!--
+                        <a href="./CV-Dedi.pdf" target="_blank" rel="noopener noreferrer"
+                           class="group flex items-center justify-between w-full py-3 px-4 bg-slate-900/70 hover:bg-slate-800 border border-slate-700 hover:border-amber-500/50 text-slate-200 font-medium rounded-xl transition">
+                            <span class="flex items-center gap-3">
+                                <svg class="w-4 h-4 text-emerald-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                                <span data-i18n="link_cv">Unduh CV Akademik (PDF)</span>
+                            </span>
+                            <span class="text-slate-500 group-hover:text-amber-400 transition">↓</span>
+                        </a>
+                        -->
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="bg-slate-950 text-slate-400 py-8 text-center text-xs border-t border-slate-800">
-        <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+    <footer class="bg-slate-950 text-slate-400 py-8 text-xs border-t border-slate-800/80">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
             <p>© 2026 Dedi — dedibae.my.id. All rights reserved.</p>
-            <p>Dihosting secara mandiri dengan arsitektur web statis modern.</p>
+            <p data-i18n="footer_note">Dihosting secara mandiri dengan arsitektur web statis modern.</p>
         </div>
     </footer>
 
+    <!-- Interactive Scripts: Mobile Menu, ID/EN i18n, Scroll Reveal, Active Nav, Copy Email -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            /* 1. KAMUS BAHASA (ID / EN) */
+            const translations = {
+                id: {
+                    nav_profile: "Profil",
+                    nav_research: "Riset",
+                    nav_projects: "Karya Digital",
+                    nav_publications: "Publikasi",
+                    nav_gallery: "Fotografi",
+                    nav_contact: "Kolaborasi",
+                    nav_cta: "Hubungi Saya",
+                    hero_badge: "EFL Educator • Doctoral Researcher (NDHU, Taiwan)",
+                    hero_title: "Menjembatani Pedagogi Bahasa Inggris & Kecerdasan Buatan.",
+                    hero_desc: 'Selamat datang di ruang digital saya. Saya <strong class="text-slate-900">Dedi</strong>, dosen di sebuah universitas di <strong class="text-slate-900">Palopo</strong> yang saat ini sedang menempuh studi doktoral (S3) di <strong class="text-slate-900">National Dong Hwa University (NDHU), Taiwan</strong>. Fokus utama saya adalah mengeksplorasi pemanfaatan AI generatif berbasis suara untuk membangun kepercayaan diri dan kefasihan berbicara mahasiswa EFL.',
+                    hero_btn_toefl: "Portal TOEFL Prediction",
+                    meta_study_label: "Studi Doktoral",
+                    meta_home_label: "Afiliasi Asal",
+                    meta_home_val: "Universitas di Palopo",
+                    meta_status_label: "Ketersediaan",
+                    meta_status_val: "Terbuka untuk Kolaborasi",
+                    research_eyebrow: "Kepakaran Akademik",
+                    research_title: "Fokus Riset & Kepakaran",
+                    research_subtitle: "Area kajian akademik yang sedang saya kembangkan dalam disertasi doktoral, publikasi, dan praktik pengajaran.",
+                    research_1_desc: 'Pemanfaatan mitra percakapan berbasis AI interaktif (<em>Voice-based LLM</em>) untuk menurunkan kecemasan berbahasa (<em>affective filter</em>) dan meningkatkan kelancaran berbicara mahasiswa tingkat pemula (CEFR A1–A2).',
+                    research_2_desc: 'Integrasi <em>Communicative Language Teaching</em> (CLT) dan <em>Sociocultural Theory</em> dalam merancang interaksi kelas bahasa Inggris yang berpusat pada mahasiswa dan kontekstual.',
+                    research_3_desc: 'Pengembangan perangkat asesmen digital, evaluasi kemahiran bahasa Inggris (<a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="text-amber-700 font-medium hover:underline">TOEFL Prediction</a>), serta pemanfaatan ekosistem digital untuk memperluas akses pendidikan tinggi.',
+                    showcase_eyebrow: "Ekosistem Digital & EdTech",
+                    showcase_title: "Karya & Platform Pembelajaran",
+                    showcase_subtitle: "Selain meneliti, saya membangun perangkat web praktis untuk membantu mahasiswa mempersiapkan standar kemahiran bahasa Inggris secara mandiri.",
+                    toefl_title: "Portal TOEFL PBT Prediction Test",
+                    toefl_desc: "Platform simulasi prediksi TOEFL Paper-Based Test (PBT) berbasis web yang dirancang khusus bagi mahasiswa dan akademisi untuk berlatih menghadapi standar tes kemahiran bahasa Inggris secara terstruktur, cepat, dan mudah diakses.",
+                    toefl_feat_1: "Listening, Structure & Reading",
+                    toefl_feat_2: "Simulasi waktu & estimasi skor",
+                    toefl_feat_3: "Ramah perangkat mobile & desktop",
+                    toefl_feat_4: "Dikembangkan untuk mahasiswa EFL",
+                    toefl_cta: "Buka Portal TOEFL",
+                    toefl_note: "Gratis diakses untuk latihan mandiri",
+                    pub_eyebrow: "Rekam Jejak Ilmiah",
+                    pub_title: "Riset Terkini & Kuliah Tamu",
+                    pub_subtitle: "Catatan proyek penelitian, publikasi ilmiah, dan sesi berbagi akademik.",
+                    pub_all_link: "Lihat daftar lengkap di Google Scholar →",
+                    pub_1_tag: "Disertasi Doktoral • NDHU (2026)",
+                    pub_1_desc: "Studi kuasi-eksperimental metode campuran yang mengevaluasi dampak interaksi percakapan suara berbasis AI terhadap perkembangan keterampilan berbicara mahasiswa EFL di Palopo.",
+                    pub_2_tag: "Kuliah Tamu • Palopo (2026)",
+                    pub_2_meta: "Program Studi Pedagogi",
+                    pub_2_desc: "Kuliah tamu daring bagi mahasiswa Pendidikan di Palopo yang membahas transformasi digital pendidikan tinggi, tata sosial, dan peluang studi lanjut di Taiwan.",
+                    gallery_title: "Lensa & Perjalanan",
+                    gallery_subtitle: "Catatan visual di sela aktivitas riset—dari pesisir timur Hualien hingga sudut jalanan dan lanskap.",
+                    gallery_cta: "Kunjungi Galeri Foto",
+                    photo_1_title: "Pagi di Shoufeng, Hualien",
+                    photo_2_title: "Catatan Riset & Literasi Digital",
+                    photo_3_title: "Jeda di Antara Bab Disertasi",
+                    photo_view: "Lihat ↗",
+                    gallery_banner: 'Ingin melihat koleksi karya fotografi penuh beserta detail lensa dan kategori (<em>Landscape, Street & Urban, Portrait, Taiwan Diaries</em>)?',
+                    gallery_banner_link: "Jelajahi photography.dedibae.my.id →",
+                    contact_eyebrow: "Jejaring & Diskusi",
+                    contact_title: "Mari Berkolaborasi",
+                    contact_desc: 'Terbuka untuk diskusi riset bersama (<em>joint research</em>), undangan kuliah tamu (<em>guest lecture</em>), lokakarya pemanfaatan AI dalam pembelajaran bahasa, maupun jejaring akademik antar-institusi.',
+                    contact_aff_home_label: "Afiliasi Asal:",
+                    contact_aff_home_val: "Universitas di Palopo, Sulawesi Selatan, Indonesia",
+                    contact_aff_study_label: "Afiliasi Studi:",
+                    copy_email: "Salin",
+                    copied_email: "Tersalin!",
+                    quick_links_title: "Tautan Cepat",
+                    link_wa: "Chat via WhatsApp",
+                    link_photo: "Portofolio Fotografi",
+                    link_linkedin: "Terhubung di LinkedIn",
+                    link_cv: "Unduh CV Akademik (PDF)",
+                    footer_note: "Dihosting secara mandiri dengan arsitektur web statis modern."
+                },
+                en: {
+                    nav_profile: "Profile",
+                    nav_research: "Research",
+                    nav_projects: "Digital Works",
+                    nav_publications: "Publications",
+                    nav_gallery: "Photography",
+                    nav_contact: "Collaborate",
+                    nav_cta: "Get in Touch",
+                    hero_badge: "EFL Educator • Doctoral Researcher (NDHU, Taiwan)",
+                    hero_title: "Bridging English Language Pedagogy & Artificial Intelligence.",
+                    hero_desc: 'Welcome to my digital space. I am <strong class="text-slate-900">Dedi</strong>, a university lecturer from <strong class="text-slate-900">Palopo, Indonesia</strong>, currently pursuing my doctoral degree (Ph.D.) at <strong class="text-slate-900">National Dong Hwa University (NDHU), Taiwan</strong>. My research explores voice-based generative AI to cultivate speaking fluency, confidence, and engagement among EFL learners.',
+                    hero_btn_toefl: "TOEFL Prediction Portal",
+                    meta_study_label: "Doctoral Studies",
+                    meta_home_label: "Home Affiliation",
+                    meta_home_val: "University in Palopo",
+                    meta_status_label: "Availability",
+                    meta_status_val: "Open for Collaboration",
+                    research_eyebrow: "Academic Expertise",
+                    research_title: "Research Focus & Interests",
+                    research_subtitle: "Core academic areas I am advancing through my doctoral dissertation, scholarly publications, and teaching practice.",
+                    research_1_desc: 'Leveraging interactive AI conversational partners (<em>Voice-based LLMs</em>) to lower speaking anxiety (<em>affective filter</em>) and strengthen oral fluency among elementary-level university EFL students (CEFR A1–A2).',
+                    research_2_desc: 'Integrating <em>Communicative Language Teaching</em> (CLT) and <em>Sociocultural Theory</em> to design student-centered, contextual, and engaging English language classrooms.',
+                    research_3_desc: 'Developing digital assessment tools, English proficiency simulations (<a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="text-amber-700 font-medium hover:underline">TOEFL Prediction</a>), and web ecosystems to expand higher education accessibility.',
+                    showcase_eyebrow: "Digital Ecosystem & EdTech",
+                    showcase_title: "Featured Learning Platform",
+                    showcase_subtitle: "Beyond academic research, I build practical web tools that empower students to prepare for standardized English proficiency tests independently.",
+                    toefl_title: "TOEFL PBT Prediction Test Portal",
+                    toefl_desc: "A web-based TOEFL Paper-Based Test (PBT) simulation portal tailored for university students and scholars to practice standardized English proficiency assessments in a structured, responsive, and accessible environment.",
+                    toefl_feat_1: "Listening, Structure & Reading",
+                    toefl_feat_2: "Timed simulation & score estimation",
+                    toefl_feat_3: "Mobile & desktop friendly",
+                    toefl_feat_4: "Built specifically for EFL learners",
+                    toefl_cta: "Launch TOEFL Portal",
+                    toefl_note: "Free to access for self-paced practice",
+                    pub_eyebrow: "Scholarly Track Record",
+                    pub_title: "Current Research & Guest Lectures",
+                    pub_subtitle: "Selected ongoing research projects, publications, and academic sharing sessions.",
+                    pub_all_link: "View full list on Google Scholar →",
+                    pub_1_tag: "Doctoral Dissertation • NDHU (2026)",
+                    pub_1_desc: "A mixed-methods quasi-experimental study evaluating the impact of voice-based AI conversational interactions on the speaking development of elementary university EFL students in Palopo.",
+                    pub_2_tag: "Guest Lecture • Palopo (2026)",
+                    pub_2_meta: "Pedagogy Department",
+                    pub_2_desc: "An online guest lecture for undergraduate Education students in Palopo examining higher education digital transformation, academic culture, and study-abroad pathways in Taiwan.",
+                    gallery_title: "Lens & Journeys",
+                    gallery_subtitle: "Visual field notes between research chapters—from Hualien's east coast to street scenes and quiet landscapes.",
+                    gallery_cta: "Visit Photo Gallery",
+                    photo_1_title: "Morning in Shoufeng, Hualien",
+                    photo_2_title: "Research Notes & Digital Literacy",
+                    photo_3_title: "Pauses Between Dissertation Chapters",
+                    photo_view: "View ↗",
+                    gallery_banner: 'Want to explore the full photography collection complete with lens details and categories (<em>Landscape, Street & Urban, Portrait, Taiwan Diaries</em>)?',
+                    gallery_banner_link: "Explore photography.dedibae.my.id →",
+                    contact_eyebrow: "Network & Dialogue",
+                    contact_title: "Let's Collaborate",
+                    contact_desc: 'Open to <em>joint research</em> discussions, <em>guest lecture</em> invitations, workshops on AI integration in language teaching, and cross-institutional academic networking.',
+                    contact_aff_home_label: "Home Affiliation:",
+                    contact_aff_home_val: "University in Palopo, South Sulawesi, Indonesia",
+                    contact_aff_study_label: "Current Institution:",
+                    copy_email: "Copy",
+                    copied_email: "Copied!",
+                    quick_links_title: "Quick Links",
+                    link_wa: "Chat via WhatsApp",
+                    link_photo: "Photography Portfolio",
+                    link_linkedin: "Connect on LinkedIn",
+                    link_cv: "Download Academic CV (PDF)",
+                    footer_note: "Self-hosted on a modern static web architecture."
+                }
+            };
+
+            let currentLang = localStorage.getItem('dedibae_lang') || 'id';
+
+            function applyLanguage(lang) {
+                currentLang = lang;
+                localStorage.setItem('dedibae_lang', lang);
+                document.documentElement.lang = lang;
+
+                const dict = translations[lang];
+                document.querySelectorAll('[data-i18n]').forEach(el => {
+                    const key = el.getAttribute('data-i18n');
+                    if (dict[key]) el.textContent = dict[key];
+                });
+                document.querySelectorAll('[data-i18n-html]').forEach(el => {
+                    const key = el.getAttribute('data-i18n-html');
+                    if (dict[key]) el.innerHTML = dict[key];
+                });
+
+                // Update tombol toggle bahasa
+                document.querySelectorAll('.lang-btn').forEach(btn => {
+                    const isActive = btn.getAttribute('data-lang') === lang;
+                    btn.classList.toggle('bg-white', isActive);
+                    btn.classList.toggle('text-slate-900', isActive);
+                    btn.classList.toggle('shadow-sm', isActive);
+                    btn.classList.toggle('text-slate-500', !isActive);
+                });
+            }
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.addEventListener('click', () => applyLanguage(btn.getAttribute('data-lang')));
+            });
+            applyLanguage(currentLang);
+
+            /* 2. NAVIGASI MOBILE (HAMBURGER MENU) */
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const iconOpen = document.getElementById('icon-open');
+            const iconClose = document.getElementById('icon-close');
+
+            function toggleMobileMenu(forceClose = false) {
+                const isHidden = forceClose ? true : !mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden', isHidden);
+                iconOpen.classList.toggle('hidden', !isHidden);
+                iconClose.classList.toggle('hidden', isHidden);
+                mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+            }
+
+            mobileMenuBtn.addEventListener('click', () => toggleMobileMenu(false));
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => toggleMobileMenu(true));
+            });
+
+            /* 3. ANIMASI SCROLL REVEAL */
+            const revealEls = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                const revealObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('active');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+
+                revealEls.forEach(el => revealObserver.observe(el));
+            } else {
+                revealEls.forEach(el => el.classList.add('active'));
+            }
+
+            /* 4. HIGHLIGHT LINK NAVBAR AKTIF SAAT SCROLL */
+            const sections = document.querySelectorAll('main section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            if ('IntersectionObserver' in window) {
+                const navObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const id = entry.target.getAttribute('id');
+                            navLinks.forEach(link => {
+                                const isMatch = link.getAttribute('href') === `#${id}`;
+                                link.classList.toggle('text-amber-700', isMatch);
+                                link.classList.toggle('font-semibold', isMatch);
+                            });
+                        }
+                    });
+                }, { rootMargin: '-30% 0px -60% 0px' });
+
+                sections.forEach(sec => navObserver.observe(sec));
+            }
+
+            /* 5. SALIN EMAIL INTERAKTIF */
+            const copyBtn = document.getElementById('copy-email-btn');
+            const copyText = document.getElementById('copy-email-text');
+
+            copyBtn.addEventListener('click', async () => {
+                try {
+                    await navigator.clipboard.writeText('dedibae85@gmail.com');
+                    copyText.textContent = translations[currentLang].copied_email;
+                    copyBtn.classList.add('border-emerald-400', 'text-emerald-300');
+                    setTimeout(() => {
+                        copyText.textContent = translations[currentLang].copy_email;
+                        copyBtn.classList.remove('border-emerald-400', 'text-emerald-300');
+                    }, 2000);
+                } catch {
+                    window.location.href = 'mailto:dedibae85@gmail.com';
+                }
+            });
+        });
+    </script>
 </body>
 </html>
