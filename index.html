@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dedi | Academic & Personal Portfolio — dedibae.my.id</title>
+    <link rel="canonical" href="https://dedibae.my.id/">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0F172A">
+    <meta name="author" content="Dedi">
     <meta name="description" content="Portofolio Akademik dan Personal Dedi — Dosen di Palopo & Peneliti Doktoral di National Dong Hwa University (NDHU), Taiwan. Fokus pada AI dalam pembelajaran bahasa Inggris (EFL), EdTech, dan fotografi.">
 
     <!-- Favicon SVG -->
@@ -21,6 +25,27 @@
     <meta name="twitter:title" content="Dedi | EFL Educator & Doctoral Researcher (NDHU, Taiwan)">
     <meta name="twitter:description" content="Portofolio akademik, riset AI untuk pembelajaran bahasa Inggris, portal TOEFL Prediction, dan fotografi.">
     <meta name="twitter:image" content="https://dedibae.my.id/dediphoto.jpeg">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Dedi",
+      "url": "https://dedibae.my.id/",
+      "image": "https://dedibae.my.id/dediphoto.jpeg",
+      "jobTitle": "EFL Educator and Doctoral Researcher",
+      "affiliation": [
+        {"@type": "CollegeOrUniversity", "name": "National Dong Hwa University", "address": {"@type": "PostalAddress", "addressLocality": "Hualien", "addressCountry": "TW"}}
+      ],
+      "knowsAbout": ["AI-assisted speaking practice", "EFL pedagogy", "Technology-enhanced learning", "Photography"],
+      "sameAs": [
+        "https://scholar.google.com/citations?user=ak1FSVkAAAAJ&hl=en",
+        "https://orcid.org/0009-0005-9049-858X",
+        "https://www.linkedin.com/in/dedi-bae-79b509108/",
+        "https://www.instagram.com/dbae_photostory/"
+      ]
+    }
+    </script>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,9 +94,11 @@
                 transition: none;
             }
         }
+            :focus-visible { outline: 3px solid #F59E0B; outline-offset: 2px; border-radius: 4px; }
     </style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-100 selection:text-amber-900">
+    <a href="#profil" class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:bg-slate-900 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:m-3 text-sm font-semibold">Lewati ke konten utama</a>
 
     <!-- Navbar -->
     <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
@@ -215,7 +242,7 @@
                         <!-- Subtle decorative offset frame -->
                         <div class="absolute -inset-2 rounded-2xl bg-gradient-to-tr from-amber-200/70 via-slate-200/40 to-transparent -z-10 rotate-2 group-hover:rotate-1 transition duration-500"></div>
                         <div class="relative w-64 h-80 sm:w-72 sm:h-96 rounded-2xl overflow-hidden shadow-xl border-4 border-white bg-slate-900">
-                            <img src="./dediphoto.jpeg" alt="Dedi — Dosen di Palopo & Peneliti Doktoral NDHU Taiwan" class="w-full h-full object-cover object-top">
+                            <img src="./dediphoto.jpeg" alt="Dedi — Dosen di Palopo & Peneliti Doktoral NDHU Taiwan" width="900" height="1600" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-top">
                             <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950/95 via-slate-950/60 to-transparent p-4 text-white text-center">
                                 <p class="text-sm font-semibold tracking-wide">Dedi</p>
                                 <p class="text-[11px] text-slate-300 mt-0.5">Hualien, Taiwan • Palopo, Indonesia</p>
@@ -313,7 +340,7 @@
                                 <span data-i18n="toefl_cta">Buka Portal TOEFL</span>
                                 <span>↗</span>
                             </a>
-                            <span class="text-xs text-slate-400" data-i18n="toefl_note">Gratis diakses untuk latihan mandiri</span>
+                            <span class="text-xs text-slate-400" data-i18n="toefl_note">Akses peserta terdaftar dengan token ujian</span>
                         </div>
                     </div>
 
@@ -373,6 +400,27 @@
                         </div>
                     </div>
                 </div>
+                <!-- Ekosistem digital lain -->
+                <div class="grid md:grid-cols-3 gap-6 mt-8">
+                    <a href="https://edu.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="reveal group block rounded-2xl bg-slate-800/70 border border-slate-700/80 p-6 hover:border-amber-500/60 transition">
+                        <p class="text-[11px] font-mono text-amber-400 mb-2">edu.dedibae.my.id</p>
+                        <h3 class="font-serif text-xl font-bold text-white mb-2">Dedi EduHub</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed" data-i18n="eco_eduhub_desc">Portal perkuliahan multi-kelas: presensi, materi, tugas, ujian CBT, nilai, dan RPS untuk mahasiswa.</p>
+                        <span class="inline-block mt-4 text-sm font-semibold text-amber-400 group-hover:underline" data-i18n="eco_visit">Kunjungi ↗</span>
+                    </a>
+                    <a href="https://mengaji.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="reveal group block rounded-2xl bg-slate-800/70 border border-slate-700/80 p-6 hover:border-amber-500/60 transition">
+                        <p class="text-[11px] font-mono text-amber-400 mb-2">mengaji.dedibae.my.id</p>
+                        <h3 class="font-serif text-xl font-bold text-white mb-2" data-i18n="eco_mengaji_title">Belajar Al-Qur'an</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed" data-i18n="eco_mengaji_desc">Aplikasi belajar Al-Qur'an lengkap 114 surah dengan transliterasi, terjemahan, audio per ayat, dan hafalan Juz 30.</p>
+                        <span class="inline-block mt-4 text-sm font-semibold text-amber-400 group-hover:underline" data-i18n="eco_visit">Kunjungi ↗</span>
+                    </a>
+                    <a href="https://photography.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="reveal group block rounded-2xl bg-slate-800/70 border border-slate-700/80 p-6 hover:border-amber-500/60 transition">
+                        <p class="text-[11px] font-mono text-amber-400 mb-2">photography.dedibae.my.id</p>
+                        <h3 class="font-serif text-xl font-bold text-white mb-2" data-i18n="eco_photo_title">Portofolio Fotografi</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed" data-i18n="eco_photo_desc">Jurnal visual @dbae_photostory: lanskap, jalanan, potret, dan catatan perjalanan di Taiwan.</p>
+                        <span class="inline-block mt-4 text-sm font-semibold text-amber-400 group-hover:underline" data-i18n="eco_visit">Kunjungi ↗</span>
+                    </a>
+                </div>
             </div>
         </section>
 
@@ -401,10 +449,10 @@
                             <span class="text-xs font-medium text-slate-500">Convergent Parallel Mixed-Methods</span>
                         </div>
                         <h3 class="text-lg font-bold text-slate-900 leading-snug">
-                            ChatGPT as an Interactive Voice Conversational Partner for Speaking Fluency, Confidence, and Classroom Engagement among Elementary University EFL Students
+                            ChatGPT Voice as a Conversational Partner in Speaking Practice: Effects on Speaking Fluency, Confidence, and Classroom Engagement among University EFL Students in Palopo, South Sulawesi, Indonesia
                         </h3>
                         <p class="text-sm text-slate-600 mt-2.5 leading-relaxed" data-i18n="pub_1_desc">
-                            Studi kuasi-eksperimental metode campuran yang mengevaluasi dampak interaksi percakapan suara berbasis AI terhadap perkembangan keterampilan berbicara mahasiswa EFL di Palopo.
+                            Penelitian metode campuran convergent parallel dengan intervensi 8 minggu yang mengevaluasi pengaruh latihan berbicara berbantuan ChatGPT Voice terhadap kefasihan, kepercayaan diri, dan keterlibatan kelas mahasiswa EFL di Palopo.
                         </p>
                     </article>
 
@@ -450,45 +498,45 @@
                 </a>
             </div>
 
-            <!-- CATATAN: Ganti URL src di bawah dengan 3 foto asli terbaik Anda (disarankan format .webp < 150 KB) -->
+            <!-- Galeri: foto asli kampus NDHU oleh Dedi (@dbae_photostory), WebP 900x600 -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer" class="reveal group relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] shadow-sm block">
-                    <img src="https://images.unsplash.com/photo-1552993873-0dd1110e025f?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Pagi di Shoufeng, Hualien" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <img src="./foto-ndhu-1.webp" width="900" height="600" loading="lazy" decoding="async" alt="Lapangan hijau dan gedung kampus National Dong Hwa University, Hualien" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-slate-950/60 backdrop-blur-sm text-[10px] font-mono text-slate-200 opacity-0 group-hover:opacity-100 transition">
-                        Hualien • Taiwan
+                        NDHU • Hualien
                     </span>
                     <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4 text-white flex items-end justify-between">
                         <div>
-                            <p class="text-sm font-medium" data-i18n="photo_1_title">Pagi di Shoufeng, Hualien</p>
-                            <p class="text-xs text-slate-300">Taiwan Diaries</p>
+                            <p class="text-sm font-medium" data-i18n="photo_1_title">Lapangan Hijau NDHU</p>
+                            <p class="text-xs text-slate-300">National Dong Hwa University</p>
                         </div>
                         <span class="text-xs text-amber-300 opacity-0 group-hover:opacity-100 transition" data-i18n="photo_view">Lihat ↗</span>
                     </div>
                 </a>
 
                 <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer" class="reveal group relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] shadow-sm block">
-                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Catatan Riset & Literasi Digital" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <img src="./foto-ndhu-2.webp" width="900" height="600" loading="lazy" decoding="async" alt="Menara kaca dan pohon palem di kampus National Dong Hwa University" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-slate-950/60 backdrop-blur-sm text-[10px] font-mono text-slate-200 opacity-0 group-hover:opacity-100 transition">
-                        Street • Urban
+                        NDHU • Hualien
                     </span>
                     <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4 text-white flex items-end justify-between">
                         <div>
-                            <p class="text-sm font-medium" data-i18n="photo_2_title">Catatan Riset & Literasi Digital</p>
-                            <p class="text-xs text-slate-300">Street & Urban</p>
+                            <p class="text-sm font-medium" data-i18n="photo_2_title">Menara Kaca &amp; Palem</p>
+                            <p class="text-xs text-slate-300">National Dong Hwa University</p>
                         </div>
                         <span class="text-xs text-amber-300 opacity-0 group-hover:opacity-100 transition" data-i18n="photo_view">Lihat ↗</span>
                     </div>
                 </a>
 
                 <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer" class="reveal group relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] shadow-sm block">
-                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Jeda di Antara Bab Disertasi" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <img src="./foto-ndhu-3.webp" width="900" height="600" loading="lazy" decoding="async" alt="Jalan pepohonan dan sepeda di kampus National Dong Hwa University" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-slate-950/60 backdrop-blur-sm text-[10px] font-mono text-slate-200 opacity-0 group-hover:opacity-100 transition">
-                        Landscape • Nature
+                        NDHU • Hualien
                     </span>
                     <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4 text-white flex items-end justify-between">
                         <div>
-                            <p class="text-sm font-medium" data-i18n="photo_3_title">Jeda di Antara Bab Disertasi</p>
-                            <p class="text-xs text-slate-300">Landscape</p>
+                            <p class="text-sm font-medium" data-i18n="photo_3_title">Jalan Pepohonan Kampus</p>
+                            <p class="text-xs text-slate-300">National Dong Hwa University</p>
                         </div>
                         <span class="text-xs text-amber-300 opacity-0 group-hover:opacity-100 transition" data-i18n="photo_view">Lihat ↗</span>
                     </div>
@@ -596,7 +644,7 @@
     <!-- Footer -->
     <footer class="bg-slate-950 text-slate-400 py-8 text-xs border-t border-slate-800/80">
         <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
-            <p>© 2026 Dedi — dedibae.my.id. All rights reserved.</p>
+            <p>© <span id="year">2026</span> Dedi — dedibae.my.id. All rights reserved.</p>
             <p data-i18n="footer_note">Dihosting secara mandiri dengan arsitektur web statis modern.</p>
         </div>
     </footer>
@@ -604,6 +652,7 @@
     <!-- Interactive Scripts: Mobile Menu, ID/EN i18n, Scroll Reveal, Active Nav, Copy Email -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('year').textContent = new Date().getFullYear();
             /* 1. KAMUS BAHASA (ID / EN) */
             const translations = {
                 id: {
@@ -639,22 +688,28 @@
                     toefl_feat_3: "Ramah perangkat mobile & desktop",
                     toefl_feat_4: "Dikembangkan untuk mahasiswa EFL",
                     toefl_cta: "Buka Portal TOEFL",
-                    toefl_note: "Gratis diakses untuk latihan mandiri",
+                    toefl_note: "Akses peserta terdaftar dengan token ujian",
+                    eco_eduhub_desc: "Portal perkuliahan multi-kelas: presensi, materi, tugas, ujian CBT, nilai, dan RPS untuk mahasiswa.",
+                    eco_mengaji_title: "Belajar Al-Qur'an",
+                    eco_mengaji_desc: "Aplikasi belajar Al-Qur'an lengkap 114 surah dengan transliterasi, terjemahan, audio per ayat, dan hafalan Juz 30.",
+                    eco_photo_title: "Portofolio Fotografi",
+                    eco_photo_desc: "Jurnal visual @dbae_photostory: lanskap, jalanan, potret, dan catatan perjalanan di Taiwan.",
+                    eco_visit: "Kunjungi ↗",
                     pub_eyebrow: "Rekam Jejak Ilmiah",
                     pub_title: "Riset Terkini & Kuliah Tamu",
                     pub_subtitle: "Catatan proyek penelitian, publikasi ilmiah, dan sesi berbagi akademik.",
                     pub_all_link: "Lihat daftar lengkap di Google Scholar →",
                     pub_1_tag: "Disertasi Doktoral • NDHU (2026)",
-                    pub_1_desc: "Studi kuasi-eksperimental metode campuran yang mengevaluasi dampak interaksi percakapan suara berbasis AI terhadap perkembangan keterampilan berbicara mahasiswa EFL di Palopo.",
+                    pub_1_desc: "Penelitian metode campuran convergent parallel dengan intervensi 8 minggu yang mengevaluasi pengaruh latihan berbicara berbantuan ChatGPT Voice terhadap kefasihan, kepercayaan diri, dan keterlibatan kelas mahasiswa EFL di Palopo.",
                     pub_2_tag: "Kuliah Tamu • Palopo (2026)",
                     pub_2_meta: "Program Studi Pedagogi",
                     pub_2_desc: "Kuliah tamu daring bagi mahasiswa Pendidikan di Palopo yang membahas transformasi digital pendidikan tinggi, tata sosial, dan peluang studi lanjut di Taiwan.",
                     gallery_title: "Lensa & Perjalanan",
                     gallery_subtitle: "Catatan visual di sela aktivitas riset—dari pesisir timur Hualien hingga sudut jalanan dan lanskap.",
                     gallery_cta: "Kunjungi Galeri Foto",
-                    photo_1_title: "Pagi di Shoufeng, Hualien",
-                    photo_2_title: "Catatan Riset & Literasi Digital",
-                    photo_3_title: "Jeda di Antara Bab Disertasi",
+                    photo_1_title: "Lapangan Hijau NDHU",
+                    photo_2_title: "Menara Kaca & Palem",
+                    photo_3_title: "Jalan Pepohonan Kampus",
                     photo_view: "Lihat ↗",
                     gallery_banner: 'Ingin melihat koleksi karya fotografi penuh beserta detail lensa dan kategori (<em>Landscape, Street & Urban, Portrait, Taiwan Diaries</em>)?',
                     gallery_banner_link: "Jelajahi photography.dedibae.my.id →",
@@ -706,22 +761,28 @@
                     toefl_feat_3: "Mobile & desktop friendly",
                     toefl_feat_4: "Built specifically for EFL learners",
                     toefl_cta: "Launch TOEFL Portal",
-                    toefl_note: "Free to access for self-paced practice",
+                    toefl_note: "Access for registered participants with a test token",
+                    eco_eduhub_desc: "A multi-class course portal: attendance, materials, assignments, CBT exams, grades, and course plans (RPS) for students.",
+                    eco_mengaji_title: "Learn the Qur'an",
+                    eco_mengaji_desc: "A complete Qur'an learning app with 114 surahs, transliteration, translation, per-ayah audio, and Juz 30 memorisation.",
+                    eco_photo_title: "Photography Portfolio",
+                    eco_photo_desc: "The @dbae_photostory visual journal: landscapes, street scenes, portraits, and Taiwan travel notes.",
+                    eco_visit: "Visit ↗",
                     pub_eyebrow: "Scholarly Track Record",
                     pub_title: "Current Research & Guest Lectures",
                     pub_subtitle: "Selected ongoing research projects, publications, and academic sharing sessions.",
                     pub_all_link: "View full list on Google Scholar →",
                     pub_1_tag: "Doctoral Dissertation • NDHU (2026)",
-                    pub_1_desc: "A mixed-methods quasi-experimental study evaluating the impact of voice-based AI conversational interactions on the speaking development of elementary university EFL students in Palopo.",
+                    pub_1_desc: "A convergent parallel mixed-methods study with an 8-week intervention evaluating the effects of ChatGPT Voice speaking practice on fluency, confidence, and classroom engagement among university EFL students in Palopo.",
                     pub_2_tag: "Guest Lecture • Palopo (2026)",
                     pub_2_meta: "Pedagogy Department",
                     pub_2_desc: "An online guest lecture for undergraduate Education students in Palopo examining higher education digital transformation, academic culture, and study-abroad pathways in Taiwan.",
                     gallery_title: "Lens & Journeys",
                     gallery_subtitle: "Visual field notes between research chapters—from Hualien's east coast to street scenes and quiet landscapes.",
                     gallery_cta: "Visit Photo Gallery",
-                    photo_1_title: "Morning in Shoufeng, Hualien",
-                    photo_2_title: "Research Notes & Digital Literacy",
-                    photo_3_title: "Pauses Between Dissertation Chapters",
+                    photo_1_title: "The NDHU Green Lawn",
+                    photo_2_title: "Glass Tower & Palms",
+                    photo_3_title: "Tree-Lined Campus Path",
                     photo_view: "View ↗",
                     gallery_banner: 'Want to explore the full photography collection complete with lens details and categories (<em>Landscape, Street & Urban, Portrait, Taiwan Diaries</em>)?',
                     gallery_banner_link: "Explore photography.dedibae.my.id →",
