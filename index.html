@@ -139,6 +139,20 @@
   .diss .stat .big{font-family:var(--serif);font-size:6.2rem;line-height:1;font-weight:600;color:#f0d9a8}
   .diss .stat .cap{font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(238,243,236,.8);margin-top:6px}
 
+  /* publications */
+  .pubs{margin-top:16px;background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:40px 44px}
+  .pubs-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:8px}
+  .pubs-head h3{margin:0;font-family:var(--serif);font-size:1.7rem;font-weight:600}
+  .pubs-head .stats{color:var(--ink-soft);font-size:.9rem}
+  .pubs-head .stats strong{color:var(--teal)}
+  .pub{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .pub:last-of-type{border-bottom:0}
+  .pub .yr{font-family:var(--serif);font-style:italic;color:var(--terra);font-size:1.1rem;padding-top:2px}
+  .pub h4{margin:0;font-family:var(--serif);font-size:1.18rem;font-weight:600;line-height:1.35}
+  .pub p{margin:5px 0 0;color:var(--ink-soft);font-size:.9rem}
+  .pubs .all{display:inline-flex;gap:8px;margin-top:20px;font-weight:700;color:var(--teal);text-decoration:none}
+  .pubs .all:hover{text-decoration:underline}
+
   /* platform */
   .featured{display:grid;grid-template-columns:1.15fr 1fr;border-radius:26px;overflow:hidden;text-decoration:none;
     background:var(--ink);color:#f5eedd}
@@ -221,6 +235,8 @@
     section{padding-top:64px}
     .cards3,.lens{grid-template-columns:1fr}
     .diss{grid-template-columns:1fr;padding:34px 26px;gap:22px}
+    .pubs{padding:30px 24px}
+    .pub{grid-template-columns:52px 1fr;gap:12px}
     .diss .stat{text-align:left;padding:0}
     .diss .stat .big{font-size:4.4rem}
     .featured{grid-template-columns:1fr}
@@ -323,23 +339,23 @@
       <div class="sec-head">
         <span class="no">01</span>
         <h2 data-id="Fokus Riset" data-en="Research Focus">Fokus Riset</h2>
-        <p data-id="Tiga jalur yang saling terhubung: teknologi suara, pedagogi EFL, dan pembelajaran yang diperkuat teknologi." data-en="Three connected threads: voice technology, EFL pedagogy, and technology-enhanced learning.">Tiga jalur yang saling terhubung: teknologi suara, pedagogi EFL, dan pembelajaran yang diperkuat teknologi.</p>
+        <p data-id="Dari disertasi hingga publikasi: AI untuk pembelajaran bahasa Inggris, kesiapan guru menghadapi AI, dan literasi dalam konteks lokal Indonesia." data-en="From dissertation to publications: AI for English language learning, teacher readiness for AI, and literacy in local Indonesian contexts.">Dari disertasi hingga publikasi: AI untuk pembelajaran bahasa Inggris, kesiapan guru menghadapi AI, dan literasi dalam konteks lokal Indonesia.</p>
       </div>
       <div class="cards3">
         <article class="rcard">
           <div class="rule"></div>
-          <h3>AI-Assisted Speaking Practice</h3>
-          <p data-id="Mitra percakapan AI berbasis suara sebagai ruang latihan speaking yang aman dan berulang, sebelum mahasiswa tampil di depan kelas." data-en="Voice-based AI conversational partners as a safe, repeatable space to practise speaking before performing in front of the class.">Mitra percakapan AI berbasis suara sebagai ruang latihan speaking yang aman dan berulang, sebelum mahasiswa tampil di depan kelas.</p>
+          <h3>AI in EFL &amp; Speaking Practice</h3>
+          <p data-id="Mitra percakapan AI berbasis suara untuk latihan speaking, serta persepsi dan kesiapan guru EFL menghadapi AI generatif di kelas." data-en="Voice-based AI conversational partners for speaking practice, and EFL teachers’ perceptions and readiness for generative AI in the classroom.">Mitra percakapan AI berbasis suara untuk latihan speaking, serta persepsi dan kesiapan guru EFL menghadapi AI generatif di kelas.</p>
         </article>
         <article class="rcard">
           <div class="rule"></div>
-          <h3>EFL Pedagogy &amp; Engagement</h3>
-          <p data-id="Bagaimana kelancaran, kepercayaan diri, dan keterlibatan kelas tumbuh bersama ketika latihan speaking dirancang dengan sengaja." data-en="How fluency, confidence, and classroom engagement grow together when speaking practice is designed deliberately.">Bagaimana kelancaran, kepercayaan diri, dan keterlibatan kelas tumbuh bersama ketika latihan speaking dirancang dengan sengaja.</p>
+          <h3>Generative AI &amp; EdTech Research</h3>
+          <p data-id="AI generatif untuk riset teknologi pendidikan — dari analisis data kualitatif berbantuan LLM hingga pembelajaran daring dan gamifikasi." data-en="Generative AI for educational-technology research — from LLM-assisted qualitative data analysis to online and gamified learning.">AI generatif untuk riset teknologi pendidikan — dari analisis data kualitatif berbantuan LLM hingga pembelajaran daring dan gamifikasi.</p>
         </article>
         <article class="rcard">
           <div class="rule"></div>
-          <h3>Technology-Enhanced Learning</h3>
-          <p data-id="Merancang dan membangun platform belajar digital yang benar-benar dipakai mahasiswa — dari tes TOEFL hingga portal kelas." data-en="Designing and building digital learning platforms students actually use — from TOEFL tests to class portals.">Merancang dan membangun platform belajar digital yang benar-benar dipakai mahasiswa — dari tes TOEFL hingga portal kelas.</p>
+          <h3>Language, Literacy &amp; Local Contexts</h3>
+          <p data-id="Hambatan membaca bahasa Inggris, pendidikan bilingual, strategi belajar grammar, dan bahasa dalam budaya lokal Sulawesi." data-en="English reading barriers, bilingual education, grammar learning strategies, and language in local Sulawesi culture.">Hambatan membaca bahasa Inggris, pendidikan bilingual, strategi belajar grammar, dan bahasa dalam budaya lokal Sulawesi.</p>
         </article>
       </div>
 
@@ -357,6 +373,49 @@
           <div class="big">8</div>
           <div class="cap" data-id="Minggu Intervensi" data-en="Weeks of Intervention">Minggu Intervensi</div>
         </div>
+      </div>
+
+      <div class="pubs">
+        <div class="pubs-head">
+          <h3 data-id="Publikasi Pilihan" data-en="Selected Publications">Publikasi Pilihan</h3>
+          <p class="stats" data-id="13 publikasi tercatat di ResearchGate · 2.656 reads · 31 sitasi (Desember 2026)" data-en="13 publications listed on ResearchGate · 2,656 reads · 31 citations (December 2026)">13 publikasi tercatat di ResearchGate · 2.656 reads · 31 sitasi (Desember 2026)</p>
+        </div>
+        <article class="pub">
+          <span class="yr">2026</span>
+          <div>
+            <h4>Ready for AI? A Systematic Review of EFL Teacher Perceptions and Professional Development in Asia</h4>
+            <p>Dedi Aco · <em>Synergy Education: Journal of Multidisciplinary Language and Social Sciences</em></p>
+          </div>
+        </article>
+        <article class="pub">
+          <span class="yr">2026</span>
+          <div>
+            <h4>The Role of Generative AI in Advancing Educational Technology Research: A Systematic Review of Qualitative Data Analysis Methods</h4>
+            <p>Dedi Aco, Ming-Chou Liu &amp; Harmita Sari · <em>Edcomtech Jurnal Kajian Teknologi Pendidikan</em></p>
+          </div>
+        </article>
+        <article class="pub">
+          <span class="yr">2026</span>
+          <div>
+            <h4>Exploring English Reading Barriers: A Teacher’s Perspective from a Remote Elementary School</h4>
+            <p>Jessica Angeline De Eloisa Tobing, Dedi Aco &amp; Harmita Sari · <em>Jurnal Onoma Pendidikan Bahasa dan Sastra</em></p>
+          </div>
+        </article>
+        <article class="pub">
+          <span class="yr">2025</span>
+          <div>
+            <h4>The Shifting Role of the Teacher: A Systematic Review of Teacher Perceptions and Practices with AI in EFL Education</h4>
+            <p>Dedi Aco, Ming Chou Liu &amp; Harmita Sari · <em>Jurnal Riset dan Inovasi Pembelajaran</em></p>
+          </div>
+        </article>
+        <article class="pub">
+          <span class="yr">2025</span>
+          <div>
+            <h4>The Effect of Gamified Learning on Students’ Motivation and Vocabulary Retention</h4>
+            <p>Dedi Aco &amp; Edi Suwandi · <em>Journal of Research in English Language Teaching and Linguistics</em></p>
+          </div>
+        </article>
+        <a class="all" href="https://www.researchgate.net/profile/Dedi-Aco" target="_blank" rel="noopener"><span data-id="Lihat semua publikasi di ResearchGate" data-en="See all publications on ResearchGate">Lihat semua publikasi di ResearchGate</span><span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>
