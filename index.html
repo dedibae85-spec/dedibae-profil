@@ -284,7 +284,7 @@
       <div class="cta-row">
         <a class="btn btn-solid" href="#kontak" data-id="Mari Berkolaborasi" data-en="Let's Collaborate">Mari Berkolaborasi</a>
         <a class="btn btn-ghost" href="#platform" data-id="Lihat Platform ↓" data-en="Explore Platforms ↓">Lihat Platform ↓</a>
-        <a class="btn btn-ghost" href="CV-Dedi-Aco.pdf" download data-id="Unduh CV (PDF) ↓" data-en="Download CV (PDF) ↓">Unduh CV (PDF) ↓</a>
+        <a class="btn btn-ghost cv-link" href="CV-Dedi-Aco.pdf" download data-id="Unduh CV (PDF) ↓" data-en="Download CV (PDF) ↓">Unduh CV (PDF) ↓</a>
       </div>
 
       <!-- TRIPTYCH -->
@@ -495,9 +495,9 @@
         </div>
         <div class="profiles">
           <h3 data-id="Profil Akademik" data-en="Academic Profiles">Profil Akademik</h3>
-          <p data-id="Publikasi dan identitas peneliti saya tercatat di tiga profil resmi berikut." data-en="My publications and researcher identity are recorded in these three official profiles.">Publikasi dan identitas peneliti saya tercatat di tiga profil resmi berikut.</p>
-          <a href="CV-Dedi-Aco.pdf" download>
-            <span>CV Akademik (PDF)<small data-id="2 halaman · diperbarui Desember 2026" data-en="2 pages · updated December 2026">2 halaman · diperbarui Desember 2026</small></span><span aria-hidden="true">↓</span>
+          <p data-id="CV serta publikasi dan identitas peneliti saya tercatat pada tautan resmi berikut." data-en="My CV, publications, and researcher identity are recorded in these official links.">CV serta publikasi dan identitas peneliti saya tercatat pada tautan resmi berikut.</p>
+          <a class="cv-link" href="CV-Dedi-Aco.pdf" download>
+            <span><span data-id="CV Akademik (PDF)" data-en="Academic CV (PDF)">CV Akademik (PDF)</span><small data-id="2 halaman · diperbarui Desember 2026" data-en="2 pages · updated December 2026">2 halaman · diperbarui Desember 2026</small></span><span aria-hidden="true">↓</span>
           </a>
           <a href="https://scholar.google.com/citations?user=ak1FSVkAAAAJ&hl=en" target="_blank" rel="noopener">
             <span>Google Scholar<small data-id="Publikasi &amp; sitasi" data-en="Publications &amp; citations">Publikasi &amp; sitasi</small></span><span aria-hidden="true">↗</span>
@@ -578,6 +578,10 @@
       var nodes = document.querySelectorAll('[data-id][data-en]');
       for (var i = 0; i < nodes.length; i++) {
         nodes[i].textContent = nodes[i].getAttribute('data-' + lang);
+      }
+      var cvLinks = document.querySelectorAll('.cv-link');
+      for (var k = 0; k < cvLinks.length; k++) {
+        cvLinks[k].href = lang === 'en' ? 'CV-Dedi-Aco-EN.pdf' : 'CV-Dedi-Aco.pdf';
       }
       var imgs = document.querySelectorAll('[data-alt-id][data-alt-en]');
       for (var j = 0; j < imgs.length; j++) {
