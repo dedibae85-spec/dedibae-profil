@@ -1,915 +1,527 @@
-<!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<!doctype html>
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dedi | Academic & Personal Portfolio — dedibae.my.id</title>
-    <link rel="canonical" href="https://dedibae.my.id/">
-    <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#0F172A">
-    <meta name="author" content="Dedi">
-    <meta name="description" content="Portofolio Akademik dan Personal Dedi — Dosen di Palopo & Peneliti Doktoral di National Dong Hwa University (NDHU), Taiwan. Fokus pada AI dalam pembelajaran bahasa Inggris (EFL), EdTech, dan fotografi.">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Dedi Aco — EFL educator and doctoral researcher at National Dong Hwa University, Taiwan. Researcher, Educator & Builder, Photographer: AI-assisted speaking practice, learning platforms, and visual stories from Palopo to Taiwan." />
+<link rel="canonical" href="https://dedibae.my.id/" />
+<meta property="og:type" content="profile" />
+<meta property="og:site_name" content="dedibae.my.id" />
+<meta property="og:title" content="Dedi Aco — Researcher, Educator & Builder, Photographer" />
+<meta property="og:description" content="Menjembatani pedagogi bahasa Inggris & kecerdasan buatan — riset AI voice, platform pembelajaran, dan jurnal visual dari Palopo ke Taiwan." />
+<meta property="og:url" content="https://dedibae.my.id/" />
+<meta property="og:image" content="https://dedibae.my.id/dediphoto.jpeg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Dedi Aco — Researcher, Educator & Builder, Photographer" />
+<meta name="twitter:description" content="EFL educator and doctoral researcher at NDHU, Taiwan, building learning platforms and telling visual stories." />
+<meta name="twitter:image" content="https://dedibae.my.id/dediphoto.jpeg" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Dedi Aco","url":"https://dedibae.my.id/","image":"https://dedibae.my.id/dediphoto.jpeg","jobTitle":"EFL Educator and Doctoral Researcher","affiliation":[{"@type":"CollegeOrUniversity","name":"National Dong Hwa University"},{"@type":"CollegeOrUniversity","name":"Universitas di Palopo"}],"sameAs":["https://scholar.google.com/citations?user=ak1FSVkAAAAJ&hl=en","https://orcid.org/0009-0005-9049-858X","https://www.linkedin.com/in/dedi-bae-79b509108/","https://photography.dedibae.my.id/"]}
+</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d4f49'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' fill='%23f7f1e5' font-family='Georgia,serif' font-size='56' font-weight='bold'>D</text></svg>" />
+<title>Dedi Aco — Researcher, Educator & Builder, Photographer | dedibae.my.id</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f7f1e5; --cream-2:#efe5d2; --paper:#fffdf7;
+    --ink:#1d2622; --ink-soft:#47544d;
+    --teal:#0d4f49; --teal-deep:#09332f; --terra:#bc5633; --gold:#c39a3f;
+    --line:rgba(29,38,34,.16);
+    --serif:"Newsreader",Georgia,serif;
+    --sans:"Archivo",-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.6;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  button{min-height:2.25rem;font-family:inherit;cursor:pointer}
 
-    <!-- Favicon SVG -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230F172A'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' fill='%23F59E0B' font-family='Georgia,serif' font-size='56' font-weight='bold'>D</text></svg>">
+  
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:50;background:rgba(247,241,229,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .head-in{display:flex;align-items:center;gap:20px;padding:14px 24px;max-width:1180px;margin:0 auto}
+  .brand{font-weight:900;letter-spacing:.18em;font-size:.95rem;text-decoration:none;white-space:nowrap}
+  .brand span{color:var(--terra)}
+  nav{display:flex;gap:4px;margin-left:auto}
+  nav a{text-decoration:none;font-size:.86rem;font-weight:600;padding:8px 12px;border-radius:999px;color:var(--ink-soft)}
+  nav a:hover{background:var(--cream-2);color:var(--ink)}
+  .lang{display:flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;flex:none}
+  .lang button{border:0;background:transparent;padding:6px 14px;font-weight:700;font-size:.8rem;letter-spacing:.06em;color:var(--ink-soft)}
+  .lang button.active{background:var(--teal);color:#fff}
 
-    <!-- Open Graph / Social Media Preview -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://dedibae.my.id/">
-    <meta property="og:title" content="Dedi | EFL Educator & Doctoral Researcher (NDHU, Taiwan)">
-    <meta property="og:description" content="Menjembatani pedagogi bahasa Inggris dan kecerdasan buatan. Portofolio riset, portal TOEFL PBT Prediction, dan jurnal fotografi.">
-    <meta property="og:image" content="https://dedibae.my.id/dediphoto.jpeg">
+  /* ---------- hero ---------- */
+  .hero{padding:64px 0 0;text-align:center;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(560px 300px at 12% 0%,rgba(195,154,63,.16),transparent 65%),
+    radial-gradient(560px 320px at 88% 8%,rgba(13,79,73,.13),transparent 65%);pointer-events:none}
+  .hero .wrap{position:relative}
+  .hero-label{font-size:.8rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--teal);margin:0}
+  .loc-pill{display:inline-flex;align-items:center;gap:8px;margin-top:16px;border:1px solid var(--line);background:var(--paper);
+    border-radius:999px;padding:6px 16px;font-size:.85rem;font-weight:600;color:var(--ink-soft)}
+  .loc-pill .dot{width:8px;height:8px;border-radius:50%;background:var(--terra)}
+  h1.name{margin:10px 0 0;line-height:.92;font-size:clamp(4.2rem,14vw,10.5rem);letter-spacing:-.01em}
+  h1.name .dedi{font-weight:900;text-transform:uppercase}
+  h1.name .aco{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--terra);margin-left:.08em}
+  .statement{font-family:var(--serif);font-size:clamp(1.5rem,3.6vw,2.4rem);line-height:1.25;font-weight:500;max-width:820px;margin:26px auto 0}
+  .statement em{color:var(--teal)}
+  .intro{max-width:680px;margin:18px auto 0;color:var(--ink-soft);font-size:1.02rem}
+  .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;font-size:.95rem;
+    padding:14px 28px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .18s ease,background .18s ease,color .18s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-solid{background:var(--teal);border-color:var(--teal);color:#fff}
+  .btn-solid:hover{background:var(--teal-deep)}
+  .btn-ghost{background:transparent;color:var(--ink)}
+  .btn-ghost:hover{background:var(--cream-2)}
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Dedi | EFL Educator & Doctoral Researcher (NDHU, Taiwan)">
-    <meta name="twitter:description" content="Portofolio akademik, riset AI untuk pembelajaran bahasa Inggris, portal TOEFL Prediction, dan fotografi.">
-    <meta name="twitter:image" content="https://dedibae.my.id/dediphoto.jpeg">
+  /* ---------- triptych ---------- */
+  .triptych-wrap{position:relative;margin-top:96px}
+  .portrait{position:absolute;top:-72px;left:50%;transform:translateX(-50%);z-index:5;width:144px;height:144px;border-radius:50%;
+    border:6px solid var(--cream);outline:2px solid var(--gold);object-fit:cover;object-position:50% 26%;box-shadow:0 18px 40px rgba(29,38,34,.28)}
+  .triptych{display:flex;gap:10px}
+  .panel{position:relative;flex:1 1 0;min-height:520px;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;
+    transition:flex-grow .55s cubic-bezier(.22,1,.36,1)}
+  .panel:hover,.panel:focus-visible{flex-grow:1.45}
+  .panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+  .panel:hover img{transform:scale(1.05)}
+  .panel .shade{position:absolute;inset:0}
+  .panel.p1 .shade{background:linear-gradient(180deg,rgba(9,51,47,.25),rgba(9,51,47,.88) 78%)}
+  .panel.p2 .shade{background:linear-gradient(180deg,rgba(120,52,26,.22),rgba(120,52,26,.88) 78%)}
+  .panel.p3 .shade{background:linear-gradient(180deg,rgba(60,44,8,.22),rgba(60,44,8,.88) 78%)}
+  .panel .body{position:absolute;left:0;right:0;bottom:0;padding:28px}
+  .panel .num{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:#f0d9a8}
+  .panel h2{margin:4px 0 8px;font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.1}
+  .panel p{margin:0;font-size:.92rem;color:rgba(255,255,255,.88);max-width:34ch}
+  .panel .go{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:700;font-size:.85rem;letter-spacing:.05em}
+  .panel .go .arr{display:inline-grid;place-items:center;width:30px;height:30px;border:1.5px solid rgba(255,255,255,.7);border-radius:50%;transition:background .2s,color .2s}
+  .panel:hover .go .arr{background:#fff;color:var(--ink)}
 
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Dedi",
-      "url": "https://dedibae.my.id/",
-      "image": "https://dedibae.my.id/dediphoto.jpeg",
-      "jobTitle": "EFL Educator and Doctoral Researcher",
-      "affiliation": [
-        {"@type": "CollegeOrUniversity", "name": "National Dong Hwa University", "address": {"@type": "PostalAddress", "addressLocality": "Hualien", "addressCountry": "TW"}}
-      ],
-      "knowsAbout": ["AI-assisted speaking practice", "EFL pedagogy", "Technology-enhanced learning", "Photography"],
-      "sameAs": [
-        "https://scholar.google.com/citations?user=ak1FSVkAAAAJ&hl=en",
-        "https://orcid.org/0009-0005-9049-858X",
-        "https://www.linkedin.com/in/dedi-bae-79b509108/",
-        "https://www.instagram.com/dbae_photostory/"
-      ]
-    }
-    </script>
+  /* ---------- now strip ---------- */
+  .now{margin-top:14px;background:var(--teal);color:#eef5ef;border-radius:22px;padding:30px 34px;
+    display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+  .now .tag{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:#f0d9a8;white-space:nowrap}
+  .now p{margin:0;flex:1 1 380px;font-size:1rem}
+  .open-pill{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);
+    border-radius:999px;padding:9px 18px;font-weight:700;font-size:.86rem;white-space:nowrap}
+  .open-pill .pulse{width:9px;height:9px;border-radius:50%;background:#7fd8a4;animation:pulse 2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(127,216,164,.55)}70%{box-shadow:0 0 0 9px rgba(127,216,164,0)}100%{box-shadow:0 0 0 0 rgba(127,216,164,0)}}
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  /* ---------- sections ---------- */
+  section{padding:88px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:34px}
+  .sec-head .no{font-family:var(--serif);font-style:italic;color:var(--terra);font-size:1.15rem}
+  .sec-head h2{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(2rem,4.5vw,3rem);line-height:1.1}
+  .sec-head p{margin:0;color:var(--ink-soft);max-width:52ch}
 
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        serif: ['Playfair Display', 'serif'],
-                    }
-                }
-            }
-        }
-    </script>
+  .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .rcard{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px 28px}
+  .rcard .rule{height:4px;width:52px;border-radius:4px;margin-bottom:22px}
+  .rcard:nth-child(1) .rule{background:var(--teal)}
+  .rcard:nth-child(2) .rule{background:var(--terra)}
+  .rcard:nth-child(3) .rule{background:var(--gold)}
+  .rcard h3{margin:0 0 10px;font-family:var(--serif);font-size:1.45rem;font-weight:600;line-height:1.2}
+  .rcard p{margin:0;color:var(--ink-soft);font-size:.95rem}
 
-    <style>
-        /* Pola latar titik halus untuk Hero */
-        .bg-dot-pattern {
-            background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px);
-            background-size: 24px 24px;
-        }
+  /* dissertation */
+  .diss{margin-top:16px;background:linear-gradient(135deg,var(--teal-deep),#123f38 60%,#173a2e);color:#eef3ec;border-radius:26px;
+    padding:44px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center}
+  .diss .k{font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#f0d9a8;margin:0 0 14px}
+  .diss h3{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35;max-width:34ch}
+  .chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
+  .chip{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 15px;font-size:.83rem;font-weight:600}
+  .diss .stat{text-align:center;padding:0 12px}
+  .diss .stat .big{font-family:var(--serif);font-size:6.2rem;line-height:1;font-weight:600;color:#f0d9a8}
+  .diss .stat .cap{font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(238,243,236,.8);margin-top:6px}
 
-        /* Animasi Scroll Reveal */
-        .reveal {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-                        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
+  /* platform */
+  .featured{display:grid;grid-template-columns:1.15fr 1fr;border-radius:26px;overflow:hidden;text-decoration:none;
+    background:var(--ink);color:#f5eedd}
+  .featured .txt{padding:44px}
+  .featured .k{font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+  .featured h3{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.12}
+  .featured p{color:rgba(245,238,221,.82);margin:14px 0 0;max-width:46ch}
+  .featured .visit{display:inline-flex;gap:9px;align-items:center;margin-top:24px;font-weight:700;color:#f0d9a8}
+  .featured .art{position:relative;background:linear-gradient(150deg,var(--teal),var(--teal-deep) 70%);min-height:300px;overflow:hidden}
+  .featured .art .toefl{position:absolute;right:22px;bottom:6px;font-weight:900;font-size:6.4rem;letter-spacing:-.02em;color:rgba(255,255,255,.16);line-height:1}
+  .featured .art .skills{position:absolute;left:30px;top:30px;display:flex;flex-direction:column;gap:10px}
+  .featured .art .skills span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);border-radius:999px;
+    padding:7px 16px;font-weight:700;font-size:.86rem;width:max-content}
+  .plat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+  .pcard{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px;text-decoration:none;
+    display:flex;flex-direction:column;gap:8px;transition:transform .2s ease,box-shadow .2s ease}
+  .pcard:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(29,38,34,.12)}
+  .pcard .dom{font-size:.8rem;font-weight:700;letter-spacing:.1em;color:var(--terra);text-transform:uppercase}
+  .pcard h3{margin:0;font-family:var(--serif);font-size:1.55rem;font-weight:600}
+  .pcard p{margin:0;color:var(--ink-soft);font-size:.95rem;flex:1}
+  .pcard .visit{font-weight:700;font-size:.9rem;color:var(--teal);margin-top:8px}
 
-        /* Aksesibilitas: matikan animasi jika pengguna memilih reduced motion */
-        @media (prefers-reduced-motion: reduce) {
-            .reveal {
-                opacity: 1;
-                transform: none;
-                transition: none;
-            }
-        }
-            :focus-visible { outline: 3px solid #F59E0B; outline-offset: 2px; border-radius: 4px; }
-    </style>
+  /* teaching */
+  .teach{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+  .tlist{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:8px 32px}
+  .trow{padding:24px 0;border-bottom:1px solid var(--line)}
+  .trow:last-child{border-bottom:0}
+  .trow .k{font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin:0 0 6px}
+  .trow h3{margin:0;font-family:var(--serif);font-size:1.35rem;font-weight:600;line-height:1.3}
+  .trow p{margin:8px 0 0;color:var(--ink-soft);font-size:.94rem}
+  .profiles{background:var(--cream-2);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px}
+  .profiles h3{margin:0;font-family:var(--serif);font-size:1.4rem;font-weight:600}
+  .profiles p{margin:0;color:var(--ink-soft);font-size:.94rem}
+  .profiles a{display:flex;justify-content:space-between;align-items:center;background:var(--paper);border:1px solid var(--line);
+    border-radius:14px;padding:16px 20px;text-decoration:none;font-weight:700}
+  .profiles a:hover{border-color:var(--teal);color:var(--teal)}
+  .profiles a small{display:block;font-weight:500;color:var(--ink-soft);font-size:.8rem}
+
+  /* lens */
+  .lens{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .lens figure{margin:0}
+  .lens .ph{border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+  .lens img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+  .lens figure:hover img{transform:scale(1.05)}
+  .lens figcaption{display:flex;justify-content:space-between;gap:10px;padding:14px 4px 0;font-weight:600;font-size:.94rem}
+  .lens figcaption span{color:var(--ink-soft);font-weight:500;white-space:nowrap}
+  .lens-note{margin-top:26px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;
+    border-top:1px solid var(--line);padding-top:24px}
+  .lens-note p{margin:0;color:var(--ink-soft);max-width:56ch}
+  .lens-note a{font-weight:700;color:var(--terra);text-decoration:none;white-space:nowrap;padding:8px 0}
+
+  /* contact */
+  .contact{margin-top:88px;background:var(--teal-deep);color:#f2ecdc;border-radius:28px;padding:64px 44px;text-align:center;position:relative;overflow:hidden}
+  .contact::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 280px at 50% -10%,rgba(195,154,63,.28),transparent 65%)}
+  .contact>*{position:relative}
+  .contact h2{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.1}
+  .contact p{margin:16px auto 0;max-width:58ch;color:rgba(242,236,220,.85)}
+  .contact .cta-row{margin-top:34px}
+  .btn-light{background:#f5eedd;border-color:#f5eedd;color:var(--teal-deep)}
+  .btn-outline{background:transparent;border-color:rgba(245,238,221,.6);color:#f5eedd}
+  .btn-outline:hover{background:rgba(245,238,221,.12)}
+
+  footer{padding:44px 0 54px;margin-top:64px;border-top:1px solid var(--line)}
+  .foot{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;color:var(--ink-soft);font-size:.9rem}
+  .foot .brand{color:var(--ink)}
+  .foot p{margin:6px 0 0;max-width:52ch}
+
+  @media (max-width:860px){
+    nav{display:none}
+    .lang{margin-left:auto}
+    .head-in{padding:12px 18px}
+    .wrap{padding:0 18px}
+    .hero{padding-top:44px}
+    .triptych-wrap{margin-top:80px}
+    .portrait{width:112px;height:112px;top:-56px;border-width:5px}
+    .triptych{flex-direction:column}
+    .panel{min-height:300px;flex:none}
+    .panel:hover{flex-grow:0}
+    .now{padding:26px 24px;gap:16px}
+    section{padding-top:64px}
+    .cards3,.lens{grid-template-columns:1fr}
+    .diss{grid-template-columns:1fr;padding:34px 26px;gap:22px}
+    .diss .stat{text-align:left;padding:0}
+    .diss .stat .big{font-size:4.4rem}
+    .featured{grid-template-columns:1fr}
+    .featured .txt{padding:32px 26px}
+    .featured .art{min-height:210px}
+    .plat-grid,.teach{grid-template-columns:1fr}
+    .contact{padding:48px 24px;margin-top:64px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important;animation:none!important}
+  }
+</style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-100 selection:text-amber-900">
-    <a href="#profil" class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:bg-slate-900 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:m-3 text-sm font-semibold">Lewati ke konten utama</a>
+<body>
 
-    <!-- Navbar -->
-    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
-        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
-            <!-- Brand -->
-            <a href="#profil" class="font-serif text-xl font-bold tracking-tight text-slate-900 shrink-0">
-                dedibae<span class="text-amber-700">.my.id</span>
-            </a>
 
-            <!-- Desktop Navigation -->
-            <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-600" aria-label="Navigasi Utama">
-                <a href="#profil" class="nav-link hover:text-amber-700 transition" data-i18n="nav_profile">Profil</a>
-                <a href="#riset" class="nav-link hover:text-amber-700 transition" data-i18n="nav_research">Riset</a>
-                <a href="#karya" class="nav-link hover:text-amber-700 transition" data-i18n="nav_projects">Karya Digital</a>
-                <a href="#publikasi" class="nav-link hover:text-amber-700 transition" data-i18n="nav_publications">Publikasi</a>
-                <a href="#galeri" class="nav-link hover:text-amber-700 transition" data-i18n="nav_gallery">Fotografi</a>
-                <a href="#kontak" class="nav-link hover:text-amber-700 transition" data-i18n="nav_contact">Kolaborasi</a>
-            </nav>
+<header>
+  <div class="head-in">
+    <a class="brand" href="#atas">DEDI <span>ACO</span></a>
+    <nav>
+      <a href="#riset" data-id="Riset" data-en="Research">Riset</a>
+      <a href="#platform" data-id="Platform" data-en="Platforms">Platform</a>
+      <a href="#mengajar" data-id="Mengajar" data-en="Teaching">Mengajar</a>
+      <a href="#lensa" data-id="Lensa" data-en="Lens">Lensa</a>
+      <a href="#kontak" data-id="Kontak" data-en="Contact">Kontak</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Bahasa">
+      <button type="button" id="btn-id" class="active">ID</button>
+      <button type="button" id="btn-en">EN</button>
+    </div>
+  </div>
+</header>
 
-            <!-- Right Actions (Language Toggle + CTA + Mobile Hamburger) -->
-            <div class="flex items-center gap-2.5">
-                <!-- Toggle Bahasa ID / EN -->
-                <div class="inline-flex items-center rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-xs font-semibold" role="group" aria-label="Pilih Bahasa">
-                    <button type="button" data-lang="id" class="lang-btn px-2.5 py-1 rounded-md transition bg-white text-slate-900 shadow-sm">
-                        ID
-                    </button>
-                    <button type="button" data-lang="en" class="lang-btn px-2.5 py-1 rounded-md transition text-slate-500 hover:text-slate-900">
-                        EN
-                    </button>
-                </div>
+<main id="atas">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <p class="hero-label" data-id="EFL Educator · Peneliti Doktoral NDHU" data-en="EFL Educator · Doctoral Researcher at NDHU">EFL Educator · Peneliti Doktoral NDHU</p>
+      <div><span class="loc-pill"><span class="dot"></span>Hualien, Taiwan · Palopo, Indonesia</span></div>
+      <h1 class="name"><span class="dedi">Dedi</span><span class="aco">Aco</span></h1>
+      <p class="statement" data-id="Menjembatani pedagogi bahasa Inggris &amp; kecerdasan buatan." data-en="Bridging English language pedagogy &amp; artificial intelligence.">Menjembatani pedagogi bahasa Inggris &amp; kecerdasan buatan.</p>
+      <p class="intro" data-id="Dosen dari Palopo yang sedang menempuh studi doktoral di National Dong Hwa University, Taiwan. Saya meneliti bagaimana AI berbasis suara membantu mahasiswa EFL berlatih speaking dengan lebih lancar, percaya diri, dan terlibat di kelas."
+         data-en="A lecturer from Palopo pursuing doctoral studies at National Dong Hwa University, Taiwan. I research how voice-based AI helps EFL students practise speaking with greater fluency, confidence, and classroom engagement.">Dosen dari Palopo yang sedang menempuh studi doktoral di National Dong Hwa University, Taiwan. Saya meneliti bagaimana AI berbasis suara membantu mahasiswa EFL berlatih speaking dengan lebih lancar, percaya diri, dan terlibat di kelas.</p>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="#kontak" data-id="Mari Berkolaborasi" data-en="Let's Collaborate">Mari Berkolaborasi</a>
+        <a class="btn btn-ghost" href="#platform" data-id="Lihat Platform ↓" data-en="Explore Platforms ↓">Lihat Platform ↓</a>
+      </div>
 
-                <!-- Desktop CTA -->
-                <a href="#kontak" class="hidden sm:inline-flex items-center text-xs font-semibold uppercase tracking-wider bg-slate-900 text-white px-4 py-2 rounded-lg hover:bg-amber-700 transition" data-i18n="nav_cta">
-                    Hubungi Saya
-                </a>
-
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu"
-                        class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition">
-                    <svg id="icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="4" y1="6" x2="20" y2="6"></line>
-                        <line x1="4" y1="12" x2="20" y2="12"></line>
-                        <line x1="4" y1="18" x2="20" y2="18"></line>
-                    </svg>
-                    <svg id="icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
-                    </svg>
-                </button>
-            </div>
+      <!-- TRIPTYCH -->
+      <div class="triptych-wrap">
+        <img class="portrait" src="dediphoto.jpeg" alt="Potret Dedi Aco">
+        <div class="triptych">
+          <a class="panel p1" href="#riset">
+            <img src="foto-ndhu-2.webp" alt="Menara kaca dan pohon palem di kampus NDHU" style="object-position:50% 40%">
+            <span class="shade"></span>
+            <span class="body">
+              <span class="num">— 01</span>
+              <h2>Researcher</h2>
+              <p data-id="AI voice untuk speaking fluency, confidence, dan engagement mahasiswa EFL." data-en="AI voice for EFL students' speaking fluency, confidence, and engagement.">AI voice untuk speaking fluency, confidence, dan engagement mahasiswa EFL.</p>
+              <span class="go"><span data-id="Fokus riset" data-en="Research focus">Fokus riset</span><span class="arr">→</span></span>
+            </span>
+          </a>
+          <a class="panel p2" href="#platform">
+            <img src="foto-ndhu-1.webp" alt="Lapangan hijau kampus National Dong Hwa University" style="object-position:50% 55%">
+            <span class="shade"></span>
+            <span class="body">
+              <span class="num">— 02</span>
+              <h2>Educator &amp; Builder</h2>
+              <p data-id="TOEFL, EduHub, dan ekosistem belajar digital untuk mahasiswa dan pembelajar." data-en="TOEFL, EduHub, and a digital learning ecosystem for students and learners.">TOEFL, EduHub, dan ekosistem belajar digital untuk mahasiswa dan pembelajar.</p>
+              <span class="go"><span data-id="Lihat platform" data-en="See platforms">Lihat platform</span><span class="arr">→</span></span>
+            </span>
+          </a>
+          <a class="panel p3" href="#lensa">
+            <img src="foto-ndhu-3.webp" alt="Jalan pepohonan di kampus NDHU" style="object-position:50% 45%">
+            <span class="shade"></span>
+            <span class="body">
+              <span class="num">— 03</span>
+              <h2>Photographer</h2>
+              <p data-id="@dbae_photostory — wisuda, potret, dan acara di Taiwan." data-en="@dbae_photostory — graduation, portrait, and event photography in Taiwan.">@dbae_photostory — wisuda, potret, dan acara di Taiwan.</p>
+              <span class="go"><span data-id="Lensa &amp; perjalanan" data-en="Lens &amp; journeys">Lensa &amp; perjalanan</span><span class="arr">→</span></span>
+            </span>
+          </a>
         </div>
+      </div>
 
-        <!-- Mobile Dropdown Menu -->
-        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-6 py-4 shadow-lg">
-            <nav class="flex flex-col space-y-3 text-sm font-medium text-slate-700" aria-label="Navigasi Mobile">
-                <a href="#profil" class="mobile-nav-link py-1.5 hover:text-amber-700 transition" data-i18n="nav_profile">Profil</a>
-                <a href="#riset" class="mobile-nav-link py-1.5 hover:text-amber-700 transition" data-i18n="nav_research">Riset</a>
-                <a href="#karya" class="mobile-nav-link py-1.5 hover:text-amber-700 transition" data-i18n="nav_projects">Karya Digital</a>
-                <a href="#publikasi" class="mobile-nav-link py-1.5 hover:text-amber-700 transition" data-i18n="nav_publications">Publikasi</a>
-                <a href="#galeri" class="mobile-nav-link py-1.5 hover:text-amber-700 transition" data-i18n="nav_gallery">Fotografi</a>
-                <a href="#kontak" class="mobile-nav-link py-1.5 hover:text-amber-700 transition" data-i18n="nav_contact">Kolaborasi</a>
-                <div class="pt-3 border-t border-slate-100 flex flex-col gap-2.5">
-                    <a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer"
-                       class="inline-flex items-center justify-between py-2.5 px-3.5 rounded-lg bg-amber-50 border border-amber-200 text-amber-900 font-semibold">
-                        <span>TOEFL PBT Prediction</span>
-                        <span>↗</span>
-                    </a>
-                    <a href="#kontak" class="mobile-nav-link text-center py-2.5 px-4 rounded-lg bg-slate-900 text-white text-xs font-semibold uppercase tracking-wider" data-i18n="nav_cta">
-                        Hubungi Saya
-                    </a>
-                </div>
-            </nav>
+      <!-- NOW -->
+      <div class="now" style="text-align:left">
+        <span class="tag" data-id="Saat Ini —" data-en="Now —">Saat Ini —</span>
+        <p data-id="Menyiapkan proposal disertasi tentang ChatGPT Voice sebagai mitra percakapan untuk latihan speaking mahasiswa EFL di Palopo, sambil membangun platform belajar dan berbagi praktik mengajar berbasis AI."
+           data-en="Preparing a dissertation proposal on ChatGPT Voice as a conversational partner for EFL students' speaking practice in Palopo, while building learning platforms and sharing AI-based teaching practice.">Menyiapkan proposal disertasi tentang ChatGPT Voice sebagai mitra percakapan untuk latihan speaking mahasiswa EFL di Palopo, sambil membangun platform belajar dan berbagi praktik mengajar berbasis AI.</p>
+        <span class="open-pill"><span class="pulse"></span><span data-id="Terbuka untuk Kolaborasi" data-en="Open to Collaboration">Terbuka untuk Kolaborasi</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESEARCH -->
+  <section id="riset">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="no">01</span>
+        <h2 data-id="Fokus Riset" data-en="Research Focus">Fokus Riset</h2>
+        <p data-id="Tiga jalur yang saling terhubung: teknologi suara, pedagogi EFL, dan pembelajaran yang diperkuat teknologi." data-en="Three connected threads: voice technology, EFL pedagogy, and technology-enhanced learning.">Tiga jalur yang saling terhubung: teknologi suara, pedagogi EFL, dan pembelajaran yang diperkuat teknologi.</p>
+      </div>
+      <div class="cards3">
+        <article class="rcard">
+          <div class="rule"></div>
+          <h3>AI-Assisted Speaking Practice</h3>
+          <p data-id="Mitra percakapan AI berbasis suara sebagai ruang latihan speaking yang aman dan berulang, sebelum mahasiswa tampil di depan kelas." data-en="Voice-based AI conversational partners as a safe, repeatable space to practise speaking before performing in front of the class.">Mitra percakapan AI berbasis suara sebagai ruang latihan speaking yang aman dan berulang, sebelum mahasiswa tampil di depan kelas.</p>
+        </article>
+        <article class="rcard">
+          <div class="rule"></div>
+          <h3>EFL Pedagogy &amp; Engagement</h3>
+          <p data-id="Bagaimana kelancaran, kepercayaan diri, dan keterlibatan kelas tumbuh bersama ketika latihan speaking dirancang dengan sengaja." data-en="How fluency, confidence, and classroom engagement grow together when speaking practice is designed deliberately.">Bagaimana kelancaran, kepercayaan diri, dan keterlibatan kelas tumbuh bersama ketika latihan speaking dirancang dengan sengaja.</p>
+        </article>
+        <article class="rcard">
+          <div class="rule"></div>
+          <h3>Technology-Enhanced Learning</h3>
+          <p data-id="Merancang dan membangun platform belajar digital yang benar-benar dipakai mahasiswa — dari tes TOEFL hingga portal kelas." data-en="Designing and building digital learning platforms students actually use — from TOEFL tests to class portals.">Merancang dan membangun platform belajar digital yang benar-benar dipakai mahasiswa — dari tes TOEFL hingga portal kelas.</p>
+        </article>
+      </div>
+
+      <div class="diss">
+        <div>
+          <p class="k" data-id="Disertasi Doktoral · NDHU" data-en="Doctoral Dissertation · NDHU">Disertasi Doktoral · NDHU</p>
+          <h3>ChatGPT Voice as a Conversational Partner in Speaking Practice: Effects on Speaking Fluency, Confidence, and Classroom Engagement among University EFL Students in Palopo, South Sulawesi, Indonesia</h3>
+          <div class="chips">
+            <span class="chip">Convergent Parallel Mixed-Methods</span>
+            <span class="chip" data-id="Intervensi 8 Minggu" data-en="8-Week Intervention">Intervensi 8 Minggu</span>
+            <span class="chip">Palopo · NDHU</span>
+          </div>
         </div>
-    </header>
-
-    <main>
-        <!-- Hero Section -->
-        <section id="profil" class="scroll-mt-16 relative overflow-hidden pt-14 pb-20 md:pt-24 md:pb-28 bg-white bg-dot-pattern border-b border-slate-200">
-            <!-- Soft Radial Accent -->
-            <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-amber-100/50 blur-3xl"></div>
-
-            <div class="relative max-w-5xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center">
-                <div class="md:col-span-8 space-y-6">
-                    <!-- Status Badge -->
-                    <div class="inline-flex flex-wrap items-center gap-2 bg-amber-50/90 border border-amber-200/80 text-amber-900 text-xs font-medium px-3.5 py-1.5 rounded-full shadow-sm">
-                        <span class="relative flex h-2 w-2">
-                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-                        </span>
-                        <span data-i18n="hero_badge">EFL Educator • Doctoral Researcher (NDHU, Taiwan)</span>
-                    </div>
-
-                    <h1 class="font-serif text-4xl md:text-5xl font-bold text-slate-900 leading-[1.15] tracking-tight" data-i18n="hero_title">
-                        Menjembatani Pedagogi Bahasa Inggris & Kecerdasan Buatan.
-                    </h1>
-
-                    <p class="text-base md:text-lg text-slate-600 leading-relaxed" data-i18n-html="hero_desc">
-                        Selamat datang di ruang digital saya. Saya <strong class="text-slate-900">Dedi</strong>, dosen di sebuah universitas di <strong class="text-slate-900">Palopo</strong> yang saat ini sedang menempuh studi doktoral (S3) di <strong class="text-slate-900">National Dong Hwa University (NDHU), Taiwan</strong>. Fokus utama saya adalah mengeksplorasi pemanfaatan AI generatif berbasis suara untuk membangun kepercayaan diri dan kefasihan berbicara mahasiswa EFL.
-                    </p>
-
-                    <!-- Action Buttons -->
-                    <div class="flex flex-wrap gap-3 pt-2">
-                        <a href="https://scholar.google.com/citations?user=ak1FSVkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"
-                           class="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-900 text-white text-sm font-medium rounded-lg hover:bg-slate-800 transition shadow-sm">
-                            <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-                            <span>Google Scholar</span>
-                        </a>
-                        <a href="https://orcid.org/0009-0005-9049-858X" target="_blank" rel="noopener noreferrer"
-                           class="inline-flex items-center gap-2 px-5 py-2.5 bg-white border border-slate-300 text-slate-700 text-sm font-medium rounded-lg hover:border-slate-900 hover:text-slate-900 transition">
-                            <span>ORCID</span>
-                            <span class="text-xs text-slate-400">↗</span>
-                        </a>
-                        <a href="#karya"
-                           class="inline-flex items-center gap-2 px-5 py-2.5 bg-amber-50 border border-amber-300 text-amber-900 text-sm font-semibold rounded-lg hover:bg-amber-100 transition">
-                            <span data-i18n="hero_btn_toefl">Portal TOEFL Prediction</span>
-                            <span>↓</span>
-                        </a>
-                    </div>
-
-                    <!-- Mini Academic Highlights -->
-                    <div class="pt-4 grid grid-cols-2 sm:grid-cols-3 gap-4 border-t border-slate-200/80 text-xs">
-                        <div>
-                            <p class="text-slate-400 uppercase tracking-wider font-semibold" data-i18n="meta_study_label">Studi Doktoral</p>
-                            <p class="text-slate-800 font-semibold mt-0.5">NDHU, Hualien, Taiwan</p>
-                        </div>
-                        <div>
-                            <p class="text-slate-400 uppercase tracking-wider font-semibold" data-i18n="meta_home_label">Afiliasi Asal</p>
-                            <!-- Ganti dengan nama resmi universitas Anda jika diinginkan -->
-                            <p class="text-slate-800 font-semibold mt-0.5" data-i18n="meta_home_val">Universitas di Palopo</p>
-                        </div>
-                        <div class="col-span-2 sm:col-span-1">
-                            <p class="text-slate-400 uppercase tracking-wider font-semibold" data-i18n="meta_status_label">Ketersediaan</p>
-                            <p class="text-emerald-700 font-semibold mt-0.5" data-i18n="meta_status_val">Terbuka untuk Kolaborasi</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Portrait Card -->
-                <div class="md:col-span-4 flex justify-center">
-                    <div class="relative group">
-                        <!-- Subtle decorative offset frame -->
-                        <div class="absolute -inset-2 rounded-2xl bg-gradient-to-tr from-amber-200/70 via-slate-200/40 to-transparent -z-10 rotate-2 group-hover:rotate-1 transition duration-500"></div>
-                        <div class="relative w-64 h-80 sm:w-72 sm:h-96 rounded-2xl overflow-hidden shadow-xl border-4 border-white bg-slate-900">
-                            <img src="./dediphoto.jpeg" alt="Dedi — Dosen di Palopo & Peneliti Doktoral NDHU Taiwan" width="900" height="1600" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-top">
-                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950/95 via-slate-950/60 to-transparent p-4 text-white text-center">
-                                <p class="text-sm font-semibold tracking-wide">Dedi</p>
-                                <p class="text-[11px] text-slate-300 mt-0.5">Hualien, Taiwan • Palopo, Indonesia</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Fokus Riset -->
-        <section id="riset" class="scroll-mt-20 py-20 max-w-5xl mx-auto px-6">
-            <div class="mb-12 reveal">
-                <p class="text-xs font-semibold uppercase tracking-wider text-amber-700 mb-2" data-i18n="research_eyebrow">Kepakaran Akademik</p>
-                <h2 class="font-serif text-3xl font-bold text-slate-900" data-i18n="research_title">Fokus Riset & Kepakaran</h2>
-                <p class="text-slate-600 mt-2 max-w-2xl" data-i18n="research_subtitle">Area kajian akademik yang sedang saya kembangkan dalam disertasi doktoral, publikasi, dan praktik pengajaran.</p>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-6">
-                <div class="reveal bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-amber-300/80 transition">
-                    <div class="w-10 h-10 bg-amber-100 text-amber-800 rounded-lg flex items-center justify-center font-bold text-sm mb-4">01</div>
-                    <h3 class="text-lg font-bold text-slate-900 mb-2">AI-Assisted Speaking Practice</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n-html="research_1_desc">
-                        Pemanfaatan mitra percakapan berbasis AI interaktif (<em>Voice-based LLM</em>) untuk menurunkan kecemasan berbahasa (<em>affective filter</em>) dan meningkatkan kelancaran berbicara mahasiswa tingkat pemula (CEFR A1–A2).
-                    </p>
-                </div>
-
-                <div class="reveal bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-amber-300/80 transition">
-                    <div class="w-10 h-10 bg-slate-100 text-slate-800 rounded-lg flex items-center justify-center font-bold text-sm mb-4">02</div>
-                    <h3 class="text-lg font-bold text-slate-900 mb-2">EFL Pedagogy & Engagement</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n-html="research_2_desc">
-                        Integrasi <em>Communicative Language Teaching</em> (CLT) dan <em>Sociocultural Theory</em> dalam merancang interaksi kelas bahasa Inggris yang berpusat pada mahasiswa dan kontekstual.
-                    </p>
-                </div>
-
-                <div class="reveal bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md hover:border-amber-300/80 transition">
-                    <div class="w-10 h-10 bg-amber-100 text-amber-800 rounded-lg flex items-center justify-center font-bold text-sm mb-4">03</div>
-                    <h3 class="text-lg font-bold text-slate-900 mb-2">Technology-Enhanced Learning</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n-html="research_3_desc">
-                        Pengembangan perangkat asesmen digital, evaluasi kemahiran bahasa Inggris (<a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="text-amber-700 font-medium hover:underline">TOEFL Prediction</a>), serta pemanfaatan ekosistem digital untuk memperluas akses pendidikan tinggi.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Showcase Ekosistem Digital: TOEFL PBT Prediction -->
-        <section id="karya" class="scroll-mt-20 py-20 bg-slate-900 text-white border-y border-slate-800">
-            <div class="max-w-5xl mx-auto px-6">
-                <div class="mb-10 reveal">
-                    <p class="text-xs font-semibold uppercase tracking-wider text-amber-400 mb-2" data-i18n="showcase_eyebrow">Ekosistem Digital & EdTech</p>
-                    <h2 class="font-serif text-3xl font-bold text-white" data-i18n="showcase_title">Karya & Platform Pembelajaran</h2>
-                    <p class="text-slate-400 mt-2 max-w-2xl" data-i18n="showcase_subtitle">Selain meneliti, saya membangun perangkat web praktis untuk membantu mahasiswa mempersiapkan standar kemahiran bahasa Inggris secara mandiri.</p>
-                </div>
-
-                <!-- Featured Project Card: TOEFL Portal -->
-                <div class="reveal rounded-2xl bg-slate-800/70 border border-slate-700/80 overflow-hidden shadow-2xl grid lg:grid-cols-12">
-                    <!-- Left: Content -->
-                    <div class="lg:col-span-7 p-8 md:p-10 flex flex-col justify-between space-y-6">
-                        <div class="space-y-4">
-                            <div class="inline-flex items-center gap-2 text-xs font-semibold text-amber-300 bg-amber-500/10 border border-amber-500/25 px-3 py-1 rounded-full">
-                                <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
-                                <span>Live Web Application • toefl.dedibae.my.id</span>
-                            </div>
-                            <h3 class="font-serif text-2xl md:text-3xl font-bold text-white" data-i18n="toefl_title">
-                                Portal TOEFL PBT Prediction Test
-                            </h3>
-                            <p class="text-slate-300 text-sm md:text-base leading-relaxed" data-i18n="toefl_desc">
-                                Platform simulasi prediksi TOEFL Paper-Based Test (PBT) berbasis web yang dirancang khusus bagi mahasiswa dan akademisi untuk berlatih menghadapi standar tes kemahiran bahasa Inggris secara terstruktur, cepat, dan mudah diakses.
-                            </p>
-
-                            <!-- Feature Tags -->
-                            <ul class="grid sm:grid-cols-2 gap-3 pt-2 text-xs text-slate-300">
-                                <li class="flex items-center gap-2">
-                                    <svg class="w-4 h-4 text-amber-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                                    <span data-i18n="toefl_feat_1">Listening, Structure & Reading</span>
-                                </li>
-                                <li class="flex items-center gap-2">
-                                    <svg class="w-4 h-4 text-amber-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                                    <span data-i18n="toefl_feat_2">Simulasi waktu & estimasi skor</span>
-                                </li>
-                                <li class="flex items-center gap-2">
-                                    <svg class="w-4 h-4 text-amber-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                                    <span data-i18n="toefl_feat_3">Ramah perangkat mobile & desktop</span>
-                                </li>
-                                <li class="flex items-center gap-2">
-                                    <svg class="w-4 h-4 text-amber-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                                    <span data-i18n="toefl_feat_4">Dikembangkan untuk mahasiswa EFL</span>
-                                </li>
-                            </ul>
-                        </div>
-
-                        <div class="pt-2 flex flex-wrap items-center gap-3">
-                            <a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer"
-                               class="inline-flex items-center gap-2 px-5 py-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-sm rounded-lg transition shadow-sm">
-                                <span data-i18n="toefl_cta">Buka Portal TOEFL</span>
-                                <span>↗</span>
-                            </a>
-                            <span class="text-xs text-slate-400" data-i18n="toefl_note">Akses peserta terdaftar dengan token ujian</span>
-                        </div>
-                    </div>
-
-                    <!-- Right: Clean UI Mockup Preview -->
-                    <div class="lg:col-span-5 bg-slate-950/70 border-t lg:border-t-0 lg:border-l border-slate-700/80 p-6 md:p-8 flex items-center justify-center">
-                        <div class="w-full max-w-sm rounded-xl bg-slate-900 border border-slate-700 shadow-lg overflow-hidden">
-                            <!-- Fake Browser Bar -->
-                            <div class="px-3.5 py-2.5 bg-slate-800/90 border-b border-slate-700 flex items-center gap-2">
-                                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/70"></span>
-                                <span class="w-2.5 h-2.5 rounded-full bg-amber-500/70"></span>
-                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/70"></span>
-                                <div class="ml-2 flex-1 bg-slate-900/80 rounded px-2.5 py-0.5 text-[10px] text-slate-400 font-mono truncate">
-                                    https://toefl.dedibae.my.id
-                                </div>
-                            </div>
-                            <!-- Mockup Body -->
-                            <div class="p-5 space-y-4">
-                                <div class="flex items-center justify-between">
-                                    <div>
-                                        <p class="text-[10px] uppercase tracking-wider text-amber-400 font-semibold">PBT Simulation</p>
-                                        <p class="text-sm font-bold text-white">Estimated Score</p>
-                                    </div>
-                                    <div class="px-3 py-1 rounded-lg bg-amber-500/15 border border-amber-400/30 text-amber-300 font-mono font-bold text-lg">
-                                        550+
-                                    </div>
-                                </div>
-                                <div class="space-y-2.5">
-                                    <div>
-                                        <div class="flex justify-between text-[11px] text-slate-400 mb-1">
-                                            <span>Listening Comprehension</span>
-                                            <span class="text-slate-200">50 Qs</span>
-                                        </div>
-                                        <div class="h-1.5 rounded-full bg-slate-800 overflow-hidden">
-                                            <div class="h-full w-4/5 bg-amber-500 rounded-full"></div>
-                                        </div>
-                                    </div>
-                                    <div>
-                                        <div class="flex justify-between text-[11px] text-slate-400 mb-1">
-                                            <span>Structure & Written Expr.</span>
-                                            <span class="text-slate-200">40 Qs</span>
-                                        </div>
-                                        <div class="h-1.5 rounded-full bg-slate-800 overflow-hidden">
-                                            <div class="h-full w-3/4 bg-sky-400 rounded-full"></div>
-                                        </div>
-                                    </div>
-                                    <div>
-                                        <div class="flex justify-between text-[11px] text-slate-400 mb-1">
-                                            <span>Reading Comprehension</span>
-                                            <span class="text-slate-200">50 Qs</span>
-                                        </div>
-                                        <div class="h-1.5 rounded-full bg-slate-800 overflow-hidden">
-                                            <div class="h-full w-5/6 bg-emerald-400 rounded-full"></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Ekosistem digital lain -->
-                <div class="grid md:grid-cols-3 gap-6 mt-8">
-                    <a href="https://edu.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="reveal group block rounded-2xl bg-slate-800/70 border border-slate-700/80 p-6 hover:border-amber-500/60 transition">
-                        <p class="text-[11px] font-mono text-amber-400 mb-2">edu.dedibae.my.id</p>
-                        <h3 class="font-serif text-xl font-bold text-white mb-2">Dedi EduHub</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed" data-i18n="eco_eduhub_desc">Portal perkuliahan multi-kelas: presensi, materi, tugas, ujian CBT, nilai, dan RPS untuk mahasiswa.</p>
-                        <span class="inline-block mt-4 text-sm font-semibold text-amber-400 group-hover:underline" data-i18n="eco_visit">Kunjungi ↗</span>
-                    </a>
-                    <a href="https://mengaji.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="reveal group block rounded-2xl bg-slate-800/70 border border-slate-700/80 p-6 hover:border-amber-500/60 transition">
-                        <p class="text-[11px] font-mono text-amber-400 mb-2">mengaji.dedibae.my.id</p>
-                        <h3 class="font-serif text-xl font-bold text-white mb-2" data-i18n="eco_mengaji_title">Belajar Al-Qur'an</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed" data-i18n="eco_mengaji_desc">Aplikasi belajar Al-Qur'an lengkap 114 surah dengan transliterasi, terjemahan, audio per ayat, dan hafalan Juz 30.</p>
-                        <span class="inline-block mt-4 text-sm font-semibold text-amber-400 group-hover:underline" data-i18n="eco_visit">Kunjungi ↗</span>
-                    </a>
-                    <a href="https://photography.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="reveal group block rounded-2xl bg-slate-800/70 border border-slate-700/80 p-6 hover:border-amber-500/60 transition">
-                        <p class="text-[11px] font-mono text-amber-400 mb-2">photography.dedibae.my.id</p>
-                        <h3 class="font-serif text-xl font-bold text-white mb-2" data-i18n="eco_photo_title">Portofolio Fotografi</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed" data-i18n="eco_photo_desc">Jurnal visual @dbae_photostory: lanskap, jalanan, potret, dan catatan perjalanan di Taiwan.</p>
-                        <span class="inline-block mt-4 text-sm font-semibold text-amber-400 group-hover:underline" data-i18n="eco_visit">Kunjungi ↗</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Publikasi & Kuliah -->
-        <section id="publikasi" class="scroll-mt-20 py-20 bg-white border-b border-slate-200">
-            <div class="max-w-5xl mx-auto px-6">
-                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal">
-                    <div>
-                        <p class="text-xs font-semibold uppercase tracking-wider text-amber-700 mb-2" data-i18n="pub_eyebrow">Rekam Jejak Ilmiah</p>
-                        <h2 class="font-serif text-3xl font-bold text-slate-900" data-i18n="pub_title">Riset Terkini & Kuliah Tamu</h2>
-                        <p class="text-slate-600 mt-2" data-i18n="pub_subtitle">Catatan proyek penelitian, publikasi ilmiah, dan sesi berbagi akademik.</p>
-                    </div>
-                    <a href="https://scholar.google.com/citations?user=ak1FSVkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"
-                       class="text-sm font-semibold text-amber-700 hover:text-amber-800 hover:underline self-start md:self-auto" data-i18n="pub_all_link">
-                        Lihat daftar lengkap di Google Scholar →
-                    </a>
-                </div>
-
-                <div class="space-y-6">
-                    <!-- Item 1 -->
-                    <article class="reveal p-6 rounded-xl border border-slate-200 hover:border-amber-500/60 transition bg-slate-50/60">
-                        <div class="flex flex-wrap justify-between items-center gap-2 mb-3">
-                            <span class="text-xs font-semibold uppercase tracking-wider text-amber-800 bg-amber-100/80 px-2.5 py-1 rounded" data-i18n="pub_1_tag">
-                                Disertasi Doktoral • NDHU (2026)
-                            </span>
-                            <span class="text-xs font-medium text-slate-500">Convergent Parallel Mixed-Methods</span>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-900 leading-snug">
-                            ChatGPT Voice as a Conversational Partner in Speaking Practice: Effects on Speaking Fluency, Confidence, and Classroom Engagement among University EFL Students in Palopo, South Sulawesi, Indonesia
-                        </h3>
-                        <p class="text-sm text-slate-600 mt-2.5 leading-relaxed" data-i18n="pub_1_desc">
-                            Penelitian metode campuran convergent parallel dengan intervensi 8 minggu yang mengevaluasi pengaruh latihan berbicara berbantuan ChatGPT Voice terhadap kefasihan, kepercayaan diri, dan keterlibatan kelas mahasiswa EFL di Palopo.
-                        </p>
-                    </article>
-
-                    <!-- Item 2 -->
-                    <article class="reveal p-6 rounded-xl border border-slate-200 hover:border-amber-500/60 transition bg-slate-50/60">
-                        <div class="flex flex-wrap justify-between items-center gap-2 mb-3">
-                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-700 bg-slate-200/80 px-2.5 py-1 rounded" data-i18n="pub_2_tag">
-                                Kuliah Tamu • Palopo (2026)
-                            </span>
-                            <span class="text-xs font-medium text-slate-500" data-i18n="pub_2_meta">Program Studi Pedagogi</span>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-900 leading-snug">
-                            Modern Education, Technology Integration, and Academic Culture in Taiwan
-                        </h3>
-                        <p class="text-sm text-slate-600 mt-2.5 leading-relaxed" data-i18n="pub_2_desc">
-                            Kuliah tamu daring bagi mahasiswa Pendidikan di Palopo yang membahas transformasi digital pendidikan tinggi, tata sosial, dan peluang studi lanjut di Taiwan.
-                        </p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Galeri Fotografi -->
-        <section id="galeri" class="scroll-mt-20 py-20 max-w-5xl mx-auto px-6">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 reveal">
-                <div>
-                    <div class="inline-flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-amber-700 mb-2">
-                        <span>Personal Photography Journal</span>
-                        <span>•</span>
-                        <span>@dbae_photostory</span>
-                    </div>
-                    <h2 class="font-serif text-3xl font-bold text-slate-900" data-i18n="gallery_title">Lensa & Perjalanan</h2>
-                    <p class="text-slate-600 mt-2" data-i18n="gallery_subtitle">Catatan visual di sela aktivitas riset—dari pesisir timur Hualien hingga sudut jalanan dan lanskap.</p>
-                </div>
-                <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer"
-                   class="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-900 hover:bg-amber-700 text-white text-xs font-semibold uppercase tracking-wider rounded-lg transition shadow-sm shrink-0 self-start md:self-auto">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
-                        <circle cx="12" cy="13" r="3"/>
-                    </svg>
-                    <span data-i18n="gallery_cta">Kunjungi Galeri Foto</span>
-                    <span>↗</span>
-                </a>
-            </div>
-
-            <!-- Galeri: foto asli kampus NDHU oleh Dedi (@dbae_photostory), WebP 900x600 -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer" class="reveal group relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] shadow-sm block">
-                    <img src="./foto-ndhu-1.webp" width="900" height="600" loading="lazy" decoding="async" alt="Lapangan hijau dan gedung kampus National Dong Hwa University, Hualien" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-slate-950/60 backdrop-blur-sm text-[10px] font-mono text-slate-200 opacity-0 group-hover:opacity-100 transition">
-                        NDHU • Hualien
-                    </span>
-                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4 text-white flex items-end justify-between">
-                        <div>
-                            <p class="text-sm font-medium" data-i18n="photo_1_title">Lapangan Hijau NDHU</p>
-                            <p class="text-xs text-slate-300">National Dong Hwa University</p>
-                        </div>
-                        <span class="text-xs text-amber-300 opacity-0 group-hover:opacity-100 transition" data-i18n="photo_view">Lihat ↗</span>
-                    </div>
-                </a>
-
-                <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer" class="reveal group relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] shadow-sm block">
-                    <img src="./foto-ndhu-2.webp" width="900" height="600" loading="lazy" decoding="async" alt="Menara kaca dan pohon palem di kampus National Dong Hwa University" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-slate-950/60 backdrop-blur-sm text-[10px] font-mono text-slate-200 opacity-0 group-hover:opacity-100 transition">
-                        NDHU • Hualien
-                    </span>
-                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4 text-white flex items-end justify-between">
-                        <div>
-                            <p class="text-sm font-medium" data-i18n="photo_2_title">Menara Kaca &amp; Palem</p>
-                            <p class="text-xs text-slate-300">National Dong Hwa University</p>
-                        </div>
-                        <span class="text-xs text-amber-300 opacity-0 group-hover:opacity-100 transition" data-i18n="photo_view">Lihat ↗</span>
-                    </div>
-                </a>
-
-                <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer" class="reveal group relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] shadow-sm block">
-                    <img src="./foto-ndhu-3.webp" width="900" height="600" loading="lazy" decoding="async" alt="Jalan pepohonan dan sepeda di kampus National Dong Hwa University" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-slate-950/60 backdrop-blur-sm text-[10px] font-mono text-slate-200 opacity-0 group-hover:opacity-100 transition">
-                        NDHU • Hualien
-                    </span>
-                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4 text-white flex items-end justify-between">
-                        <div>
-                            <p class="text-sm font-medium" data-i18n="photo_3_title">Jalan Pepohonan Kampus</p>
-                            <p class="text-xs text-slate-300">National Dong Hwa University</p>
-                        </div>
-                        <span class="text-xs text-amber-300 opacity-0 group-hover:opacity-100 transition" data-i18n="photo_view">Lihat ↗</span>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Banner Ajakan ke Subdomain Fotografi -->
-            <div class="reveal mt-8 p-5 rounded-xl bg-white border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
-                <p class="text-sm text-slate-600 text-center sm:text-left" data-i18n-html="gallery_banner">
-                    Ingin melihat koleksi karya fotografi penuh beserta detail lensa dan kategori (<em>Landscape, Street & Urban, Portrait, Taiwan Diaries</em>)?
-                </p>
-                <a href="https://photography.dedibae.my.id" target="_blank" rel="noopener noreferrer"
-                   class="text-sm font-semibold text-amber-700 hover:text-amber-800 whitespace-nowrap hover:underline" data-i18n="gallery_banner_link">
-                    Jelajahi photography.dedibae.my.id →
-                </a>
-            </div>
-        </section>
-
-        <!-- Kontak & Kolaborasi -->
-        <section id="kontak" class="scroll-mt-20 py-20 bg-slate-900 text-white">
-            <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center">
-                <div class="md:col-span-7 space-y-5 reveal">
-                    <p class="text-xs font-semibold uppercase tracking-wider text-amber-400" data-i18n="contact_eyebrow">Jejaring & Diskusi</p>
-                    <h2 class="font-serif text-3xl md:text-4xl font-bold" data-i18n="contact_title">Mari Berkolaborasi</h2>
-                    <p class="text-slate-300 leading-relaxed" data-i18n-html="contact_desc">
-                        Terbuka untuk diskusi riset bersama (<em>joint research</em>), undangan kuliah tamu (<em>guest lecture</em>), lokakarya pemanfaatan AI dalam pembelajaran bahasa, maupun jejaring akademik antar-institusi.
-                    </p>
-
-                    <div class="pt-3 space-y-2.5 text-sm text-slate-300 border-t border-slate-800">
-                        <p><strong class="text-white" data-i18n="contact_aff_home_label">Afiliasi Asal:</strong> <span data-i18n="contact_aff_home_val">Universitas di Palopo, Sulawesi Selatan, Indonesia</span></p>
-                        <p><strong class="text-white" data-i18n="contact_aff_study_label">Afiliasi Studi:</strong> National Dong Hwa University, Hualien, Taiwan</p>
-                        <div class="flex flex-wrap items-center gap-2 pt-1">
-                            <strong class="text-white">Email:</strong>
-                            <a href="mailto:dedibae85@gmail.com" class="text-amber-400 hover:underline">dedibae85@gmail.com</a>
-                            <button id="copy-email-btn" type="button"
-                                    class="ml-1 inline-flex items-center gap-1 px-2 py-0.5 rounded bg-slate-800 border border-slate-700 hover:border-amber-400/60 text-[11px] text-slate-300 hover:text-white transition">
-                                <span id="copy-email-text" data-i18n="copy_email">Salin</span>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Desain Tautan Cepat Elegan (Unified Dark-Glass) -->
-                <div class="md:col-span-5 reveal bg-slate-800/60 backdrop-blur-sm p-6 rounded-2xl border border-slate-700/80 space-y-4 shadow-xl">
-                    <h3 class="font-semibold text-base text-white tracking-wide" data-i18n="quick_links_title">Tautan Cepat</h3>
-
-                    <div class="space-y-2.5 text-sm">
-                        <!-- Primary Action (WhatsApp dengan pesan otomatis) -->
-                        <a href="https://wa.me/6285255889883?text=Halo%20Pak%20Dedi%2C%20saya%20mengunjungi%20portofolio%20dedibae.my.id%20dan%20ingin%20berdiskusi%20terkait%20kolaborasi."
-                           target="_blank" rel="noopener noreferrer"
-                           class="group flex items-center justify-between w-full py-3 px-4 bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold rounded-xl transition">
-                            <span class="flex items-center gap-3">
-                                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-                                <span data-i18n="link_wa">Chat via WhatsApp</span>
-                            </span>
-                            <span class="transition-transform group-hover:translate-x-0.5">→</span>
-                        </a>
-
-                        <!-- Secondary Unified Glass Buttons -->
-                        <a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer"
-                           class="group flex items-center justify-between w-full py-3 px-4 bg-slate-900/70 hover:bg-slate-800 border border-slate-700 hover:border-amber-500/50 text-slate-200 font-medium rounded-xl transition">
-                            <span class="flex items-center gap-3">
-                                <svg class="w-4 h-4 text-sky-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
-                                <span>Portal TOEFL PBT Prediction</span>
-                            </span>
-                            <span class="text-slate-500 group-hover:text-amber-400 transition">↗</span>
-                        </a>
-
-                        <a href="https://photography.dedibae.my.id/" target="_blank" rel="noopener noreferrer"
-                           class="group flex items-center justify-between w-full py-3 px-4 bg-slate-900/70 hover:bg-slate-800 border border-slate-700 hover:border-amber-500/50 text-slate-200 font-medium rounded-xl transition">
-                            <span class="flex items-center gap-3">
-                                <svg class="w-4 h-4 text-amber-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
-                                <span data-i18n="link_photo">Portofolio Fotografi</span>
-                            </span>
-                            <span class="text-slate-500 group-hover:text-amber-400 transition">↗</span>
-                        </a>
-
-                        <!-- PENTING: Ganti URL LinkedIn di bawah dengan URL profil asli Anda (contoh: https://www.linkedin.com/in/dedibae/) -->
-                        <a href="https://www.linkedin.com/in/dedi-bae-79b509108/" target="_blank" rel="noopener noreferrer"
-                           class="group flex items-center justify-between w-full py-3 px-4 bg-slate-900/70 hover:bg-slate-800 border border-slate-700 hover:border-amber-500/50 text-slate-200 font-medium rounded-xl transition">
-                            <span class="flex items-center gap-3">
-                                <svg class="w-4 h-4 text-blue-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-                                <span data-i18n="link_linkedin">Terhubung di LinkedIn</span>
-                            </span>
-                            <span class="text-slate-500 group-hover:text-amber-400 transition">↗</span>
-                        </a>
-
-                        <!-- OPSIONAL: Aktifkan tombol ini jika Anda mengunggah file CV PDF (misal ./CV-Dedi.pdf) -->
-                        <!--
-                        <a href="./CV-Dedi.pdf" target="_blank" rel="noopener noreferrer"
-                           class="group flex items-center justify-between w-full py-3 px-4 bg-slate-900/70 hover:bg-slate-800 border border-slate-700 hover:border-amber-500/50 text-slate-200 font-medium rounded-xl transition">
-                            <span class="flex items-center gap-3">
-                                <svg class="w-4 h-4 text-emerald-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                                <span data-i18n="link_cv">Unduh CV Akademik (PDF)</span>
-                            </span>
-                            <span class="text-slate-500 group-hover:text-amber-400 transition">↓</span>
-                        </a>
-                        -->
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-slate-950 text-slate-400 py-8 text-xs border-t border-slate-800/80">
-        <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
-            <p>© <span id="year">2026</span> Dedi — dedibae.my.id. All rights reserved.</p>
-            <p data-i18n="footer_note">Dihosting secara mandiri dengan arsitektur web statis modern.</p>
+        <div class="stat">
+          <div class="big">8</div>
+          <div class="cap" data-id="Minggu Intervensi" data-en="Weeks of Intervention">Minggu Intervensi</div>
         </div>
-    </footer>
+      </div>
+    </div>
+  </section>
 
-    <!-- Interactive Scripts: Mobile Menu, ID/EN i18n, Scroll Reveal, Active Nav, Copy Email -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            document.getElementById('year').textContent = new Date().getFullYear();
-            /* 1. KAMUS BAHASA (ID / EN) */
-            const translations = {
-                id: {
-                    nav_profile: "Profil",
-                    nav_research: "Riset",
-                    nav_projects: "Karya Digital",
-                    nav_publications: "Publikasi",
-                    nav_gallery: "Fotografi",
-                    nav_contact: "Kolaborasi",
-                    nav_cta: "Hubungi Saya",
-                    hero_badge: "EFL Educator • Doctoral Researcher (NDHU, Taiwan)",
-                    hero_title: "Menjembatani Pedagogi Bahasa Inggris & Kecerdasan Buatan.",
-                    hero_desc: 'Selamat datang di ruang digital saya. Saya <strong class="text-slate-900">Dedi</strong>, dosen di sebuah universitas di <strong class="text-slate-900">Palopo</strong> yang saat ini sedang menempuh studi doktoral (S3) di <strong class="text-slate-900">National Dong Hwa University (NDHU), Taiwan</strong>. Fokus utama saya adalah mengeksplorasi pemanfaatan AI generatif berbasis suara untuk membangun kepercayaan diri dan kefasihan berbicara mahasiswa EFL.',
-                    hero_btn_toefl: "Portal TOEFL Prediction",
-                    meta_study_label: "Studi Doktoral",
-                    meta_home_label: "Afiliasi Asal",
-                    meta_home_val: "Universitas di Palopo",
-                    meta_status_label: "Ketersediaan",
-                    meta_status_val: "Terbuka untuk Kolaborasi",
-                    research_eyebrow: "Kepakaran Akademik",
-                    research_title: "Fokus Riset & Kepakaran",
-                    research_subtitle: "Area kajian akademik yang sedang saya kembangkan dalam disertasi doktoral, publikasi, dan praktik pengajaran.",
-                    research_1_desc: 'Pemanfaatan mitra percakapan berbasis AI interaktif (<em>Voice-based LLM</em>) untuk menurunkan kecemasan berbahasa (<em>affective filter</em>) dan meningkatkan kelancaran berbicara mahasiswa tingkat pemula (CEFR A1–A2).',
-                    research_2_desc: 'Integrasi <em>Communicative Language Teaching</em> (CLT) dan <em>Sociocultural Theory</em> dalam merancang interaksi kelas bahasa Inggris yang berpusat pada mahasiswa dan kontekstual.',
-                    research_3_desc: 'Pengembangan perangkat asesmen digital, evaluasi kemahiran bahasa Inggris (<a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="text-amber-700 font-medium hover:underline">TOEFL Prediction</a>), serta pemanfaatan ekosistem digital untuk memperluas akses pendidikan tinggi.',
-                    showcase_eyebrow: "Ekosistem Digital & EdTech",
-                    showcase_title: "Karya & Platform Pembelajaran",
-                    showcase_subtitle: "Selain meneliti, saya membangun perangkat web praktis untuk membantu mahasiswa mempersiapkan standar kemahiran bahasa Inggris secara mandiri.",
-                    toefl_title: "Portal TOEFL PBT Prediction Test",
-                    toefl_desc: "Platform simulasi prediksi TOEFL Paper-Based Test (PBT) berbasis web yang dirancang khusus bagi mahasiswa dan akademisi untuk berlatih menghadapi standar tes kemahiran bahasa Inggris secara terstruktur, cepat, dan mudah diakses.",
-                    toefl_feat_1: "Listening, Structure & Reading",
-                    toefl_feat_2: "Simulasi waktu & estimasi skor",
-                    toefl_feat_3: "Ramah perangkat mobile & desktop",
-                    toefl_feat_4: "Dikembangkan untuk mahasiswa EFL",
-                    toefl_cta: "Buka Portal TOEFL",
-                    toefl_note: "Akses peserta terdaftar dengan token ujian",
-                    eco_eduhub_desc: "Portal perkuliahan multi-kelas: presensi, materi, tugas, ujian CBT, nilai, dan RPS untuk mahasiswa.",
-                    eco_mengaji_title: "Belajar Al-Qur'an",
-                    eco_mengaji_desc: "Aplikasi belajar Al-Qur'an lengkap 114 surah dengan transliterasi, terjemahan, audio per ayat, dan hafalan Juz 30.",
-                    eco_photo_title: "Portofolio Fotografi",
-                    eco_photo_desc: "Jurnal visual @dbae_photostory: lanskap, jalanan, potret, dan catatan perjalanan di Taiwan.",
-                    eco_visit: "Kunjungi ↗",
-                    pub_eyebrow: "Rekam Jejak Ilmiah",
-                    pub_title: "Riset Terkini & Kuliah Tamu",
-                    pub_subtitle: "Catatan proyek penelitian, publikasi ilmiah, dan sesi berbagi akademik.",
-                    pub_all_link: "Lihat daftar lengkap di Google Scholar →",
-                    pub_1_tag: "Disertasi Doktoral • NDHU (2026)",
-                    pub_1_desc: "Penelitian metode campuran convergent parallel dengan intervensi 8 minggu yang mengevaluasi pengaruh latihan berbicara berbantuan ChatGPT Voice terhadap kefasihan, kepercayaan diri, dan keterlibatan kelas mahasiswa EFL di Palopo.",
-                    pub_2_tag: "Kuliah Tamu • Palopo (2026)",
-                    pub_2_meta: "Program Studi Pedagogi",
-                    pub_2_desc: "Kuliah tamu daring bagi mahasiswa Pendidikan di Palopo yang membahas transformasi digital pendidikan tinggi, tata sosial, dan peluang studi lanjut di Taiwan.",
-                    gallery_title: "Lensa & Perjalanan",
-                    gallery_subtitle: "Catatan visual di sela aktivitas riset—dari pesisir timur Hualien hingga sudut jalanan dan lanskap.",
-                    gallery_cta: "Kunjungi Galeri Foto",
-                    photo_1_title: "Lapangan Hijau NDHU",
-                    photo_2_title: "Menara Kaca & Palem",
-                    photo_3_title: "Jalan Pepohonan Kampus",
-                    photo_view: "Lihat ↗",
-                    gallery_banner: 'Ingin melihat koleksi karya fotografi penuh beserta detail lensa dan kategori (<em>Landscape, Street & Urban, Portrait, Taiwan Diaries</em>)?',
-                    gallery_banner_link: "Jelajahi photography.dedibae.my.id →",
-                    contact_eyebrow: "Jejaring & Diskusi",
-                    contact_title: "Mari Berkolaborasi",
-                    contact_desc: 'Terbuka untuk diskusi riset bersama (<em>joint research</em>), undangan kuliah tamu (<em>guest lecture</em>), lokakarya pemanfaatan AI dalam pembelajaran bahasa, maupun jejaring akademik antar-institusi.',
-                    contact_aff_home_label: "Afiliasi Asal:",
-                    contact_aff_home_val: "Universitas di Palopo, Sulawesi Selatan, Indonesia",
-                    contact_aff_study_label: "Afiliasi Studi:",
-                    copy_email: "Salin",
-                    copied_email: "Tersalin!",
-                    quick_links_title: "Tautan Cepat",
-                    link_wa: "Chat via WhatsApp",
-                    link_photo: "Portofolio Fotografi",
-                    link_linkedin: "Terhubung di LinkedIn",
-                    link_cv: "Unduh CV Akademik (PDF)",
-                    footer_note: "Dihosting secara mandiri dengan arsitektur web statis modern."
-                },
-                en: {
-                    nav_profile: "Profile",
-                    nav_research: "Research",
-                    nav_projects: "Digital Works",
-                    nav_publications: "Publications",
-                    nav_gallery: "Photography",
-                    nav_contact: "Collaborate",
-                    nav_cta: "Get in Touch",
-                    hero_badge: "EFL Educator • Doctoral Researcher (NDHU, Taiwan)",
-                    hero_title: "Bridging English Language Pedagogy & Artificial Intelligence.",
-                    hero_desc: 'Welcome to my digital space. I am <strong class="text-slate-900">Dedi</strong>, a university lecturer from <strong class="text-slate-900">Palopo, Indonesia</strong>, currently pursuing my doctoral degree (Ph.D.) at <strong class="text-slate-900">National Dong Hwa University (NDHU), Taiwan</strong>. My research explores voice-based generative AI to cultivate speaking fluency, confidence, and engagement among EFL learners.',
-                    hero_btn_toefl: "TOEFL Prediction Portal",
-                    meta_study_label: "Doctoral Studies",
-                    meta_home_label: "Home Affiliation",
-                    meta_home_val: "University in Palopo",
-                    meta_status_label: "Availability",
-                    meta_status_val: "Open for Collaboration",
-                    research_eyebrow: "Academic Expertise",
-                    research_title: "Research Focus & Interests",
-                    research_subtitle: "Core academic areas I am advancing through my doctoral dissertation, scholarly publications, and teaching practice.",
-                    research_1_desc: 'Leveraging interactive AI conversational partners (<em>Voice-based LLMs</em>) to lower speaking anxiety (<em>affective filter</em>) and strengthen oral fluency among elementary-level university EFL students (CEFR A1–A2).',
-                    research_2_desc: 'Integrating <em>Communicative Language Teaching</em> (CLT) and <em>Sociocultural Theory</em> to design student-centered, contextual, and engaging English language classrooms.',
-                    research_3_desc: 'Developing digital assessment tools, English proficiency simulations (<a href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener noreferrer" class="text-amber-700 font-medium hover:underline">TOEFL Prediction</a>), and web ecosystems to expand higher education accessibility.',
-                    showcase_eyebrow: "Digital Ecosystem & EdTech",
-                    showcase_title: "Featured Learning Platform",
-                    showcase_subtitle: "Beyond academic research, I build practical web tools that empower students to prepare for standardized English proficiency tests independently.",
-                    toefl_title: "TOEFL PBT Prediction Test Portal",
-                    toefl_desc: "A web-based TOEFL Paper-Based Test (PBT) simulation portal tailored for university students and scholars to practice standardized English proficiency assessments in a structured, responsive, and accessible environment.",
-                    toefl_feat_1: "Listening, Structure & Reading",
-                    toefl_feat_2: "Timed simulation & score estimation",
-                    toefl_feat_3: "Mobile & desktop friendly",
-                    toefl_feat_4: "Built specifically for EFL learners",
-                    toefl_cta: "Launch TOEFL Portal",
-                    toefl_note: "Access for registered participants with a test token",
-                    eco_eduhub_desc: "A multi-class course portal: attendance, materials, assignments, CBT exams, grades, and course plans (RPS) for students.",
-                    eco_mengaji_title: "Learn the Qur'an",
-                    eco_mengaji_desc: "A complete Qur'an learning app with 114 surahs, transliteration, translation, per-ayah audio, and Juz 30 memorisation.",
-                    eco_photo_title: "Photography Portfolio",
-                    eco_photo_desc: "The @dbae_photostory visual journal: landscapes, street scenes, portraits, and Taiwan travel notes.",
-                    eco_visit: "Visit ↗",
-                    pub_eyebrow: "Scholarly Track Record",
-                    pub_title: "Current Research & Guest Lectures",
-                    pub_subtitle: "Selected ongoing research projects, publications, and academic sharing sessions.",
-                    pub_all_link: "View full list on Google Scholar →",
-                    pub_1_tag: "Doctoral Dissertation • NDHU (2026)",
-                    pub_1_desc: "A convergent parallel mixed-methods study with an 8-week intervention evaluating the effects of ChatGPT Voice speaking practice on fluency, confidence, and classroom engagement among university EFL students in Palopo.",
-                    pub_2_tag: "Guest Lecture • Palopo (2026)",
-                    pub_2_meta: "Pedagogy Department",
-                    pub_2_desc: "An online guest lecture for undergraduate Education students in Palopo examining higher education digital transformation, academic culture, and study-abroad pathways in Taiwan.",
-                    gallery_title: "Lens & Journeys",
-                    gallery_subtitle: "Visual field notes between research chapters—from Hualien's east coast to street scenes and quiet landscapes.",
-                    gallery_cta: "Visit Photo Gallery",
-                    photo_1_title: "The NDHU Green Lawn",
-                    photo_2_title: "Glass Tower & Palms",
-                    photo_3_title: "Tree-Lined Campus Path",
-                    photo_view: "View ↗",
-                    gallery_banner: 'Want to explore the full photography collection complete with lens details and categories (<em>Landscape, Street & Urban, Portrait, Taiwan Diaries</em>)?',
-                    gallery_banner_link: "Explore photography.dedibae.my.id →",
-                    contact_eyebrow: "Network & Dialogue",
-                    contact_title: "Let's Collaborate",
-                    contact_desc: 'Open to <em>joint research</em> discussions, <em>guest lecture</em> invitations, workshops on AI integration in language teaching, and cross-institutional academic networking.',
-                    contact_aff_home_label: "Home Affiliation:",
-                    contact_aff_home_val: "University in Palopo, South Sulawesi, Indonesia",
-                    contact_aff_study_label: "Current Institution:",
-                    copy_email: "Copy",
-                    copied_email: "Copied!",
-                    quick_links_title: "Quick Links",
-                    link_wa: "Chat via WhatsApp",
-                    link_photo: "Photography Portfolio",
-                    link_linkedin: "Connect on LinkedIn",
-                    link_cv: "Download Academic CV (PDF)",
-                    footer_note: "Self-hosted on a modern static web architecture."
-                }
-            };
+  <!-- PLATFORMS -->
+  <section id="platform">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="no">02</span>
+        <h2 data-id="Ekosistem Platform" data-en="Platform Ecosystem">Ekosistem Platform</h2>
+        <p data-id="Lima platform yang saya bangun dan kelola — masing-masing lahir dari kebutuhan nyata pembelajar." data-en="Five platforms I build and run — each born from a real learner need.">Lima platform yang saya bangun dan kelola — masing-masing lahir dari kebutuhan nyata pembelajar.</p>
+      </div>
 
-            let currentLang = localStorage.getItem('dedibae_lang') || 'id';
+      <a class="featured" href="https://toefl.dedibae.my.id/" target="_blank" rel="noopener">
+        <div class="txt">
+          <p class="k" data-id="Platform Unggulan" data-en="Featured Platform">Platform Unggulan</p>
+          <h3>TOEFL PBT Prediction Test</h3>
+          <p data-id="Tes prediksi TOEFL PBT untuk mengukur kesiapan sebelum ujian resmi — lengkap dengan Listening, Structure, dan Reading." data-en="A TOEFL PBT prediction test to gauge readiness before the official exam — covering Listening, Structure, and Reading.">Tes prediksi TOEFL PBT untuk mengukur kesiapan sebelum ujian resmi — lengkap dengan Listening, Structure, dan Reading.</p>
+          <span class="visit">toefl.dedibae.my.id <span aria-hidden="true">↗</span></span>
+        </div>
+        <div class="art" aria-hidden="true">
+          <div class="skills"><span>Listening</span><span>Structure</span><span>Reading</span></div>
+          <div class="toefl">TOEFL</div>
+        </div>
+      </a>
 
-            function applyLanguage(lang) {
-                currentLang = lang;
-                localStorage.setItem('dedibae_lang', lang);
-                document.documentElement.lang = lang;
+      <div class="plat-grid">
+        <a class="pcard" href="https://edu.dedibae.my.id/" target="_blank" rel="noopener">
+          <span class="dom">edu.dedibae.my.id</span>
+          <h3>Dedi EduHub</h3>
+          <p data-id="Portal belajar multi-kelas untuk mahasiswa: materi, tugas, dan aktivitas kelas dalam satu tempat." data-en="A multi-class learning portal for students: materials, assignments, and class activities in one place.">Portal belajar multi-kelas untuk mahasiswa: materi, tugas, dan aktivitas kelas dalam satu tempat.</p>
+          <span class="visit"><span data-id="Kunjungi" data-en="Visit">Kunjungi</span> ↗</span>
+        </a>
+        <a class="pcard" href="https://mengaji.dedibae.my.id/" target="_blank" rel="noopener">
+          <span class="dom">mengaji.dedibae.my.id</span>
+          <h3>Belajar Al-Qur'an</h3>
+          <p data-id="Belajar dan menghafal Al-Qur'an bertahap: audio per ayat, transliterasi, dan terjemahan Bahasa Indonesia." data-en="Learn and memorise the Qur'an step by step: per-ayah audio, transliteration, and Indonesian translation.">Belajar dan menghafal Al-Qur'an bertahap: audio per ayat, transliterasi, dan terjemahan Bahasa Indonesia.</p>
+          <span class="visit"><span data-id="Kunjungi" data-en="Visit">Kunjungi</span> ↗</span>
+        </a>
+        <a class="pcard" href="https://taiwan.dedibae.my.id/" target="_blank" rel="noopener">
+          <span class="dom">taiwan.dedibae.my.id</span>
+          <h3>ULES Taiwan Study Bridge</h3>
+          <p data-id="Pendampingan studi lanjut ke Taiwan untuk jenjang S1, S2, S3, dan non-degree — dari asesmen hingga keberangkatan." data-en="Mentoring for further study in Taiwan — bachelor's, master's, doctoral, and non-degree — from assessment to departure.">Pendampingan studi lanjut ke Taiwan untuk jenjang S1, S2, S3, dan non-degree — dari asesmen hingga keberangkatan.</p>
+          <span class="visit"><span data-id="Kunjungi" data-en="Visit">Kunjungi</span> ↗</span>
+        </a>
+        <a class="pcard" href="https://photography.dedibae.my.id/" target="_blank" rel="noopener">
+          <span class="dom">photography.dedibae.my.id</span>
+          <h3>@dbae_photostory</h3>
+          <p data-id="Fotografi wisuda &amp; akademik, potret personal, dan acara di Taiwan dengan kamera Fujifilm." data-en="Graduation &amp; academic photography, personal portraits, and events in Taiwan, shot on Fujifilm.">Fotografi wisuda &amp; akademik, potret personal, dan acara di Taiwan dengan kamera Fujifilm.</p>
+          <span class="visit"><span data-id="Kunjungi" data-en="Visit">Kunjungi</span> ↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
 
-                const dict = translations[lang];
-                document.querySelectorAll('[data-i18n]').forEach(el => {
-                    const key = el.getAttribute('data-i18n');
-                    if (dict[key]) el.textContent = dict[key];
-                });
-                document.querySelectorAll('[data-i18n-html]').forEach(el => {
-                    const key = el.getAttribute('data-i18n-html');
-                    if (dict[key]) el.innerHTML = dict[key];
-                });
+  <!-- TEACHING -->
+  <section id="mengajar">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="no">03</span>
+        <h2 data-id="Mengajar &amp; Berbagi" data-en="Teaching &amp; Sharing">Mengajar &amp; Berbagi</h2>
+        <p data-id="Kuliah tamu, lokakarya, dan jejak akademik yang bisa diverifikasi." data-en="Guest lectures, workshops, and a verifiable academic footprint.">Kuliah tamu, lokakarya, dan jejak akademik yang bisa diverifikasi.</p>
+      </div>
+      <div class="teach">
+        <div class="tlist">
+          <div class="trow">
+            <p class="k" data-id="Kuliah Tamu" data-en="Guest Lecture">Kuliah Tamu</p>
+            <h3>Modern Education, Technology Integration, and Academic Culture in Taiwan</h3>
+            <p data-id="Berbagi pengalaman studi dan budaya akademik Taiwan kepada mahasiswa dan dosen di Indonesia." data-en="Sharing study experience and Taiwan's academic culture with students and lecturers in Indonesia.">Berbagi pengalaman studi dan budaya akademik Taiwan kepada mahasiswa dan dosen di Indonesia.</p>
+          </div>
+          <div class="trow">
+            <p class="k" data-id="Lokakarya AI" data-en="AI Workshop">Lokakarya AI</p>
+            <h3 data-id="AI untuk Latihan Speaking &amp; Mengajar Bahasa" data-en="AI for Speaking Practice &amp; Language Teaching">AI untuk Latihan Speaking &amp; Mengajar Bahasa</h3>
+            <p data-id="Praktik langsung memakai AI berbasis suara sebagai mitra latihan speaking dan alat bantu mengajar EFL." data-en="Hands-on practice using voice-based AI as a speaking-practice partner and an EFL teaching aid.">Praktik langsung memakai AI berbasis suara sebagai mitra latihan speaking dan alat bantu mengajar EFL.</p>
+          </div>
+        </div>
+        <div class="profiles">
+          <h3 data-id="Profil Akademik" data-en="Academic Profiles">Profil Akademik</h3>
+          <p data-id="Publikasi dan identitas peneliti saya tercatat di dua profil resmi berikut." data-en="My publications and researcher identity are recorded in these two official profiles.">Publikasi dan identitas peneliti saya tercatat di dua profil resmi berikut.</p>
+          <a href="https://scholar.google.com/citations?user=ak1FSVkAAAAJ&hl=en" target="_blank" rel="noopener">
+            <span>Google Scholar<small data-id="Publikasi &amp; sitasi" data-en="Publications &amp; citations">Publikasi &amp; sitasi</small></span><span aria-hidden="true">↗</span>
+          </a>
+          <a href="https://orcid.org/0009-0005-9049-858X" target="_blank" rel="noopener">
+            <span>ORCID<small>0009-0005-9049-858X</small></span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-                // Update tombol toggle bahasa
-                document.querySelectorAll('.lang-btn').forEach(btn => {
-                    const isActive = btn.getAttribute('data-lang') === lang;
-                    btn.classList.toggle('bg-white', isActive);
-                    btn.classList.toggle('text-slate-900', isActive);
-                    btn.classList.toggle('shadow-sm', isActive);
-                    btn.classList.toggle('text-slate-500', !isActive);
-                });
-            }
+  <!-- LENS -->
+  <section id="lensa">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="no">04</span>
+        <h2 data-id="Lensa &amp; Perjalanan" data-en="Lens &amp; Journeys">Lensa &amp; Perjalanan</h2>
+        <p data-id="Kampus National Dong Hwa University di Hualien — rumah kedua selama studi doktoral, diabadikan lewat lensa saya." data-en="National Dong Hwa University in Hualien — a second home during doctoral study, captured through my lens.">Kampus National Dong Hwa University di Hualien — rumah kedua selama studi doktoral, diabadikan lewat lensa saya.</p>
+      </div>
+      <div class="lens">
+        <figure>
+          <div class="ph"><img src="foto-ndhu-1.webp" alt="Lapangan hijau luas di kampus NDHU dengan gedung bata di kejauhan"></div>
+          <figcaption><span style="color:inherit;font-weight:600" data-id="Lapangan Hijau NDHU" data-en="NDHU Green Lawn">Lapangan Hijau NDHU</span><span>Hualien</span></figcaption>
+        </figure>
+        <figure>
+          <div class="ph"><img src="foto-ndhu-2.webp" alt="Menara kaca NDHU menjulang di antara pohon palem"></div>
+          <figcaption><span style="color:inherit;font-weight:600" data-id="Menara Kaca &amp; Palem" data-en="Glass Tower &amp; Palms">Menara Kaca &amp; Palem</span><span>NDHU</span></figcaption>
+        </figure>
+        <figure>
+          <div class="ph"><img src="foto-ndhu-3.webp" alt="Jalan kampus NDHU diapit pepohonan tinggi dan gedung bata"></div>
+          <figcaption><span style="color:inherit;font-weight:600" data-id="Jalan Pepohonan Kampus" data-en="Tree-Lined Campus Path">Jalan Pepohonan Kampus</span><span>NDHU</span></figcaption>
+        </figure>
+      </div>
+      <div class="lens-note">
+        <p data-id="Di luar riset dan kelas, saya memotret wisuda, potret, dan acara di Taiwan sebagai @dbae_photostory." data-en="Beyond research and the classroom, I photograph graduations, portraits, and events in Taiwan as @dbae_photostory.">Di luar riset dan kelas, saya memotret wisuda, potret, dan acara di Taiwan sebagai @dbae_photostory.</p>
+        <a href="https://photography.dedibae.my.id/" target="_blank" rel="noopener"><span data-id="Lihat portofolio fotografi" data-en="View photography portfolio">Lihat portofolio fotografi</span> ↗</a>
+      </div>
+    </div>
+  </section>
 
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.addEventListener('click', () => applyLanguage(btn.getAttribute('data-lang')));
-            });
-            applyLanguage(currentLang);
+  <!-- CONTACT -->
+  <div class="wrap">
+    <div class="contact" id="kontak">
+      <h2 data-id="Mari Berkolaborasi" data-en="Let's Collaborate">Mari Berkolaborasi</h2>
+      <p data-id="Terbuka untuk kolaborasi riset AI dalam pembelajaran bahasa, kuliah tamu, lokakarya, pendampingan studi ke Taiwan, dan sesi fotografi." data-en="Open to research collaboration on AI in language learning, guest lectures, workshops, Taiwan study mentoring, and photography sessions.">Terbuka untuk kolaborasi riset AI dalam pembelajaran bahasa, kuliah tamu, lokakarya, pendampingan studi ke Taiwan, dan sesi fotografi.</p>
+      <div class="cta-row">
+        <a class="btn btn-light" href="https://wa.me/6285255889883" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-outline" href="mailto:dedibae85@gmail.com">dedibae85@gmail.com</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/dedi-bae-79b509108/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+  </div>
+</main>
 
-            /* 2. NAVIGASI MOBILE (HAMBURGER MENU) */
-            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const iconOpen = document.getElementById('icon-open');
-            const iconClose = document.getElementById('icon-close');
+<footer>
+  <div class="wrap foot">
+    <div>
+      <span class="brand">DEDI <span style="color:var(--terra)">ACO</span></span>
+      <p data-id="Researcher · Educator &amp; Builder · Photographer" data-en="Researcher · Educator &amp; Builder · Photographer">Researcher · Educator &amp; Builder · Photographer</p>
+    </div>
+    <div>
+      <p data-id="Afiliasi asal: Universitas di Palopo, Indonesia" data-en="Home affiliation: a university in Palopo, Indonesia">Afiliasi asal: Universitas di Palopo, Indonesia</p>
+      <p data-id="Studi doktoral: National Dong Hwa University, Taiwan" data-en="Doctoral study: National Dong Hwa University, Taiwan">Studi doktoral: National Dong Hwa University, Taiwan</p>
+    </div>
+  </div>
+</footer>
 
-            function toggleMobileMenu(forceClose = false) {
-                const isHidden = forceClose ? true : !mobileMenu.classList.contains('hidden');
-                mobileMenu.classList.toggle('hidden', isHidden);
-                iconOpen.classList.toggle('hidden', !isHidden);
-                iconClose.classList.toggle('hidden', isHidden);
-                mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
-            }
-
-            mobileMenuBtn.addEventListener('click', () => toggleMobileMenu(false));
-            document.querySelectorAll('.mobile-nav-link').forEach(link => {
-                link.addEventListener('click', () => toggleMobileMenu(true));
-            });
-
-            /* 3. ANIMASI SCROLL REVEAL */
-            const revealEls = document.querySelectorAll('.reveal');
-            if ('IntersectionObserver' in window) {
-                const revealObserver = new IntersectionObserver((entries, observer) => {
-                    entries.forEach(entry => {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add('active');
-                            observer.unobserve(entry.target);
-                        }
-                    });
-                }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
-
-                revealEls.forEach(el => revealObserver.observe(el));
-            } else {
-                revealEls.forEach(el => el.classList.add('active'));
-            }
-
-            /* 4. HIGHLIGHT LINK NAVBAR AKTIF SAAT SCROLL */
-            const sections = document.querySelectorAll('main section[id]');
-            const navLinks = document.querySelectorAll('.nav-link');
-
-            if ('IntersectionObserver' in window) {
-                const navObserver = new IntersectionObserver((entries) => {
-                    entries.forEach(entry => {
-                        if (entry.isIntersecting) {
-                            const id = entry.target.getAttribute('id');
-                            navLinks.forEach(link => {
-                                const isMatch = link.getAttribute('href') === `#${id}`;
-                                link.classList.toggle('text-amber-700', isMatch);
-                                link.classList.toggle('font-semibold', isMatch);
-                            });
-                        }
-                    });
-                }, { rootMargin: '-30% 0px -60% 0px' });
-
-                sections.forEach(sec => navObserver.observe(sec));
-            }
-
-            /* 5. SALIN EMAIL INTERAKTIF */
-            const copyBtn = document.getElementById('copy-email-btn');
-            const copyText = document.getElementById('copy-email-text');
-
-            copyBtn.addEventListener('click', async () => {
-                try {
-                    await navigator.clipboard.writeText('dedibae85@gmail.com');
-                    copyText.textContent = translations[currentLang].copied_email;
-                    copyBtn.classList.add('border-emerald-400', 'text-emerald-300');
-                    setTimeout(() => {
-                        copyText.textContent = translations[currentLang].copy_email;
-                        copyBtn.classList.remove('border-emerald-400', 'text-emerald-300');
-                    }, 2000);
-                } catch {
-                    window.location.href = 'mailto:dedibae85@gmail.com';
-                }
-            });
-        });
-    </script>
+<script>
+  (function () {
+    var btnId = document.getElementById('btn-id');
+    var btnEn = document.getElementById('btn-en');
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      var nodes = document.querySelectorAll('[data-id][data-en]');
+      for (var i = 0; i < nodes.length; i++) {
+        nodes[i].textContent = nodes[i].getAttribute('data-' + lang);
+      }
+      btnId.classList.toggle('active', lang === 'id');
+      btnEn.classList.toggle('active', lang === 'en');
+      document.title = lang === 'en'
+        ? 'Dedi Aco — Researcher, Educator & Builder, Photographer | dedibae.my.id'
+        : 'Dedi Aco — Researcher, Educator & Builder, Photographer | dedibae.my.id';
+    }
+    btnId.addEventListener('click', function () { setLang('id'); });
+    btnEn.addEventListener('click', function () { setLang('en'); });
+  })();
+</script>
 </body>
 </html>
