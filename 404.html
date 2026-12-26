@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="robots" content="noindex" />
+<meta name="description" content="Halaman tidak ditemukan di dedibae.my.id — kembali ke profil Dedi Aco atau buka Research Hub." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d4f49'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' fill='%23f7f1e5' font-family='Georgia,serif' font-size='56' font-weight='bold'>D</text></svg>" />
+<title>Halaman Tidak Ditemukan — Dedi Aco | dedibae.my.id</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f7f1e5; --cream-2:#efe5d2; --paper:#fffdf7;
+    --ink:#1d2622; --ink-soft:#47544d;
+    --teal:#0d4f49; --teal-deep:#09332f; --terra:#bc5633; --gold:#c39a3f;
+    --line:rgba(29,38,34,.16);
+    --serif:"Newsreader",Georgia,serif;
+    --sans:"Archivo",-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.6;
+    min-height:100vh;display:flex;flex-direction:column;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;width:100%}
+  button{min-height:2.25rem;font-family:inherit;cursor:pointer}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(247,241,229,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .head-in{display:flex;align-items:center;gap:20px;padding:14px 24px;max-width:1180px;margin:0 auto}
+  .brand{font-weight:900;letter-spacing:.18em;font-size:.95rem;text-decoration:none;white-space:nowrap}
+  .brand span{color:var(--terra)}
+  .lang{display:flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;flex:none;margin-left:auto}
+  .lang button{border:0;background:transparent;padding:6px 14px;font-weight:700;font-size:.8rem;letter-spacing:.06em;color:var(--ink-soft)}
+  .lang button.active{background:var(--teal);color:#fff}
+
+  main{flex:1;display:flex;align-items:center;position:relative;overflow:hidden;padding:72px 0}
+  main::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(560px 300px at 12% 0%,rgba(195,154,63,.16),transparent 65%),
+    radial-gradient(560px 320px at 88% 8%,rgba(13,79,73,.13),transparent 65%);pointer-events:none}
+  main .wrap{position:relative;text-align:center}
+  .kode{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--terra);
+    font-size:clamp(4.5rem,14vw,8rem);line-height:1;margin:0}
+  h1{margin:10px 0 0;font-family:var(--serif);font-weight:600;line-height:1.1;
+    font-size:clamp(2rem,5.5vw,3.2rem)}
+  .pesan{margin:18px auto 0;max-width:52ch;color:var(--ink-soft);font-size:1.02rem}
+  .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+  .btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;font-size:.95rem;
+    padding:14px 28px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .18s ease,background .18s ease,color .18s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-solid{background:var(--teal);border-color:var(--teal);color:#fff}
+  .btn-solid:hover{background:var(--teal-deep)}
+  .btn-ghost{background:transparent;color:var(--ink)}
+  .btn-ghost:hover{background:var(--cream-2)}
+
+  footer{padding:34px 0 44px;border-top:1px solid var(--line)}
+  .foot{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;color:var(--ink-soft);font-size:.9rem}
+  .foot .brand{color:var(--ink)}
+  .foot p{margin:6px 0 0;max-width:52ch}
+
+  @media (max-width:860px){
+    .head-in{padding:12px 18px}
+    .wrap{padding:0 18px}
+    main{padding:52px 0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="head-in">
+    <a class="brand" href="/">DEDI <span>ACO</span></a>
+    <div class="lang" role="group" aria-label="Language / Bahasa">
+      <button type="button" id="btn-id" class="active">ID</button>
+      <button type="button" id="btn-en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="kode">404</p>
+    <h1 data-id="Halaman ini tidak ditemukan" data-en="This page could not be found">Halaman ini tidak ditemukan</h1>
+    <p class="pesan" data-id="Mungkin tautannya salah ketik atau halamannya sudah berpindah. Tidak apa-apa — silakan kembali ke profil utama, atau langsung buka Research Hub untuk melihat agenda riset, proyek aktif, dan publikasi saya."
+       data-en="The link may be mistyped or the page may have moved. No worries — head back to the main profile, or open the Research Hub to see my research agenda, active projects, and publications.">Mungkin tautannya salah ketik atau halamannya sudah berpindah. Tidak apa-apa — silakan kembali ke profil utama, atau langsung buka Research Hub untuk melihat agenda riset, proyek aktif, dan publikasi saya.</p>
+    <div class="cta-row">
+      <a class="btn btn-solid" href="/"><span data-id="Kembali ke Profil" data-en="Back to Profile">Kembali ke Profil</span></a>
+      <a class="btn btn-ghost" href="/riset/"><span data-id="Buka Research Hub" data-en="Open the Research Hub">Buka Research Hub</span><span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <span class="brand">DEDI <span style="color:var(--terra)">ACO</span></span>
+      <p data-id="Researcher · Educator &amp; Builder · Photographer" data-en="Researcher · Educator &amp; Builder · Photographer">Researcher · Educator &amp; Builder · Photographer</p>
+    </div>
+    <div>
+      <p data-id="Dosen Universitas Palopo · Mahasiswa doktoral NDHU Taiwan" data-en="Lecturer at Universitas Palopo · Doctoral student at NDHU, Taiwan">Dosen Universitas Palopo · Mahasiswa doktoral NDHU Taiwan</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var btnId = document.getElementById('btn-id');
+    var btnEn = document.getElementById('btn-en');
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      var nodes = document.querySelectorAll('[data-id][data-en]');
+      for (var i = 0; i < nodes.length; i++) {
+        nodes[i].textContent = nodes[i].getAttribute('data-' + lang);
+      }
+      btnId.classList.toggle('active', lang === 'id');
+      btnEn.classList.toggle('active', lang === 'en');
+      document.title = lang === 'en'
+        ? 'Page Not Found — Dedi Aco | dedibae.my.id'
+        : 'Halaman Tidak Ditemukan — Dedi Aco | dedibae.my.id';
+    }
+    btnId.addEventListener('click', function () { setLang('id'); });
+    btnEn.addEventListener('click', function () { setLang('en'); });
+  })();
+</script>
+</body>
+</html>
