@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tulisan Dedi Aco</title>
+    <link>https://dedibae.my.id/tulisan/</link>
+    <atom:link href="https://dedibae.my.id/tulisan/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Tulisan dua mingguan Dedi Aco tentang AI voice untuk latihan speaking, mengajar EFL, studi di Taiwan, dan public speaking.</description>
+    <language>id</language>
+    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Kenapa Latihan Speaking dengan AI Terasa Lebih Aman bagi Mahasiswa yang Cemas Berbicara</title>
+      <link>https://dedibae.my.id/tulisan/speaking-dengan-ai-lebih-aman/</link>
+      <guid isPermaLink="true">https://dedibae.my.id/tulisan/speaking-dengan-ai-lebih-aman/</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0800</pubDate>
+      <category>AI &amp; Speaking</category>
+      <description>Banyak mahasiswa sebenarnya tahu apa yang ingin dikatakan, tetapi berhenti sebelum kalimat pertama keluar. Tulisan ini menjelaskan kenapa berlatih speaking dengan AI sering terasa lebih aman daripada langsung tampil di depan kelas, apa kata riset tentang kecemasan berbicara, dan di mana batas rasa aman itu.</description>
+    </item>
+    <item>
+      <title>Cara Memakai ChatGPT Voice untuk Latihan Speaking 20 Menit: Prompt Siap Salin untuk Level A1–A2</title>
+      <link>https://dedibae.my.id/tulisan/latihan-speaking-chatgpt-voice-20-menit/</link>
+      <guid isPermaLink="true">https://dedibae.my.id/tulisan/latihan-speaking-chatgpt-voice-20-menit/</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0800</pubDate>
+      <category>AI &amp; Speaking</category>
+      <description>Latihan speaking tidak harus menunggu kelas atau partner yang selalu siap. Tulisan ini memberi struktur latihan 20 menit dengan ChatGPT Voice untuk level A1–A2, lengkap dengan prompt siap salin, cara meminta koreksi di akhir, dan batasan yang perlu diketahui sebelum mulai.</description>
+    </item>
+    <item>
+      <title>Di Balik Disertasi Saya: Kenapa Palopo, Kenapa Speaking, Kenapa ChatGPT Voice</title>
+      <link>https://dedibae.my.id/tulisan/di-balik-disertasi-saya/</link>
+      <guid isPermaLink="true">https://dedibae.my.id/tulisan/di-balik-disertasi-saya/</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0800</pubDate>
+      <category>AI &amp; Speaking</category>
+      <description>Disertasi saya meneliti ChatGPT Voice sebagai partner percakapan untuk latihan speaking mahasiswa EFL di Palopo. Tulisan ini bercerita kenapa tiga pilihan itu — Palopo, speaking, dan ChatGPT Voice — yang saya ambil, dan apa yang sebenarnya ingin saya buktikan sebelum menyarankan teknologi ini ke kelas mana pun.</description>
+    </item>
+  </channel>
+</rss>
