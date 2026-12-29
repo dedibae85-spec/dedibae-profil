@@ -20,6 +20,13 @@
 {"@context":"https://schema.org","@type":"Person","name":"Dedi Aco","url":"https://dedibae.my.id/","image":"https://dedibae.my.id/dediphoto.jpeg","jobTitle":"EFL Educator and Doctoral Researcher","affiliation":[{"@type":"CollegeOrUniversity","name":"National Dong Hwa University"},{"@type":"CollegeOrUniversity","name":"Universitas Palopo"}],"sameAs":["https://scholar.google.com/citations?user=ak1FSVkAAAAJ&hl=en","https://orcid.org/0009-0005-9049-858X","https://www.researchgate.net/profile/Dedi-Aco","https://www.linkedin.com/in/dedi-bae-79b509108/","https://photography.dedibae.my.id/"]}
 </script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d4f49'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' fill='%23f7f1e5' font-family='Georgia,serif' font-size='56' font-weight='bold'>D</text></svg>" />
+<meta name="theme-color" content="#0d4f49" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="Dedi Aco" />
 <title>Dedi Aco — Researcher, Educator & Builder, Photographer | dedibae.my.id</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -579,6 +586,7 @@
     <div>
       <p data-id="Afiliasi asal: Universitas Palopo, Indonesia" data-en="Home affiliation: Universitas Palopo, Indonesia">Afiliasi asal: Universitas Palopo, Indonesia</p>
       <p data-id="Studi doktoral: National Dong Hwa University, Taiwan" data-en="Doctoral study: National Dong Hwa University, Taiwan">Studi doktoral: National Dong Hwa University, Taiwan</p>
+      <p><button id="install-app" type="button" hidden style="background:var(--teal);color:#f7f1e5;border:0;border-radius:999px;padding:10px 18px;font-weight:700" data-id="Pasang Aplikasi di HP" data-en="Install App on Phone">Pasang Aplikasi di HP</button></p>
     </div>
   </div>
 </footer>
@@ -625,5 +633,27 @@
       });
     })();
   </script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js').catch(function () {});
+    });
+  }
+  (function () {
+    var deferred = null;
+    var btn = document.getElementById('install-app');
+    window.addEventListener('beforeinstallprompt', function (e) {
+      e.preventDefault();
+      deferred = e;
+      if (btn) btn.hidden = false;
+    });
+    if (btn) btn.addEventListener('click', function () {
+      if (!deferred) return;
+      deferred.prompt();
+      deferred.userChoice.then(function () { deferred = null; btn.hidden = true; });
+    });
+    window.addEventListener('appinstalled', function () { if (btn) btn.hidden = true; });
+  })();
+</script>
 </body>
 </html>
