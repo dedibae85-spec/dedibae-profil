@@ -211,6 +211,20 @@
   .lens-note p{margin:0;color:var(--ink-soft);max-width:56ch}
   .lens-note a{font-weight:700;color:var(--terra);text-decoration:none;white-space:nowrap;padding:8px 0}
 
+  .write-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .wcard{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px;text-decoration:none;
+    display:flex;flex-direction:column;gap:10px;transition:transform .2s ease,box-shadow .2s ease}
+  .wcard:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(29,38,34,.12)}
+  .wcard .rule{height:4px;width:52px;border-radius:4px;background:var(--terra)}
+  .wcard:nth-child(2) .rule{background:var(--teal)}
+  .wcard:nth-child(3) .rule{background:var(--gold,#c19a3d)}
+  .wcard .meta{margin:0;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+  .wcard h3{margin:0;font-family:var(--serif);font-weight:600;font-size:1.28rem;line-height:1.3}
+  .wcard .ringkas{margin:0;color:var(--ink-soft);font-size:.95rem;line-height:1.55}
+  .wcard .baca{margin-top:auto;font-weight:700;color:var(--terra)}
+  .write-more{margin-top:22px}
+  .write-more a{font-weight:700;color:var(--terra);text-decoration:none}
+
   /* contact */
   .contact{margin-top:88px;background:var(--teal-deep);color:#f2ecdc;border-radius:28px;padding:64px 44px;text-align:center;position:relative;overflow:hidden}
   .contact::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 280px at 50% -10%,rgba(195,154,63,.28),transparent 65%)}
@@ -240,7 +254,7 @@
     .panel:hover{flex-grow:0}
     .now{padding:26px 24px;gap:16px}
     section{padding-top:64px}
-    .cards3,.lens{grid-template-columns:1fr}
+    .cards3,.lens,.write-grid{grid-template-columns:1fr}
     .diss{grid-template-columns:1fr;padding:34px 26px;gap:22px}
     .pubs{padding:30px 24px}
     .pub{grid-template-columns:52px 1fr;gap:12px}
@@ -300,11 +314,12 @@
       padding:12px 8px;border:1.5px solid var(--teal);color:var(--teal)}
     .bottom-sheet .sheet-cv a:first-child{background:var(--teal);color:#f7f1e5}
     /* scroll snap rows */
-    .plat-grid,.lens{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;
+    .plat-grid,.lens,.write-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;
       margin-left:-18px;margin-right:-18px;padding:4px 18px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-    .plat-grid::-webkit-scrollbar,.lens::-webkit-scrollbar{display:none}
+    .plat-grid::-webkit-scrollbar,.lens::-webkit-scrollbar,.write-grid::-webkit-scrollbar{display:none}
     .plat-grid .pcard{flex:0 0 82%;scroll-snap-align:start}
     .lens figure{flex:0 0 84%;scroll-snap-align:start}
+    .write-grid .wcard{flex:0 0 82%;scroll-snap-align:start}
   }
 </style>
 </head>
@@ -386,8 +401,8 @@
       <!-- NOW -->
       <div class="now" style="text-align:left">
         <span class="tag" data-id="Saat Ini —" data-en="Now —">Saat Ini —</span>
-        <p data-id="Menyiapkan proposal disertasi tentang ChatGPT Voice sebagai mitra percakapan untuk latihan speaking mahasiswa EFL di Palopo, sambil membangun platform belajar dan berbagi praktik mengajar berbasis AI."
-           data-en="Preparing a dissertation proposal on ChatGPT Voice as a conversational partner for EFL students' speaking practice in Palopo, while building learning platforms and sharing AI-based teaching practice.">Menyiapkan proposal disertasi tentang ChatGPT Voice sebagai mitra percakapan untuk latihan speaking mahasiswa EFL di Palopo, sambil membangun platform belajar dan berbagi praktik mengajar berbasis AI.</p>
+        <p data-id="Proposal disertasi ChatGPT Voice untuk latihan speaking mahasiswa EFL di Palopo sudah terkirim ke pembimbing; tiga artikel sedang dalam proses review jurnal dan survei AI sehari-hari mahasiswa Indonesia–Taiwan sedang berjalan."
+           data-en="My dissertation proposal on ChatGPT Voice for EFL students' speaking practice in Palopo is with my supervisor; three articles are under journal review and a survey of Indonesian students' everyday AI use in Indonesia and Taiwan is underway.">Proposal disertasi ChatGPT Voice untuk latihan speaking mahasiswa EFL di Palopo sudah terkirim ke pembimbing; tiga artikel sedang dalam proses review jurnal dan survei AI sehari-hari mahasiswa Indonesia–Taiwan sedang berjalan.</p>
         <span class="open-pill"><span class="pulse"></span><span data-id="Terbuka untuk Kolaborasi" data-en="Open to Collaboration">Terbuka untuk Kolaborasi</span></span>
       </div>
     </div>
@@ -438,7 +453,7 @@
       <div class="pubs">
         <div class="pubs-head">
           <h3 data-id="Publikasi Pilihan" data-en="Selected Publications">Publikasi Pilihan</h3>
-          <p class="stats" data-id="13 publikasi tercatat di ResearchGate · 2.656 reads · 31 sitasi (Desember 2026)" data-en="13 publications listed on ResearchGate · 2,656 reads · 31 citations (December 2026)">13 publikasi tercatat di ResearchGate · 2.656 reads · 31 sitasi (Desember 2026)</p>
+          <p class="stats" data-id="11 publikasi tercatat di ResearchGate · 2.677 reads · 56 sitasi di Google Scholar, h-index 4 (Januari 2027)" data-en="11 publications listed on ResearchGate · 2,677 reads · 56 Google Scholar citations, h-index 4 (January 2027)">11 publikasi tercatat di ResearchGate · 2.677 reads · 56 sitasi di Google Scholar, h-index 4 (Januari 2027)</p>
         </div>
         <article class="pub">
           <span class="yr">2026</span>
@@ -575,11 +590,46 @@
     </div>
   </section>
 
+  <!-- WRITING -->
+  <section id="tulisan-terbaru">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="no">04</span>
+        <h2 data-id="Tulisan Terbaru" data-en="Latest Writing">Tulisan Terbaru</h2>
+        <p data-id="Catatan dua mingguan tentang AI dan speaking, mengajar EFL, studi di Taiwan, dan public speaking." data-en="Fortnightly notes on AI and speaking, teaching EFL, studying in Taiwan, and public speaking.">Catatan dua mingguan tentang AI dan speaking, mengajar EFL, studi di Taiwan, dan public speaking.</p>
+      </div>
+      <div class="write-grid">
+        <a class="wcard" href="tulisan/speaking-dengan-ai-lebih-aman/">
+          <div class="rule"></div>
+          <p class="meta">AI &amp; Speaking · <span data-id="26 Desember 2026" data-en="26 December 2026">26 Desember 2026</span></p>
+          <h3>Kenapa Latihan Speaking dengan AI Terasa Lebih Aman bagi Mahasiswa yang Cemas Berbicara</h3>
+          <p class="ringkas" data-id="Banyak mahasiswa tahu apa yang ingin dikatakan, tetapi berhenti sebelum kalimat pertama keluar. Ini penjelasan kenapa AI terasa lebih aman — dan di mana batasnya." data-en="Many students know what they want to say, but stop before the first sentence. Why AI feels safer — and where that safety ends.">Banyak mahasiswa tahu apa yang ingin dikatakan, tetapi berhenti sebelum kalimat pertama keluar. Ini penjelasan kenapa AI terasa lebih aman — dan di mana batasnya.</p>
+          <span class="baca"><span data-id="Baca tulisan" data-en="Read article">Baca tulisan</span> →</span>
+        </a>
+        <a class="wcard" href="tulisan/latihan-speaking-chatgpt-voice-20-menit/">
+          <div class="rule"></div>
+          <p class="meta">AI &amp; Speaking · <span data-id="26 Desember 2026" data-en="26 December 2026">26 Desember 2026</span></p>
+          <h3>Cara Memakai ChatGPT Voice untuk Latihan Speaking 20 Menit: Prompt Siap Salin untuk Level A1–A2</h3>
+          <p class="ringkas" data-id="Struktur latihan 20 menit dengan ChatGPT Voice untuk level A1–A2, lengkap dengan prompt siap salin dan cara meminta koreksi di akhir." data-en="A 20-minute ChatGPT Voice practice structure for A1–A2 learners, with copy-ready prompts and how to ask for correction at the end.">Struktur latihan 20 menit dengan ChatGPT Voice untuk level A1–A2, lengkap dengan prompt siap salin dan cara meminta koreksi di akhir.</p>
+          <span class="baca"><span data-id="Baca tulisan" data-en="Read article">Baca tulisan</span> →</span>
+        </a>
+        <a class="wcard" href="tulisan/di-balik-disertasi-saya/">
+          <div class="rule"></div>
+          <p class="meta">AI &amp; Speaking · <span data-id="26 Desember 2026" data-en="26 December 2026">26 Desember 2026</span></p>
+          <h3>Di Balik Disertasi Saya: Kenapa Palopo, Kenapa Speaking, Kenapa ChatGPT Voice</h3>
+          <p class="ringkas" data-id="Kenapa tiga pilihan itu yang saya ambil, dan apa yang sebenarnya ingin saya buktikan sebelum menyarankan teknologi ini ke kelas mana pun." data-en="Why I chose those three things, and what I actually want to prove before recommending this technology to any classroom.">Kenapa tiga pilihan itu yang saya ambil, dan apa yang sebenarnya ingin saya buktikan sebelum menyarankan teknologi ini ke kelas mana pun.</p>
+          <span class="baca"><span data-id="Baca tulisan" data-en="Read article">Baca tulisan</span> →</span>
+        </a>
+      </div>
+      <p class="write-more"><a href="tulisan/"><span data-id="Lihat semua tulisan" data-en="See all writing">Lihat semua tulisan</span> →</a></p>
+    </div>
+  </section>
+
   <!-- LENS -->
   <section id="lensa">
     <div class="wrap">
       <div class="sec-head">
-        <span class="no">04</span>
+        <span class="no">05</span>
         <h2 data-id="Lensa &amp; Perjalanan" data-en="Lens &amp; Journeys">Lensa &amp; Perjalanan</h2>
         <p data-id="Kampus National Dong Hwa University di Hualien — rumah kedua selama studi doktoral, diabadikan lewat lensa saya." data-en="National Dong Hwa University in Hualien — a second home during doctoral study, captured through my lens.">Kampus National Dong Hwa University di Hualien — rumah kedua selama studi doktoral, diabadikan lewat lensa saya.</p>
       </div>
