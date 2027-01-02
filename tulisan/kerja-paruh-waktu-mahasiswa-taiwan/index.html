@@ -127,6 +127,8 @@
   h1.judul-artikel{margin:0;font-family:var(--serif);font-weight:600;line-height:1.15;
     font-size:clamp(2rem,5vw,3.3rem);letter-spacing:-.01em}
   .ringkasan{font-family:var(--serif);font-size:1.2rem;line-height:1.5;color:var(--ink-soft);margin:22px 0 0}
+  .artikel-hero{margin:30px 0 0}
+  .artikel-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 35%;border-radius:20px;border:1px solid var(--line);background:var(--cream-2)}
   .abstrak{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);
     border-radius:16px;padding:24px 28px;margin:30px 0 0}
   .abstrak .k{font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin:0 0 8px}
@@ -222,6 +224,7 @@
       <h1 class="judul-artikel" data-lang-block="en" lang="en" hidden>The Reality of Part-Time Work and Student Work Permits in Taiwan</h1>
       <p class="ringkasan" data-lang-block="id">Kerja paruh waktu dapat membantu biaya hidup mahasiswa di Taiwan, tetapi hanya aman bila dilakukan dengan work permit dan dalam batas jam yang berlaku. Tulisan ini membahas aturan umum, jenis pekerjaan, dan ekspektasi gaji secara realistis.</p>
       <p class="ringkasan" data-lang-block="en" lang="en" hidden>Part-time work can help with students' living costs in Taiwan, but it is only safe when done with a work permit and within the applicable hour limits. This article discusses the general rules, types of work, and realistic salary expectations.</p>
+      <figure class="artikel-hero"><img src="hero.jpg" alt="Realitas Kerja Paruh Waktu dan Work Permit Mahasiswa di Taiwan" data-alt-id="Realitas Kerja Paruh Waktu dan Work Permit Mahasiswa di Taiwan" data-alt-en="The Reality of Part-Time Work and Student Work Permits in Taiwan" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" /></figure>
       <div class="en-note" hidden><span data-id="Isi tulisan ini berbahasa Indonesia; abstrak Inggris tersedia di bawah ini." data-en="You are reading the English version of this article.">Isi tulisan ini berbahasa Indonesia; abstrak Inggris tersedia di bawah ini.</span></div>
       <div class="abstrak" lang="en">
         <p class="k">Abstract (English)</p>
@@ -355,6 +358,8 @@
       for (var i = 0; i < nodes.length; i++) {
         nodes[i].textContent = nodes[i].getAttribute('data-' + lang);
       }
+      var alts = document.querySelectorAll('[data-alt-id][data-alt-en]');
+      for (var a = 0; a < alts.length; a++) { alts[a].alt = alts[a].getAttribute('data-alt-' + lang); }
       var notes = document.querySelectorAll('.en-note');
       for (var j = 0; j < notes.length; j++) {
         notes[j].hidden = lang !== 'en';

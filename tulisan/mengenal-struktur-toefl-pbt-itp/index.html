@@ -127,6 +127,8 @@
   h1.judul-artikel{margin:0;font-family:var(--serif);font-weight:600;line-height:1.15;
     font-size:clamp(2rem,5vw,3.3rem);letter-spacing:-.01em}
   .ringkasan{font-family:var(--serif);font-size:1.2rem;line-height:1.5;color:var(--ink-soft);margin:22px 0 0}
+  .artikel-hero{margin:30px 0 0}
+  .artikel-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 35%;border-radius:20px;border:1px solid var(--line);background:var(--cream-2)}
   .abstrak{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);
     border-radius:16px;padding:24px 28px;margin:30px 0 0}
   .abstrak .k{font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin:0 0 8px}
@@ -223,6 +225,7 @@
       <h1 class="judul-artikel" data-lang-block="en" lang="en" hidden>Understanding the TOEFL PBT/ITP Structure: Three Sections, 140 Questions, and How Scores Are Calculated</h1>
       <p class="ringkasan" data-lang-block="id">TOEFL PBT/ITP terdiri atas tiga sesi dengan total 140 soal dalam waktu sekitar dua jam. Memahami jumlah soal, batas waktu, dan rentang skor 310–677 membantu Anda menyusun strategi belajar yang realistis sejak awal.</p>
       <p class="ringkasan" data-lang-block="en" lang="en" hidden>The TOEFL PBT/ITP consists of three sections with a total of 140 questions in about two hours. Understanding the number of questions, time limits, and the 310–677 score range helps you build a realistic study strategy from the start.</p>
+      <figure class="artikel-hero"><img src="hero.jpg" alt="Mengenal Struktur TOEFL PBT/ITP: Tiga Sesi, 140 Soal, dan Cara Skor Dihitung" data-alt-id="Mengenal Struktur TOEFL PBT/ITP: Tiga Sesi, 140 Soal, dan Cara Skor Dihitung" data-alt-en="Understanding the TOEFL PBT/ITP Structure: Three Sections, 140 Questions, and How Scores Are Calculated" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" /></figure>
       <div class="en-note" hidden><span data-id="Isi tulisan ini berbahasa Indonesia; abstrak Inggris tersedia di bawah ini." data-en="You are reading the English version of this article.">Isi tulisan ini berbahasa Indonesia; abstrak Inggris tersedia di bawah ini.</span></div>
       <div class="abstrak" lang="en">
         <p class="k">Abstract (English)</p>
@@ -356,6 +359,8 @@
       for (var i = 0; i < nodes.length; i++) {
         nodes[i].textContent = nodes[i].getAttribute('data-' + lang);
       }
+      var alts = document.querySelectorAll('[data-alt-id][data-alt-en]');
+      for (var a = 0; a < alts.length; a++) { alts[a].alt = alts[a].getAttribute('data-alt-' + lang); }
       var notes = document.querySelectorAll('.en-note');
       for (var j = 0; j < notes.length; j++) {
         notes[j].hidden = lang !== 'en';

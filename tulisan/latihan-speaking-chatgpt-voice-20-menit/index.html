@@ -129,6 +129,8 @@
   h1.judul-artikel{margin:0;font-family:var(--serif);font-weight:600;line-height:1.15;
     font-size:clamp(2rem,5vw,3.3rem);letter-spacing:-.01em}
   .ringkasan{font-family:var(--serif);font-size:1.2rem;line-height:1.5;color:var(--ink-soft);margin:22px 0 0}
+  .artikel-hero{margin:30px 0 0}
+  .artikel-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 35%;border-radius:20px;border:1px solid var(--line);background:var(--cream-2)}
   .abstrak{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);
     border-radius:16px;padding:24px 28px;margin:30px 0 0}
   .abstrak .k{font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin:0 0 8px}
@@ -219,6 +221,7 @@
       <h1 class="judul-artikel" data-lang-block="en" lang="en" hidden>How to Use ChatGPT Voice for a 20-Minute Speaking Practice: Copy-Ready Prompts for Levels A1–A2</h1>
       <p class="ringkasan" data-lang-block="id">Latihan speaking tidak harus menunggu kelas atau partner yang selalu siap. Tulisan ini memberi struktur latihan 20 menit dengan ChatGPT Voice untuk level A1–A2, lengkap dengan prompt siap salin, cara meminta koreksi di akhir, dan batasan yang perlu diketahui sebelum mulai.</p>
       <p class="ringkasan" data-lang-block="en" lang="en" hidden>Speaking practice does not have to wait for a class or a partner who is always available. This article gives a 20-minute practice structure with ChatGPT Voice for levels A1–A2, complete with copy-ready prompts, how to ask for correction at the end, and the limitations you need to know before you start.</p>
+      <figure class="artikel-hero"><img src="hero.jpg" alt="Cara Memakai ChatGPT Voice untuk Latihan Speaking 20 Menit: Prompt Siap Salin untuk Level A1–A2" data-alt-id="Cara Memakai ChatGPT Voice untuk Latihan Speaking 20 Menit: Prompt Siap Salin untuk Level A1–A2" data-alt-en="How to Use ChatGPT Voice for a 20-Minute Speaking Practice: Copy-Ready Prompts for Levels A1–A2" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" /></figure>
       <div class="en-note" hidden><span data-id="Isi tulisan ini berbahasa Indonesia; abstrak Inggris tersedia di bawah ini." data-en="You are reading the English version of this article.">Isi tulisan ini berbahasa Indonesia; abstrak Inggris tersedia di bawah ini.</span></div>
       <div class="abstrak" lang="en">
         <p class="k">Abstract (English)</p>
@@ -420,6 +423,8 @@
       for (var i = 0; i < nodes.length; i++) {
         nodes[i].textContent = nodes[i].getAttribute('data-' + lang);
       }
+      var alts = document.querySelectorAll('[data-alt-id][data-alt-en]');
+      for (var a = 0; a < alts.length; a++) { alts[a].alt = alts[a].getAttribute('data-alt-' + lang); }
       var notes = document.querySelectorAll('.en-note');
       for (var j = 0; j < notes.length; j++) {
         notes[j].hidden = lang !== 'en';
