@@ -183,6 +183,9 @@
   .pcard h3{margin:0;font-family:var(--serif);font-size:1.55rem;font-weight:600}
   .pcard p{margin:0;color:var(--ink-soft);font-size:.95rem;flex:1}
   .pcard .visit{font-weight:700;font-size:.9rem;color:var(--teal);margin-top:8px}
+  .pcard .pcard-foto{width:calc(100% + 60px);max-width:none;height:160px;flex:none;margin:-30px -30px 6px;object-fit:cover;object-position:center 35%;border-radius:20px 20px 0 0;background:var(--cream-2)}
+  .featured .art .featured-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%}
+  .featured .art .skills{z-index:2}
 
   /* teaching */
   .teach{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
@@ -224,6 +227,7 @@
   .wcard h3{margin:0;font-family:var(--serif);font-weight:600;font-size:1.28rem;line-height:1.3}
   .wcard .ringkas{margin:0;color:var(--ink-soft);font-size:.95rem;line-height:1.55}
   .wcard .baca{margin-top:auto;font-weight:700;color:var(--terra)}
+  .wcard .wcard-foto{width:calc(100% + 56px);max-width:none;height:170px;flex:none;margin:-28px -28px 4px;object-fit:cover;object-position:center 35%;border-radius:20px 20px 0 0;background:var(--cream-2)}
   .write-more{margin-top:22px}
   .write-more a{font-weight:700;color:var(--terra);text-decoration:none}
 
@@ -369,7 +373,7 @@
         <img class="portrait" src="dediphoto.jpeg" alt="Potret Dedi Aco" data-alt-id="Potret Dedi Aco" data-alt-en="Portrait of Dedi Aco">
         <div class="triptych">
           <a class="panel p1" href="#riset">
-            <img src="foto-ndhu-2.webp" alt="Menara kaca dan pohon palem di kampus NDHU" data-alt-id="Menara kaca dan pohon palem di kampus NDHU" data-alt-en="Glass tower and palm trees on the NDHU campus" style="object-position:50% 40%">
+            <img class="identitas-foto" src="img/identitas-researcher.jpg" alt="Peneliti doktoral berlatih speaking dengan AI berbasis suara di meja risetnya" data-alt-id="Peneliti doktoral berlatih speaking dengan AI berbasis suara di meja risetnya" data-alt-en="A doctoral researcher practising speaking with voice-based AI at his research desk" width="900" height="1200" loading="lazy" decoding="async" style="object-position:50% 30%">
             <span class="shade"></span>
             <span class="body">
               <span class="num">— 01</span>
@@ -379,7 +383,7 @@
             </span>
           </a>
           <a class="panel p2" href="#platform">
-            <img src="foto-ndhu-1.webp" alt="Lapangan hijau kampus National Dong Hwa University" data-alt-id="Lapangan hijau kampus National Dong Hwa University" data-alt-en="The green lawn of National Dong Hwa University" style="object-position:50% 55%">
+            <img class="identitas-foto" src="img/identitas-educator.jpg" alt="Dosen mengajar kelas bahasa Inggris dan persiapan TOEFL untuk mahasiswa" data-alt-id="Dosen mengajar kelas bahasa Inggris dan persiapan TOEFL untuk mahasiswa" data-alt-en="A lecturer teaching an English and TOEFL preparation class for university students" width="900" height="1200" loading="lazy" decoding="async" style="object-position:50% 25%">
             <span class="shade"></span>
             <span class="body">
               <span class="num">— 02</span>
@@ -389,7 +393,7 @@
             </span>
           </a>
           <a class="panel p3" href="#lensa">
-            <img src="foto-ndhu-3.webp" alt="Jalan pepohonan di kampus NDHU" data-alt-id="Jalan pepohonan di kampus NDHU" data-alt-en="Tree-lined path on the NDHU campus" style="object-position:50% 45%">
+            <img class="identitas-foto" src="img/identitas-photographer.jpg" alt="Fotografer dengan kamera mirrorless memotret wisudawan di kampus Taiwan saat golden hour" data-alt-id="Fotografer dengan kamera mirrorless memotret wisudawan di kampus Taiwan saat golden hour" data-alt-en="A photographer with a mirrorless camera photographing a graduate on a Taiwan campus at golden hour" width="900" height="1200" loading="lazy" decoding="async" style="object-position:50% 30%">
             <span class="shade"></span>
             <span class="body">
               <span class="num">— 03</span>
@@ -517,32 +521,36 @@
           <p data-id="Tes prediksi TOEFL PBT untuk mengukur kesiapan sebelum ujian resmi — lengkap dengan Listening, Structure, dan Reading." data-en="A TOEFL PBT prediction test to gauge readiness before the official exam — covering Listening, Structure, and Reading.">Tes prediksi TOEFL PBT untuk mengukur kesiapan sebelum ujian resmi — lengkap dengan Listening, Structure, dan Reading.</p>
           <span class="visit">toefl.dedibae.my.id <span aria-hidden="true">↗</span></span>
         </div>
-        <div class="art" aria-hidden="true">
+        <div class="art"><img class="featured-foto" src="img/platform-toefl.jpg" alt="Mahasiswa mengerjakan tes prediksi TOEFL PBT dengan headphone" data-alt-id="Mahasiswa mengerjakan tes prediksi TOEFL PBT dengan headphone" data-alt-en="A student taking a TOEFL PBT prediction test with headphones" width="1200" height="675" loading="lazy" decoding="async" />
           <div class="skills"><span>Listening</span><span>Structure</span><span>Reading</span></div>
-          <div class="toefl">TOEFL</div>
+          
         </div>
       </a>
 
       <div class="plat-grid">
         <a class="pcard" href="https://edu.dedibae.my.id/" target="_blank" rel="noopener">
+          <img class="pcard-foto" src="img/platform-eduhub.jpg" alt="Mahasiswa belajar bersama di kelas dengan laptop melalui portal EduHub" data-alt-id="Mahasiswa belajar bersama di kelas dengan laptop melalui portal EduHub" data-alt-en="Students learning together in class with laptops through the EduHub portal" width="1200" height="675" loading="lazy" decoding="async" />
           <span class="dom">edu.dedibae.my.id</span>
           <h3>Dedi EduHub</h3>
           <p data-id="Portal belajar multi-kelas untuk mahasiswa: materi, tugas, dan aktivitas kelas dalam satu tempat." data-en="A multi-class learning portal for students: materials, assignments, and class activities in one place.">Portal belajar multi-kelas untuk mahasiswa: materi, tugas, dan aktivitas kelas dalam satu tempat.</p>
           <span class="visit"><span data-id="Kunjungi" data-en="Visit">Kunjungi</span> ↗</span>
         </a>
         <a class="pcard" href="https://mengaji.dedibae.my.id/" target="_blank" rel="noopener">
+          <img class="pcard-foto" src="img/platform-mengaji.jpg" alt="Pelajar membaca Al-Qur&#39;an di atas rehal dalam cahaya hangat" data-alt-id="Pelajar membaca Al-Qur&#39;an di atas rehal dalam cahaya hangat" data-alt-en="A student reading the Qur&#39;an on a rehal stand in warm light" width="1200" height="675" loading="lazy" decoding="async" />
           <span class="dom">mengaji.dedibae.my.id</span>
           <h3>Belajar Al-Qur'an</h3>
           <p data-id="Belajar dan menghafal Al-Qur'an bertahap: audio per ayat, transliterasi, dan terjemahan Bahasa Indonesia." data-en="Learn and memorise the Qur'an step by step: per-ayah audio, transliteration, and Indonesian translation.">Belajar dan menghafal Al-Qur'an bertahap: audio per ayat, transliterasi, dan terjemahan Bahasa Indonesia.</p>
           <span class="visit"><span data-id="Kunjungi" data-en="Visit">Kunjungi</span> ↗</span>
         </a>
         <a class="pcard" href="https://taiwan.dedibae.my.id/" target="_blank" rel="noopener">
+          <img class="pcard-foto" src="img/platform-taiwan.jpg" alt="Mahasiswa Indonesia tiba di kampus universitas di Taiwan" data-alt-id="Mahasiswa Indonesia tiba di kampus universitas di Taiwan" data-alt-en="An Indonesian student arriving at a university campus in Taiwan" width="1200" height="675" loading="lazy" decoding="async" />
           <span class="dom">taiwan.dedibae.my.id</span>
           <h3>ULES Taiwan Study Bridge</h3>
           <p data-id="Pendampingan studi lanjut ke Taiwan untuk jenjang S1, S2, S3, dan non-degree — dari asesmen hingga keberangkatan." data-en="Mentoring for further study in Taiwan — bachelor's, master's, doctoral, and non-degree — from assessment to departure.">Pendampingan studi lanjut ke Taiwan untuk jenjang S1, S2, S3, dan non-degree — dari asesmen hingga keberangkatan.</p>
           <span class="visit"><span data-id="Kunjungi" data-en="Visit">Kunjungi</span> ↗</span>
         </a>
         <a class="pcard" href="https://photography.dedibae.my.id/" target="_blank" rel="noopener">
+          <img class="pcard-foto" src="img/platform-fotografi.jpg" alt="Fotografer dengan kamera mirrorless memotret wisudawan di kampus Taiwan saat golden hour" data-alt-id="Fotografer dengan kamera mirrorless memotret wisudawan di kampus Taiwan saat golden hour" data-alt-en="A photographer photographing a graduate on a Taiwan campus at golden hour" width="1200" height="675" loading="lazy" decoding="async" />
           <span class="dom">photography.dedibae.my.id</span>
           <h3>@dbae_photostory</h3>
           <p data-id="Fotografi wisuda &amp; akademik, potret personal, dan acara di Taiwan dengan kamera Fujifilm." data-en="Graduation &amp; academic photography, personal portraits, and events in Taiwan, shot on Fujifilm.">Fotografi wisuda &amp; akademik, potret personal, dan acara di Taiwan dengan kamera Fujifilm.</p>
@@ -603,6 +611,7 @@
       </div>
       <div class="write-grid">
         <a class="wcard" href="tulisan/biaya-hidup-bulanan-mahasiswa-taiwan/">
+          <img class="wcard-foto" src="tulisan/biaya-hidup-bulanan-mahasiswa-taiwan/hero.jpg" alt="Breakdown Biaya Hidup Bulanan Mahasiswa di Taiwan" data-alt-id="Breakdown Biaya Hidup Bulanan Mahasiswa di Taiwan" data-alt-en="A Breakdown of Monthly Living Costs for Students in Taiwan" width="1200" height="675" loading="lazy" decoding="async" />
           <div class="rule"></div>
           <p class="meta"><span data-id="Studi di Taiwan" data-en="Studying in Taiwan">Studi di Taiwan</span> · <span data-id="2 Januari 2027" data-en="2 January 2027">2 Januari 2027</span></p>
           <h3 data-id="Breakdown Biaya Hidup Bulanan Mahasiswa di Taiwan" data-en="A Breakdown of Monthly Living Costs for Students in Taiwan">Breakdown Biaya Hidup Bulanan Mahasiswa di Taiwan</h3>
@@ -610,6 +619,7 @@
           <span class="baca"><span data-id="Baca tulisan" data-en="Read article">Baca tulisan</span> →</span>
         </a>
         <a class="wcard" href="tulisan/naskah-mc-islami/">
+          <img class="wcard-foto" src="tulisan/naskah-mc-islami/hero.jpg" alt="Naskah MC Islami: Pembukaan, Bridging, dan Penutup dengan Kafaratul Majelis" data-alt-id="Naskah MC Islami: Pembukaan, Bridging, dan Penutup dengan Kafaratul Majelis" data-alt-en="Islamic MC Script: Opening, Bridging, and Closing with the Kafaratul Majelis" width="1200" height="675" loading="lazy" decoding="async" />
           <div class="rule"></div>
           <p class="meta"><span data-id="Public Speaking &amp; MC" data-en="Public Speaking &amp; MC">Public Speaking &amp; MC</span> · <span data-id="2 Januari 2027" data-en="2 January 2027">2 Januari 2027</span></p>
           <h3 data-id="Naskah MC Islami: Pembukaan, Bridging, dan Penutup dengan Kafaratul Majelis" data-en="Islamic MC Script: Opening, Bridging, and Closing with the Kafaratul Majelis">Naskah MC Islami: Pembukaan, Bridging, dan Penutup dengan Kafaratul Majelis</h3>
@@ -617,6 +627,7 @@
           <span class="baca"><span data-id="Baca tulisan" data-en="Read article">Baca tulisan</span> →</span>
         </a>
         <a class="wcard" href="tulisan/peta-jalan-belajar-inggris-dari-nol/">
+          <img class="wcard-foto" src="tulisan/peta-jalan-belajar-inggris-dari-nol/hero.jpg" alt="Peta Jalan Belajar Bahasa Inggris dari Nol" data-alt-id="Peta Jalan Belajar Bahasa Inggris dari Nol" data-alt-en="A Roadmap for Learning English from Zero" width="1200" height="675" loading="lazy" decoding="async" />
           <div class="rule"></div>
           <p class="meta"><span data-id="Seri TOEFL · Jenjang 1" data-en="TOEFL Series · Level 1">Seri TOEFL · Jenjang 1</span> · <span data-id="2 Januari 2027" data-en="2 January 2027">2 Januari 2027</span></p>
           <h3 data-id="Peta Jalan Belajar Bahasa Inggris dari Nol" data-en="A Roadmap for Learning English from Zero">Peta Jalan Belajar Bahasa Inggris dari Nol</h3>
