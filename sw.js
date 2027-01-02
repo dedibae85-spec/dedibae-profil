@@ -1,5 +1,5 @@
 // dedibae.my.id - service worker
-const CACHE = "dedibae-profil-v4";
+const CACHE = "dedibae-profil-v5";
 const CORE = ["/", "/index.html", "/dediphoto.jpeg", "/icon-192.png", "/icon-512.png", "/manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
