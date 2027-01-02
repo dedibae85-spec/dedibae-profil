@@ -181,8 +181,9 @@
     .cards3,.alat-grid,.proyek-grid{grid-template-columns:1fr}
     .proyek-utama{padding:34px 26px}
     .pubs{padding:30px 24px}
-    .pub{grid-template-columns:52px 1fr;gap:12px}
-    .pub .pub-foto{grid-column:1/-1;height:170px}
+    .pub{grid-template-columns:1fr;gap:12px}
+    .pub>*{grid-column:1/-1;min-width:0}
+    .pub .pub-foto{width:100%;height:170px}
     .contact{padding:48px 24px;margin-top:64px}
   }
   @media (prefers-reduced-motion:reduce){
