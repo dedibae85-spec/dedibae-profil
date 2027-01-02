@@ -356,6 +356,7 @@
     var btnEn = document.getElementById('btn-en');
     function setLang(lang) {
       document.documentElement.lang = lang;
+      try { localStorage.setItem('dedibae-lang', lang); } catch (e) {}
       var nodes = document.querySelectorAll('[data-id][data-en]');
       for (var i = 0; i < nodes.length; i++) {
         nodes[i].textContent = nodes[i].getAttribute('data-' + lang);
@@ -374,6 +375,7 @@
     }
     btnId.addEventListener('click', function () { setLang('id'); });
     btnEn.addEventListener('click', function () { setLang('en'); });
+    try { var savedLang = localStorage.getItem('dedibae-lang'); if (savedLang === 'en' || savedLang === 'id') setLang(savedLang); } catch (e) {}
 
   })();
 </script>
